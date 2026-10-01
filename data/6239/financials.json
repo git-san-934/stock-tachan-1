@@ -2,23 +2,10 @@
   "code": "6239",
   "name": "株式会社ナガオカ",
   "edinet_code": "E31575",
-  "latest_doc_id": "S100WQEO",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z3CO",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 7078400.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 3159891000.0,
-      "ordinary": -865046000.0,
-      "net_income": -836806000.0,
-      "equity": 2080331000.0,
-      "assets": 6565173000.0,
-      "equity_ratio": 0.248,
-      "eps": -201.91,
-      "bps": 391.96,
-      "ocf": -656940000.0,
-      "cash": 959466000.0
-    },
     {
       "fy": 2017,
       "sales": 2956646000.0,
@@ -143,29 +130,43 @@
       "bps": 1076.21,
       "ocf": 514954000.0,
       "cash": 2427654000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 7468151000.0,
+      "ordinary": 573234000.0,
+      "net_income": 327971000.0,
+      "equity": 7966243000.0,
+      "assets": 10514154000.0,
+      "equity_ratio": 0.758,
+      "roe": 0.042,
+      "eps": 47.06,
+      "bps": 1148.62,
+      "ocf": 756705000.0,
+      "cash": 3087552000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 2519603000.0,
+    "cash_deposits": 3181400000.0,
     "receivables": null,
-    "inventories": 10630000.0,
-    "ppe": 1097146000.0,
-    "intangibles": 269902000.0,
-    "investments_other": 955638000.0,
-    "total_assets": 10023654000.0,
-    "total_liabilities": 2515877000.0,
-    "net_assets_bs": 7507777000.0,
-    "short_loans": 156115000.0,
+    "inventories": 33557000.0,
+    "ppe": 1135684000.0,
+    "intangibles": 301263000.0,
+    "investments_other": 704427000.0,
+    "total_assets": 10514154000.0,
+    "total_liabilities": 2547910000.0,
+    "net_assets_bs": 7966243000.0,
+    "short_loans": 253362000.0,
     "current_lt_loans": 9924000.0,
-    "long_loans": 40612000.0,
+    "long_loans": 30688000.0,
     "bonds": null,
-    "current_bonds": 10000000.0,
+    "current_bonds": null,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQEO",
-    "S100JRF5"
+    "S100Z3CO",
+    "S100MHMY"
   ]
 }

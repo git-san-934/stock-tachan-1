@@ -2,24 +2,10 @@
   "code": "7812",
   "name": "株式会社クレステック",
   "edinet_code": "E31622",
-  "latest_doc_id": "S100WQQN",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z3BW",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 3248900.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 15560481000.0,
-      "ordinary": 312529000.0,
-      "net_income": 183520000.0,
-      "equity": 3236565000.0,
-      "assets": 10842329000.0,
-      "equity_ratio": 0.252,
-      "roe": 0.06,
-      "eps": 57.48,
-      "bps": 899.07,
-      "ocf": 595392000.0,
-      "cash": 2335274000.0
-    },
     {
       "fy": 2017,
       "sales": 14879598000.0,
@@ -145,29 +131,43 @@
       "bps": 2624.13,
       "ocf": 1981469000.0,
       "cash": 5436971000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 18273423000.0,
+      "ordinary": 1524625000.0,
+      "net_income": 982250000.0,
+      "equity": 10980116000.0,
+      "assets": 20259777000.0,
+      "equity_ratio": 0.48,
+      "roe": 0.111,
+      "eps": 328.81,
+      "bps": 3275.63,
+      "ocf": 2206719000.0,
+      "cash": 6920828000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 5530617000.0,
+    "cash_deposits": 7249452000.0,
     "receivables": null,
-    "inventories": 602212000.0,
-    "ppe": 6419220000.0,
-    "intangibles": 219690000.0,
-    "investments_other": 832809000.0,
-    "total_assets": 17784364000.0,
-    "total_liabilities": 8852959000.0,
-    "net_assets_bs": 8931404000.0,
-    "short_loans": 2192150000.0,
-    "current_lt_loans": 740493000.0,
-    "long_loans": 1733068000.0,
-    "bonds": 553500000.0,
+    "inventories": 691885000.0,
+    "ppe": 6889999000.0,
+    "intangibles": 330198000.0,
+    "investments_other": 822325000.0,
+    "total_assets": 20259777000.0,
+    "total_liabilities": 9279660000.0,
+    "net_assets_bs": 10980116000.0,
+    "short_loans": 2634350000.0,
+    "current_lt_loans": 747350000.0,
+    "long_loans": 1797544000.0,
+    "bonds": 372500000.0,
     "current_bonds": 181000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQQN",
-    "S100JQZS"
+    "S100Z3BW",
+    "S100MI0Z"
   ]
 }

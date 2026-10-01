@@ -2,23 +2,10 @@
   "code": "7707",
   "name": "プレシジョン・システム・サイエンス株式会社",
   "edinet_code": "E02338",
-  "latest_doc_id": "S100WS3N",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z33F",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 27666900.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 4458411000.0,
-      "ordinary": -821206000.0,
-      "net_income": -1582050000.0,
-      "equity": 3432074000.0,
-      "assets": 5820407000.0,
-      "equity_ratio": 0.583,
-      "eps": -78.29,
-      "bps": 163.37,
-      "ocf": 72149000.0,
-      "cash": 2611875000.0
-    },
     {
       "fy": 2017,
       "sales": 3847021000.0,
@@ -139,21 +126,35 @@
       "bps": 138.31,
       "ocf": 95828000.0,
       "cash": 1036408000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 5216912000.0,
+      "ordinary": 155836000.0,
+      "net_income": 394873000.0,
+      "equity": 4090055000.0,
+      "assets": 5853712000.0,
+      "equity_ratio": 0.699,
+      "roe": 0.101,
+      "eps": 14.42,
+      "bps": 148.94,
+      "ocf": 51409000.0,
+      "cash": 1365967000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1036408000.0,
-    "receivables": 668299000.0,
-    "inventories": 611632000.0,
-    "ppe": 1444355000.0,
-    "intangibles": 83912000.0,
-    "investments_other": 42368000.0,
-    "total_assets": 4937576000.0,
-    "total_liabilities": 1176789000.0,
-    "net_assets_bs": 3760786000.0,
-    "short_loans": 500000000.0,
-    "current_lt_loans": 34204000.0,
-    "long_loans": 30006000.0,
+    "cash_deposits": 1365967000.0,
+    "receivables": 1129509000.0,
+    "inventories": 515570000.0,
+    "ppe": 1342087000.0,
+    "intangibles": 34429000.0,
+    "investments_other": 390249000.0,
+    "total_assets": 5853712000.0,
+    "total_liabilities": 1763656000.0,
+    "net_assets_bs": 4090055000.0,
+    "short_loans": 600000000.0,
+    "current_lt_loans": 126672000.0,
+    "long_loans": 298333000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -161,7 +162,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WS3N",
-    "S100JSOI"
+    "S100Z33F",
+    "S100MIHV"
   ]
 }

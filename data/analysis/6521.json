@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.775,
+    "level": 0.764,
     "momentum": 1.0
   },
-  "as_of_price": "2026-06-17",
-  "price": 4810.0,
-  "market_cap_oku": 556,
+  "as_of_price": "2026-07-03",
+  "price": 4585.0,
+  "market_cap_oku": 530,
   "fy_range": [
     2018,
     2026
@@ -105,7 +105,7 @@
     "median_margin": 0.0342
   },
   "trough": {
-    "score": 0.134,
+    "score": 0.148,
     "latest_margin": 0.0672,
     "margin_pctile": 0.667,
     "market_phase_score": 0.0,
@@ -127,8 +127,8 @@
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.97,
-    "price_drawdown_10y": 0.113
+    "price_pctile_10y": 0.94,
+    "price_drawdown_10y": 0.154
   },
   "structural": {
     "sales_cagr": 0.4198,
@@ -149,16 +149,16 @@
     "normalized_margin": 0.0342,
     "normalized_ordinary": 223999495.4,
     "normalized_eps": 13.56,
-    "normalized_per": 354.8,
+    "normalized_per": 338.2,
     "midcycle_per": 12.0,
     "fair_value": 162.7,
-    "expected_return_x": 0.03,
-    "pbr": 11.85
+    "expected_return_x": 0.04,
+    "pbr": 11.29
   },
   "liquidation": {
     "value": -2861295800.0,
     "per_share": -247.4,
-    "downside_to_liquidation": 1.051
+    "downside_to_liquidation": 1.054
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -174,10 +174,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.0倍（-97%）。営業レバレッジ DOL は 0.61（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.0倍（-96%）。営業レバレッジ DOL は 0.61（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 20.3,
+  "auto_score": 20.6,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

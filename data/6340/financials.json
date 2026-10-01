@@ -2,24 +2,10 @@
   "code": "6340",
   "name": "澁谷工業株式会社",
   "edinet_code": "E01666",
-  "latest_doc_id": "S100WQN6",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z359",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 28149000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 83617000000.0,
-      "ordinary": 6104000000.0,
-      "net_income": 4354000000.0,
-      "equity": 45008000000.0,
-      "assets": 97943000000.0,
-      "equity_ratio": 0.459,
-      "roe": 0.099,
-      "eps": 157.37,
-      "bps": 1626.38,
-      "ocf": 12382000000.0,
-      "cash": 18113000000.0
-    },
     {
       "fy": 2017,
       "sales": 91642000000.0,
@@ -145,21 +131,35 @@
       "bps": 3900.84,
       "ocf": 9069000000.0,
       "cash": 45291000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 135613000000.0,
+      "ordinary": 13560000000.0,
+      "net_income": 10223000000.0,
+      "equity": 119091000000.0,
+      "assets": 173280000000.0,
+      "equity_ratio": 0.687,
+      "roe": 0.0901,
+      "eps": 369.52,
+      "bps": 4304.28,
+      "ocf": 5280000000.0,
+      "cash": 36700000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 45579000000.0,
+    "cash_deposits": 44008000000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 43810000000.0,
-    "intangibles": 538000000.0,
-    "investments_other": 9502000000.0,
-    "total_assets": 159426000000.0,
-    "total_liabilities": 51496000000.0,
-    "net_assets_bs": 107930000000.0,
-    "short_loans": 907000000.0,
+    "ppe": 48418000000.0,
+    "intangibles": 496000000.0,
+    "investments_other": 13146000000.0,
+    "total_assets": 173280000000.0,
+    "total_liabilities": 54188000000.0,
+    "net_assets_bs": 119091000000.0,
+    "short_loans": 863000000.0,
     "current_lt_loans": null,
-    "long_loans": 2789000000.0,
+    "long_loans": 1925000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQN6",
-    "S100JR19"
+    "S100Z359",
+    "S100MIEI"
   ]
 }

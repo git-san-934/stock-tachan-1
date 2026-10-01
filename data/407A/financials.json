@@ -1,0 +1,90 @@
+{
+  "code": "407A",
+  "name": "株式会社UNICONホールディングス",
+  "edinet_code": "E40865",
+  "latest_doc_id": "S100Z4H9",
+  "latest_period_end": "2026-06-30",
+  "shares_outstanding": 9894900.0,
+  "annual": [
+    {
+      "fy": 2022,
+      "ordinary": 18269000.0,
+      "net_income": -4498000.0,
+      "equity": 3413647000.0,
+      "assets": 6666417000.0,
+      "equity_ratio": 0.512,
+      "eps": -64.84,
+      "bps": 49205.03
+    },
+    {
+      "fy": 2023,
+      "sales": 16129963000.0,
+      "ordinary": 519339000.0,
+      "net_income": 515551000.0,
+      "equity": 5656424000.0,
+      "assets": 12047567000.0,
+      "equity_ratio": 0.47,
+      "roe": 0.114,
+      "eps": 55.21,
+      "bps": 573.39
+    },
+    {
+      "fy": 2024,
+      "sales": 15611403000.0,
+      "ordinary": 2442231000.0,
+      "net_income": 2452766000.0,
+      "equity": 5109108000.0,
+      "assets": 11628799000.0,
+      "equity_ratio": 0.439,
+      "roe": 0.456,
+      "eps": 248.64,
+      "bps": 517.91
+    },
+    {
+      "fy": 2025,
+      "sales": 17620881000.0,
+      "ordinary": 2469349000.0,
+      "net_income": 2453477000.0,
+      "equity": 5325652000.0,
+      "assets": 11745398000.0,
+      "equity_ratio": 0.453,
+      "roe": 0.47,
+      "eps": 248.68,
+      "bps": 538.22
+    },
+    {
+      "fy": 2026,
+      "sales": 18808443000.0,
+      "ordinary": 414185000.0,
+      "net_income": 414202000.0,
+      "equity": 5146160000.0,
+      "assets": 11533353000.0,
+      "equity_ratio": 0.446,
+      "roe": 0.079,
+      "eps": 41.86,
+      "bps": 520.08
+    }
+  ],
+  "balance_sheet": {
+    "cash_deposits": 13097000.0,
+    "receivables": null,
+    "inventories": null,
+    "ppe": 6674000.0,
+    "intangibles": 592000.0,
+    "investments_other": 11445894000.0,
+    "total_assets": 11533353000.0,
+    "total_liabilities": 6387192000.0,
+    "net_assets_bs": 5146160000.0,
+    "short_loans": null,
+    "current_lt_loans": 319308000.0,
+    "long_loans": 5989620000.0,
+    "bonds": null,
+    "current_bonds": null,
+    "commercial_papers": null,
+    "lease_current": null,
+    "lease_noncurrent": null
+  },
+  "source_docs": [
+    "S100Z4H9"
+  ]
+}

@@ -2,24 +2,10 @@
   "code": "3426",
   "name": "アトムリビンテック株式会社",
   "edinet_code": "E02920",
-  "latest_doc_id": "S100WQ9V",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z38M",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 4105000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 9913841000.0,
-      "ordinary": 369382000.0,
-      "net_income": 244307000.0,
-      "equity": 8006325000.0,
-      "assets": 9331136000.0,
-      "equity_ratio": 0.858,
-      "roe": 0.0308,
-      "eps": 61.23,
-      "bps": 2006.66,
-      "ocf": 571733000.0,
-      "cash": 2634751000.0
-    },
     {
       "fy": 2017,
       "sales": 10532090000.0,
@@ -145,18 +131,32 @@
       "bps": 2614.26,
       "ocf": -1154554000.0,
       "cash": 1924388000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 10506652000.0,
+      "ordinary": 566857000.0,
+      "net_income": 390459000.0,
+      "equity": 10710072000.0,
+      "assets": 11897939000.0,
+      "equity_ratio": 0.9,
+      "roe": 0.0369,
+      "eps": 97.87,
+      "bps": 2684.39,
+      "ocf": 943236000.0,
+      "cash": 1669157000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3424388000.0,
+    "cash_deposits": 3769157000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 2361899000.0,
-    "intangibles": 355769000.0,
-    "investments_other": 2606059000.0,
-    "total_assets": 11608141000.0,
-    "total_liabilities": 1177863000.0,
-    "net_assets_bs": 10430277000.0,
+    "ppe": 2280932000.0,
+    "intangibles": 275778000.0,
+    "investments_other": 2841848000.0,
+    "total_assets": 11897939000.0,
+    "total_liabilities": 1187866000.0,
+    "net_assets_bs": 10710072000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQ9V",
-    "S100JQT0"
+    "S100Z38M",
+    "S100MHLC"
   ]
 }

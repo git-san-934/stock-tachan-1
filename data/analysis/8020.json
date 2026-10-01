@@ -12,9 +12,9 @@
     "level": 0.655,
     "momentum": 0.039
   },
-  "as_of_price": "2026-06-17",
-  "price": 2092.0,
-  "market_cap_oku": 3535,
+  "as_of_price": "2026-07-03",
+  "price": 2085.5,
+  "market_cap_oku": 3524,
   "fy_range": [
     2017,
     2026
@@ -117,7 +117,7 @@
     "market_phase_score": null,
     "market_phase_detail": [],
     "price_pctile_10y": 0.934,
-    "price_drawdown_10y": 0.137
+    "price_drawdown_10y": 0.139
   },
   "structural": {
     "sales_cagr": 0.1118,
@@ -138,16 +138,16 @@
     "normalized_margin": 0.0186,
     "normalized_ordinary": 11897761592.3,
     "normalized_eps": 49.28,
-    "normalized_per": 42.5,
+    "normalized_per": 42.3,
     "midcycle_per": 12.0,
     "fair_value": 591.4,
     "expected_return_x": 0.28,
-    "pbr": 2.64
+    "pbr": 2.63
   },
   "liquidation": {
     "value": -100474100000.0,
     "per_share": -594.5,
-    "downside_to_liquidation": 1.284
+    "downside_to_liquidation": 1.285
   },
   "checklist": {
     "A_cycle_not_structural": {

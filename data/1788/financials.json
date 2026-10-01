@@ -2,24 +2,10 @@
   "code": "1788",
   "name": "株式会社三東工業社",
   "edinet_code": "E00259",
-  "latest_doc_id": "S100WROP",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z43N",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 686000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 5287295000.0,
-      "ordinary": 153254000.0,
-      "net_income": 64408000.0,
-      "equity": 2472323000.0,
-      "assets": 3590397000.0,
-      "equity_ratio": 0.689,
-      "roe": 0.026,
-      "eps": 93.95,
-      "bps": 3606.19,
-      "ocf": 787577000.0,
-      "cash": 1603005000.0
-    },
     {
       "fy": 2017,
       "sales": 4792783000.0,
@@ -145,18 +131,32 @@
       "bps": 5439.51,
       "ocf": 79862000.0,
       "cash": 1141009000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 10380733000.0,
+      "ordinary": 456704000.0,
+      "net_income": 295006000.0,
+      "equity": 3848377000.0,
+      "assets": 6234495000.0,
+      "equity_ratio": 0.609,
+      "roe": 0.082,
+      "eps": 471.26,
+      "bps": 6055.93,
+      "ocf": 1468852000.0,
+      "cash": 2362304000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1446082000.0,
+    "cash_deposits": 2697398000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 847684000.0,
-    "intangibles": 30280000.0,
-    "investments_other": 465578000.0,
-    "total_assets": 5086929000.0,
-    "total_liabilities": 1656966000.0,
-    "net_assets_bs": 3429963000.0,
+    "ppe": 884926000.0,
+    "intangibles": 29804000.0,
+    "investments_other": 726337000.0,
+    "total_assets": 6234495000.0,
+    "total_liabilities": 2386118000.0,
+    "net_assets_bs": 3848377000.0,
     "short_loans": 5000000.0,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WROP",
-    "S100JREJ"
+    "S100Z43N",
+    "S100MHHY"
   ]
 }

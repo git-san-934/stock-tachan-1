@@ -2,24 +2,10 @@
   "code": "6874",
   "name": "協立電機株式会社",
   "edinet_code": "E02039",
-  "latest_doc_id": "S100WQ31",
-  "latest_period_end": "2025-06-30",
-  "shares_outstanding": 4369000.0,
+  "latest_doc_id": "S100Z39B",
+  "latest_period_end": "2026-06-30",
+  "shares_outstanding": 8738000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 31294678000.0,
-      "ordinary": 1170300000.0,
-      "net_income": 758448000.0,
-      "equity": 9032119000.0,
-      "assets": 21735782000.0,
-      "equity_ratio": 0.399,
-      "roe": 0.09,
-      "eps": 189.17,
-      "bps": 2155.29,
-      "ocf": 1158089000.0,
-      "cash": 1750768000.0
-    },
     {
       "fy": 2017,
       "sales": 30940108000.0,
@@ -85,8 +71,8 @@
       "assets": 24049386000.0,
       "equity_ratio": 0.561,
       "roe": 0.066,
-      "eps": 107.47,
-      "bps": 1674.88,
+      "eps": 214.94,
+      "bps": 3349.75,
       "ocf": 1875718000.0,
       "cash": 6287688000.0
     },
@@ -145,19 +131,33 @@
       "bps": 2500.44,
       "ocf": 2472165000.0,
       "cash": 8330014000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 37006542000.0,
+      "ordinary": 2990180000.0,
+      "net_income": 1921289000.0,
+      "equity": 23189353000.0,
+      "assets": 34837396000.0,
+      "equity_ratio": 0.636,
+      "roe": 0.091,
+      "eps": 238.33,
+      "bps": 2746.39,
+      "ocf": 3604033000.0,
+      "cash": 10972418000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 8130014000.0,
-    "receivables": 8224871000.0,
-    "inventories": 1037880000.0,
-    "ppe": 6756046000.0,
-    "intangibles": 267276000.0,
-    "investments_other": 2818606000.0,
-    "total_assets": 32591353000.0,
-    "total_liabilities": 11581939000.0,
-    "net_assets_bs": 21009413000.0,
-    "short_loans": 514200000.0,
+    "cash_deposits": 10972418000.0,
+    "receivables": 7551332000.0,
+    "inventories": 1095085000.0,
+    "ppe": 6700848000.0,
+    "intangibles": 220616000.0,
+    "investments_other": 3410690000.0,
+    "total_assets": 34837396000.0,
+    "total_liabilities": 11648042000.0,
+    "net_assets_bs": 23189353000.0,
+    "short_loans": 349000000.0,
     "current_lt_loans": null,
     "long_loans": 300000000.0,
     "bonds": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQ31",
-    "S100JQRU"
+    "S100Z39B",
+    "S100MH53"
   ]
 }

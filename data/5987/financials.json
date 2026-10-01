@@ -2,24 +2,10 @@
   "code": "5987",
   "name": "株式会社オーネックス",
   "edinet_code": "E01446",
-  "latest_doc_id": "S100WRVO",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z50O",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 1660000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 5151419000.0,
-      "ordinary": -27151000.0,
-      "net_income": -85078000.0,
-      "equity": 5157145000.0,
-      "assets": 9152557000.0,
-      "equity_ratio": 0.563,
-      "roe": -0.0162,
-      "eps": -51.37,
-      "bps": 3113.65,
-      "ocf": 391805000.0,
-      "cash": 1344423000.0
-    },
     {
       "fy": 2017,
       "sales": 5476390000.0,
@@ -138,26 +124,40 @@
       "equity": 5252204000.0,
       "assets": 8676982000.0,
       "equity_ratio": 0.605,
-      "roe": 0.001,
+      "roe": 0.0005,
       "eps": 1.75,
       "bps": 3172.3,
       "ocf": 698367000.0,
       "cash": 2928701000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 5294932000.0,
+      "ordinary": 392379000.0,
+      "net_income": 382934000.0,
+      "equity": 5669887000.0,
+      "assets": 8272071000.0,
+      "equity_ratio": 0.685,
+      "roe": 0.0701,
+      "eps": 231.29,
+      "bps": 3424.69,
+      "ocf": 828693000.0,
+      "cash": 2529610000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 2938701000.0,
-    "receivables": 772390000.0,
+    "cash_deposits": 2839610000.0,
+    "receivables": 602116000.0,
     "inventories": null,
-    "ppe": 3701181000.0,
-    "intangibles": 46728000.0,
-    "investments_other": 333990000.0,
-    "total_assets": 8676982000.0,
-    "total_liabilities": 3424778000.0,
-    "net_assets_bs": 5252204000.0,
+    "ppe": 3729608000.0,
+    "intangibles": 36451000.0,
+    "investments_other": 441478000.0,
+    "total_assets": 8272071000.0,
+    "total_liabilities": 2602183000.0,
+    "net_assets_bs": 5669887000.0,
     "short_loans": null,
-    "current_lt_loans": 715420000.0,
-    "long_loans": 1085303000.0,
+    "current_lt_loans": 677485000.0,
+    "long_loans": 767985000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -165,7 +165,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WRVO",
-    "S100JSWR"
+    "S100Z50O",
+    "S100MIBF"
   ]
 }

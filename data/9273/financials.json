@@ -2,24 +2,10 @@
   "code": "9273",
   "name": "コーア商事ホールディングス株式会社",
   "edinet_code": "E34071",
-  "latest_doc_id": "S100WRWI",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z2Z6",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 42119980.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 15228950000.0,
-      "ordinary": 1800775000.0,
-      "net_income": 1168704000.0,
-      "equity": 10772973000.0,
-      "assets": 16178179000.0,
-      "equity_ratio": 0.6659,
-      "roe": 0.1145,
-      "eps": 124.79,
-      "bps": 1150.34,
-      "ocf": 751403000.0,
-      "cash": 2642429000.0
-    },
     {
       "fy": 2017,
       "sales": 15133285000.0,
@@ -29,8 +15,8 @@
       "assets": 19171399000.0,
       "equity_ratio": 0.6189,
       "roe": 0.101,
-      "eps": 122.07,
-      "bps": 1266.98,
+      "eps": 30.52,
+      "bps": 316.75,
       "ocf": 645153000.0,
       "cash": 3652137000.0
     },
@@ -43,8 +29,8 @@
       "assets": 21589974000.0,
       "equity_ratio": 0.6014,
       "roe": 0.0591,
-      "eps": 78.35,
-      "bps": 1311.08,
+      "eps": 19.59,
+      "bps": 327.77,
       "ocf": 1183748000.0,
       "cash": 4936346000.0
     },
@@ -57,8 +43,8 @@
       "assets": 22088404000.0,
       "equity_ratio": 0.6071,
       "roe": 0.0495,
-      "eps": 66.0,
-      "bps": 1353.8,
+      "eps": 16.5,
+      "bps": 338.45,
       "ocf": 384884000.0,
       "cash": 4255887000.0
     },
@@ -71,8 +57,8 @@
       "assets": 22902476000.0,
       "equity_ratio": 0.6513,
       "roe": 0.1232,
-      "eps": 176.2,
-      "bps": 1505.91,
+      "eps": 44.05,
+      "bps": 376.48,
       "ocf": 2277788000.0,
       "cash": 5430414000.0
     },
@@ -145,21 +131,35 @@
       "bps": 667.66,
       "ocf": 3777301000.0,
       "cash": 14739515000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 24678859000.0,
+      "ordinary": 5521781000.0,
+      "net_income": 3748744000.0,
+      "equity": 31180369000.0,
+      "assets": 39532710000.0,
+      "equity_ratio": 0.7887,
+      "roe": 0.1264,
+      "eps": 89.0,
+      "bps": 740.3,
+      "ocf": 7592049000.0,
+      "cash": 14388960000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 14919028000.0,
+    "cash_deposits": 17210460000.0,
     "receivables": null,
-    "inventories": 2124094000.0,
-    "ppe": 9195544000.0,
-    "intangibles": 8661000.0,
-    "investments_other": 382886000.0,
-    "total_assets": 36114758000.0,
-    "total_liabilities": 7994094000.0,
-    "net_assets_bs": 28120664000.0,
-    "short_loans": 860000000.0,
-    "current_lt_loans": 349904000.0,
-    "long_loans": 1241480000.0,
+    "inventories": 1774863000.0,
+    "ppe": 12365272000.0,
+    "intangibles": 7622000.0,
+    "investments_other": 1829947000.0,
+    "total_assets": 39532710000.0,
+    "total_liabilities": 8352340000.0,
+    "net_assets_bs": 31180369000.0,
+    "short_loans": 2080280000.0,
+    "current_lt_loans": 269504000.0,
+    "long_loans": 971976000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WRWI",
-    "S100JRPT"
+    "S100Z2Z6",
+    "S100MIZJ"
   ]
 }

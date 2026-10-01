@@ -2,9 +2,9 @@
   "code": "5074",
   "name": "テスホールディングス株式会社",
   "edinet_code": "E36412",
-  "latest_doc_id": "S100WQOK",
-  "latest_period_end": "2025-06-30",
-  "shares_outstanding": 70646130.0,
+  "latest_doc_id": "S100Z42D",
+  "latest_period_end": "2026-06-30",
+  "shares_outstanding": 70773230.0,
   "annual": [
     {
       "fy": 2017,
@@ -67,8 +67,8 @@
       "assets": 100724000000.0,
       "equity_ratio": 0.226,
       "roe": 0.131,
-      "eps": 31.83,
-      "bps": 324.47,
+      "eps": 72.86,
+      "bps": 652.35,
       "ocf": 431000000.0,
       "cash": 22169000000.0
     },
@@ -127,21 +127,35 @@
       "bps": 603.51,
       "ocf": 7806000000.0,
       "cash": 16431000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 51217000000.0,
+      "ordinary": 3834000000.0,
+      "net_income": 2123000000.0,
+      "equity": 52417000000.0,
+      "assets": 164946000000.0,
+      "equity_ratio": 0.316,
+      "roe": 0.0449,
+      "eps": 30.11,
+      "bps": 737.76,
+      "ocf": 5099000000.0,
+      "cash": 12825000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 22875000000.0,
+    "cash_deposits": 19136000000.0,
     "receivables": null,
-    "inventories": 73000000.0,
-    "ppe": 78738000000.0,
-    "intangibles": 15209000000.0,
-    "investments_other": 15328000000.0,
-    "total_assets": 151262000000.0,
-    "total_liabilities": 108408000000.0,
-    "net_assets_bs": 42853000000.0,
-    "short_loans": 13916000000.0,
-    "current_lt_loans": 7059000000.0,
-    "long_loans": 66515000000.0,
+    "inventories": 100000000.0,
+    "ppe": 81034000000.0,
+    "intangibles": 15126000000.0,
+    "investments_other": 25591000000.0,
+    "total_assets": 164946000000.0,
+    "total_liabilities": 112529000000.0,
+    "net_assets_bs": 52417000000.0,
+    "short_loans": 17731000000.0,
+    "current_lt_loans": 6912000000.0,
+    "long_loans": 62145000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -149,7 +163,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQOK",
+    "S100Z42D",
     "S100MI8W"
   ]
 }

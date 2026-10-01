@@ -2,24 +2,10 @@
   "code": "1764",
   "name": "工藤建設株式会社",
   "edinet_code": "E00282",
-  "latest_doc_id": "S100WRZI",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z4DE",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 1331220.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 19050631000.0,
-      "ordinary": 1011418000.0,
-      "net_income": 607907000.0,
-      "equity": 3240829000.0,
-      "assets": 11955100000.0,
-      "equity_ratio": 0.271,
-      "roe": 0.202,
-      "eps": 46.87,
-      "bps": 249.88,
-      "ocf": 2145922000.0,
-      "cash": 1057830000.0
-    },
     {
       "fy": 2017,
       "sales": 17730368000.0,
@@ -145,21 +131,35 @@
       "bps": 4335.73,
       "ocf": -2138218000.0,
       "cash": 2029887000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 24619798000.0,
+      "ordinary": 891433000.0,
+      "net_income": 525683000.0,
+      "equity": 5919769000.0,
+      "assets": 21886818000.0,
+      "equity_ratio": 0.27,
+      "roe": 0.093,
+      "eps": 422.39,
+      "bps": 4749.94,
+      "ocf": -1424627000.0,
+      "cash": 3759954000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3209222000.0,
+    "cash_deposits": 4821313000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 3981035000.0,
-    "intangibles": 71976000.0,
-    "investments_other": 5066357000.0,
-    "total_assets": 16970783000.0,
-    "total_liabilities": 11591291000.0,
-    "net_assets_bs": 5379491000.0,
-    "short_loans": 2320530000.0,
-    "current_lt_loans": 752560000.0,
-    "long_loans": 1987807000.0,
+    "ppe": 4150639000.0,
+    "intangibles": 668606000.0,
+    "investments_other": 5174153000.0,
+    "total_assets": 21886818000.0,
+    "total_liabilities": 15967049000.0,
+    "net_assets_bs": 5919769000.0,
+    "short_loans": 5950000000.0,
+    "current_lt_loans": 952336000.0,
+    "long_loans": 2219211000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WRZI",
-    "S100JSFX"
+    "S100Z4DE",
+    "S100MIBM"
   ]
 }

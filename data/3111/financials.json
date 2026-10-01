@@ -2,8 +2,8 @@
   "code": "3111",
   "name": "オーミケンシ株式会社",
   "edinet_code": "E00531",
-  "latest_doc_id": "S100W6WQ",
-  "latest_period_end": "2025-03-31",
+  "latest_doc_id": "S100Z4BV",
+  "latest_period_end": "2026-03-31",
   "shares_outstanding": 6602000.0,
   "annual": [
     {
@@ -131,29 +131,43 @@
       "bps": 139.33,
       "ocf": -517000000.0,
       "cash": 937000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 2891000000.0,
+      "ordinary": -229000000.0,
+      "net_income": -461000000.0,
+      "equity": 1435000000.0,
+      "assets": 15183000000.0,
+      "equity_ratio": 0.095,
+      "roe": -0.275,
+      "eps": -69.93,
+      "bps": 66.04,
+      "ocf": -298000000.0,
+      "cash": 521000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 937000000.0,
-    "receivables": 408000000.0,
-    "inventories": 432000000.0,
-    "ppe": 12941000000.0,
-    "intangibles": 5000000.0,
-    "investments_other": 899000000.0,
-    "total_assets": 15819000000.0,
-    "total_liabilities": 13900000000.0,
-    "net_assets_bs": 1919000000.0,
-    "short_loans": 6807000000.0,
+    "cash_deposits": 521000000.0,
+    "receivables": 178000000.0,
+    "inventories": 434000000.0,
+    "ppe": 12998000000.0,
+    "intangibles": 0.0,
+    "investments_other": 770000000.0,
+    "total_assets": 15183000000.0,
+    "total_liabilities": 13747000000.0,
+    "net_assets_bs": 1435000000.0,
+    "short_loans": 7423000000.0,
     "current_lt_loans": null,
-    "long_loans": 280000000.0,
+    "long_loans": 144000000.0,
     "bonds": null,
-    "current_bonds": 80000000.0,
+    "current_bonds": null,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100W6WQ",
+    "S100Z4BV",
     "S100LRLW"
   ]
 }

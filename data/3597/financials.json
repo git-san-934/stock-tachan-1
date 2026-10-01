@@ -2,24 +2,10 @@
   "code": "3597",
   "name": "株式会社自重堂",
   "edinet_code": "E00607",
-  "latest_doc_id": "S100WRSF",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z3WJ",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 2882848.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 16601519000.0,
-      "ordinary": 1003548000.0,
-      "net_income": 578724000.0,
-      "equity": 27280283000.0,
-      "assets": 33435723000.0,
-      "equity_ratio": 0.816,
-      "roe": 0.021,
-      "eps": 193.84,
-      "bps": 9378.27,
-      "ocf": -784591000.0,
-      "cash": 4197251000.0
-    },
     {
       "fy": 2017,
       "sales": 17089383000.0,
@@ -145,18 +131,32 @@
       "bps": 13226.8,
       "ocf": 3978110000.0,
       "cash": 13390925000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 13275260000.0,
+      "ordinary": 2078427000.0,
+      "net_income": 1427666000.0,
+      "equity": 38672675000.0,
+      "assets": 43002375000.0,
+      "equity_ratio": 0.899,
+      "roe": 0.037,
+      "eps": 495.38,
+      "bps": 13419.27,
+      "ocf": -1761681000.0,
+      "cash": 10083349000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 13390925000.0,
+    "cash_deposits": 10083349000.0,
     "receivables": null,
-    "inventories": 10821087000.0,
-    "ppe": 5590038000.0,
-    "intangibles": 22462000.0,
-    "investments_other": 5732896000.0,
-    "total_assets": 41954494000.0,
-    "total_liabilities": 3834480000.0,
-    "net_assets_bs": 38120014000.0,
+    "inventories": 13905339000.0,
+    "ppe": 5467111000.0,
+    "intangibles": 20545000.0,
+    "investments_other": 6881542000.0,
+    "total_assets": 43002375000.0,
+    "total_liabilities": 4329700000.0,
+    "net_assets_bs": 38672675000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WRSF",
-    "S100JSK6"
+    "S100Z3WJ",
+    "S100MIPZ"
   ]
 }

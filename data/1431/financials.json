@@ -2,24 +2,10 @@
   "code": "1431",
   "name": "株式会社Ｌｉｂ Ｗｏｒｋ",
   "edinet_code": "E31614",
-  "latest_doc_id": "S100WQNU",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z3WK",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 24151540.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 2974125000.0,
-      "ordinary": 53906000.0,
-      "net_income": 17065000.0,
-      "equity": 962887000.0,
-      "assets": 1565982000.0,
-      "equity_ratio": 0.615,
-      "roe": 0.019,
-      "eps": 3.96,
-      "bps": 220.64,
-      "ocf": -303492000.0,
-      "cash": 682244000.0
-    },
     {
       "fy": 2017,
       "sales": 3765106000.0,
@@ -29,8 +15,8 @@
       "assets": 2377725000.0,
       "equity_ratio": 0.528,
       "roe": 0.133,
-      "eps": 33.54,
-      "bps": 248.45,
+      "eps": 8.38,
+      "bps": 62.11,
       "ocf": 469104000.0,
       "cash": 1254535000.0
     },
@@ -43,8 +29,8 @@
       "assets": 2872793000.0,
       "equity_ratio": 0.51,
       "roe": 0.187,
-      "eps": 50.43,
-      "bps": 290.13,
+      "eps": 12.61,
+      "bps": 72.53,
       "ocf": 35968000.0,
       "cash": 1087824000.0
     },
@@ -57,8 +43,8 @@
       "assets": 3475130000.0,
       "equity_ratio": 0.564,
       "roe": 0.228,
-      "eps": 77.22,
-      "bps": 363.26,
+      "eps": 19.3,
+      "bps": 90.82,
       "ocf": -84012000.0,
       "cash": 1193181000.0
     },
@@ -71,8 +57,8 @@
       "assets": 3143616000.0,
       "equity_ratio": 0.571,
       "roe": 0.073,
-      "eps": 25.87,
-      "bps": 342.45,
+      "eps": 6.47,
+      "bps": 85.61,
       "ocf": 53234000.0,
       "cash": 743222000.0
     },
@@ -145,21 +131,35 @@
       "bps": 202.78,
       "ocf": 1384878000.0,
       "cash": 3809392000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 15679974000.0,
+      "ordinary": 285219000.0,
+      "net_income": 103103000.0,
+      "equity": 4679796000.0,
+      "assets": 13494000000.0,
+      "equity_ratio": 0.347,
+      "roe": 0.022,
+      "eps": 4.43,
+      "bps": 201.14,
+      "ocf": -1421901000.0,
+      "cash": 3355606000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3897392000.0,
+    "cash_deposits": 3418606000.0,
     "receivables": null,
-    "inventories": 162323000.0,
-    "ppe": 1506513000.0,
-    "intangibles": 209920000.0,
-    "investments_other": 502773000.0,
-    "total_assets": 11523490000.0,
-    "total_liabilities": 6808924000.0,
-    "net_assets_bs": 4714566000.0,
-    "short_loans": 2033755000.0,
-    "current_lt_loans": 286608000.0,
-    "long_loans": 1286033000.0,
+    "inventories": 157968000.0,
+    "ppe": 1290542000.0,
+    "intangibles": 185622000.0,
+    "investments_other": 863255000.0,
+    "total_assets": 13494000000.0,
+    "total_liabilities": 8814203000.0,
+    "net_assets_bs": 4679796000.0,
+    "short_loans": 4394700000.0,
+    "current_lt_loans": 274608000.0,
+    "long_loans": 963425000.0,
     "bonds": 200000000.0,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQNU",
-    "S100JRLD"
+    "S100Z3WK",
+    "S100MHVR"
   ]
 }

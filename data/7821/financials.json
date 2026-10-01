@@ -2,24 +2,10 @@
   "code": "7821",
   "name": "前田工繊株式会社",
   "edinet_code": "E02492",
-  "latest_doc_id": "S100WQAH",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z2XO",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 68080612.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 29888000000.0,
-      "ordinary": 3793000000.0,
-      "net_income": 2871000000.0,
-      "equity": 23884000000.0,
-      "assets": 34156000000.0,
-      "equity_ratio": 0.698,
-      "roe": 0.126,
-      "eps": 89.11,
-      "bps": 741.09,
-      "ocf": 3773000000.0,
-      "cash": 4358000000.0
-    },
     {
       "fy": 2017,
       "sales": 31255000000.0,
@@ -85,8 +71,8 @@
       "assets": 64267000000.0,
       "equity_ratio": 0.587,
       "roe": 0.129,
-      "eps": 72.93,
-      "bps": 599.53,
+      "eps": 145.85,
+      "bps": 1199.05,
       "ocf": 6818000000.0,
       "cash": 13089000000.0
     },
@@ -145,21 +131,35 @@
       "bps": 1019.63,
       "ocf": 13408000000.0,
       "cash": 22260000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 71389000000.0,
+      "ordinary": 12892000000.0,
+      "net_income": 9571000000.0,
+      "equity": 76179000000.0,
+      "assets": 94856000000.0,
+      "equity_ratio": 0.802,
+      "roe": 0.132,
+      "eps": 142.66,
+      "bps": 1141.39,
+      "ocf": 10945000000.0,
+      "cash": 26175000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 22270000000.0,
-    "receivables": 10221000000.0,
-    "inventories": 8215000000.0,
-    "ppe": 27470000000.0,
-    "intangibles": 1484000000.0,
-    "investments_other": 3142000000.0,
-    "total_assets": 86959000000.0,
-    "total_liabilities": 18513000000.0,
-    "net_assets_bs": 68446000000.0,
+    "cash_deposits": 26185000000.0,
+    "receivables": 9674000000.0,
+    "inventories": 8117000000.0,
+    "ppe": 30162000000.0,
+    "intangibles": 1405000000.0,
+    "investments_other": 2724000000.0,
+    "total_assets": 94856000000.0,
+    "total_liabilities": 18677000000.0,
+    "net_assets_bs": 76179000000.0,
     "short_loans": null,
-    "current_lt_loans": 270000000.0,
-    "long_loans": 355000000.0,
+    "current_lt_loans": 208000000.0,
+    "long_loans": 179000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQAH",
-    "S100KCTJ"
+    "S100Z2XO",
+    "S100N29A"
   ]
 }

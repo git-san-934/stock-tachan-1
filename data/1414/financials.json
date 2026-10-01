@@ -2,24 +2,10 @@
   "code": "1414",
   "name": "ショーボンドホールディングス株式会社",
   "edinet_code": "E00329",
-  "latest_doc_id": "S100WQS8",
-  "latest_period_end": "2025-06-30",
-  "shares_outstanding": 54745180.0,
+  "latest_doc_id": "S100Z3O3",
+  "latest_period_end": "2026-06-30",
+  "shares_outstanding": 218980720.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 52334000000.0,
-      "ordinary": 9648000000.0,
-      "net_income": 6267000000.0,
-      "equity": 63701000000.0,
-      "assets": 77327000000.0,
-      "equity_ratio": 0.824,
-      "roe": 0.1,
-      "eps": 116.43,
-      "bps": 1183.4,
-      "ocf": 4386000000.0,
-      "cash": 16981000000.0
-    },
     {
       "fy": 2017,
       "sales": 53250000000.0,
@@ -99,8 +85,8 @@
       "assets": 117423000000.0,
       "equity_ratio": 0.802,
       "roe": 0.134,
-      "eps": 231.06,
-      "bps": 1768.42,
+      "eps": 57.77,
+      "bps": 442.11,
       "ocf": 7834000000.0,
       "cash": 27023000000.0
     },
@@ -113,8 +99,8 @@
       "assets": 122280000000.0,
       "equity_ratio": 0.802,
       "roe": 0.134,
-      "eps": 243.53,
-      "bps": 1862.41,
+      "eps": 60.88,
+      "bps": 465.6,
       "ocf": 3751000000.0,
       "cash": 22587000000.0
     },
@@ -127,8 +113,8 @@
       "assets": 130141000000.0,
       "equity_ratio": 0.792,
       "roe": 0.142,
-      "eps": 273.73,
-      "bps": 1981.15,
+      "eps": 68.43,
+      "bps": 495.29,
       "ocf": 19406000000.0,
       "cash": 35304000000.0
     },
@@ -141,22 +127,36 @@
       "assets": 129155000000.0,
       "equity_ratio": 0.814,
       "roe": 0.145,
-      "eps": 292.03,
-      "bps": 2058.03,
+      "eps": 73.01,
+      "bps": 514.51,
       "ocf": 9473000000.0,
       "cash": 32523000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 89204000000.0,
+      "ordinary": 21485000000.0,
+      "net_income": 15439000000.0,
+      "equity": 108376000000.0,
+      "assets": 129858000000.0,
+      "equity_ratio": 0.823,
+      "roe": 0.146,
+      "eps": 76.08,
+      "bps": 533.19,
+      "ocf": 19330000000.0,
+      "cash": 37247000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 32523000000.0,
+    "cash_deposits": 25760000000.0,
     "receivables": null,
-    "inventories": 1052000000.0,
-    "ppe": 16035000000.0,
-    "intangibles": 288000000.0,
-    "investments_other": 12591000000.0,
-    "total_assets": 129155000000.0,
-    "total_liabilities": 22763000000.0,
-    "net_assets_bs": 106392000000.0,
+    "inventories": 1171000000.0,
+    "ppe": 16511000000.0,
+    "intangibles": 259000000.0,
+    "investments_other": 14116000000.0,
+    "total_assets": 129858000000.0,
+    "total_liabilities": 21481000000.0,
+    "net_assets_bs": 108376000000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQS8",
-    "S100JR7R"
+    "S100Z3O3",
+    "S100MIC2"
   ]
 }

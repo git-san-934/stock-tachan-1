@@ -5,16 +5,16 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 4,
-    "name": "過熱",
-    "label": "④ 過熱",
+    "num": 5,
+    "name": "高原",
+    "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.72,
+    "level": 0.718,
     "momentum": 0.891
   },
-  "as_of_price": "2026-06-17",
-  "price": 317.0,
-  "market_cap_oku": 18,
+  "as_of_price": "2026-07-03",
+  "price": 316.0,
+  "market_cap_oku": 17,
   "fy_range": [
     2017,
     2026
@@ -133,8 +133,8 @@
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.18,
-    "price_drawdown_10y": 0.635
+    "price_pctile_10y": 0.172,
+    "price_drawdown_10y": 0.636
   },
   "structural": {
     "sales_cagr": 0.0755,
@@ -155,7 +155,7 @@
     "normalized_margin": 0.0637,
     "normalized_ordinary": 54333863.8,
     "normalized_eps": 6.68,
-    "normalized_per": 47.4,
+    "normalized_per": 47.3,
     "midcycle_per": 12.0,
     "fair_value": 80.2,
     "expected_return_x": 0.25,
@@ -164,7 +164,7 @@
   "liquidation": {
     "value": 1216994100.0,
     "per_share": 213.8,
-    "downside_to_liquidation": 0.326
+    "downside_to_liquidation": 0.323
   },
   "checklist": {
     "A_cycle_not_structural": {

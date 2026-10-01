@@ -2,22 +2,10 @@
   "code": "6597",
   "name": "ＨＰＣシステムズ株式会社",
   "edinet_code": "E35114",
-  "latest_doc_id": "S100WS3O",
-  "latest_period_end": "2025-06-30",
-  "shares_outstanding": 4367000.0,
+  "latest_doc_id": "S100Z4KT",
+  "latest_period_end": "2026-06-30",
+  "shares_outstanding": 4375500.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 2895869000.0,
-      "ordinary": 75156000.0,
-      "net_income": 38994000.0,
-      "equity": 479822000.0,
-      "assets": 1184537000.0,
-      "equity_ratio": 0.4051,
-      "roe": 0.0848,
-      "eps": 4826.11,
-      "bps": 59383.97
-    },
     {
       "fy": 2017,
       "sales": 3900793000.0,
@@ -81,8 +69,8 @@
       "net_income": 447082000.0,
       "equity": 1732162000.0,
       "assets": 3281530000.0,
-      "equity_ratio": 0.528,
-      "roe": 0.281,
+      "equity_ratio": 0.5277,
+      "roe": 0.2807,
       "eps": 107.87,
       "bps": 416.9,
       "ocf": 426187000.0,
@@ -143,21 +131,35 @@
       "bps": 627.56,
       "ocf": 1336982000.0,
       "cash": 1970239000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 7906406000.0,
+      "ordinary": 685335000.0,
+      "net_income": 455540000.0,
+      "equity": 2414414000.0,
+      "assets": 11423053000.0,
+      "equity_ratio": 0.211,
+      "roe": 0.182,
+      "eps": 119.57,
+      "bps": 624.3,
+      "ocf": -7775052000.0,
+      "cash": 737148000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 2082421000.0,
+    "cash_deposits": 762648000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 118277000.0,
-    "intangibles": 24336000.0,
-    "investments_other": 210703000.0,
-    "total_assets": 4524219000.0,
-    "total_liabilities": 1919995000.0,
-    "net_assets_bs": 2604223000.0,
-    "short_loans": null,
-    "current_lt_loans": 244432000.0,
-    "long_loans": 281250000.0,
+    "ppe": 119647000.0,
+    "intangibles": 25894000.0,
+    "investments_other": 188137000.0,
+    "total_assets": 11423053000.0,
+    "total_liabilities": 9008639000.0,
+    "net_assets_bs": 2414414000.0,
+    "short_loans": 7490000000.0,
+    "current_lt_loans": 175000000.0,
+    "long_loans": 106250000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -165,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WS3O",
-    "S100JS7N"
+    "S100Z4KT",
+    "S100MILA"
   ]
 }

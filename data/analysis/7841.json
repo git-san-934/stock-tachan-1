@@ -9,11 +9,11 @@
     "name": "後退",
     "label": "⑥ 後退",
     "zone": "sell",
-    "level": 0.48,
+    "level": 0.483,
     "momentum": -0.673
   },
-  "as_of_price": "2026-06-17",
-  "price": 1089.0,
+  "as_of_price": "2026-07-03",
+  "price": 1090.0,
   "market_cap_oku": 102,
   "fy_range": [
     2016,
@@ -125,8 +125,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.803,
-    "price_drawdown_10y": 0.173
+    "price_pctile_10y": 0.811,
+    "price_drawdown_10y": 0.172
   },
   "structural": {
     "sales_cagr": 0.0533,
@@ -156,7 +156,7 @@
   "liquidation": {
     "value": 13493525800.0,
     "per_share": 1429.2,
-    "downside_to_liquidation": -0.312
+    "downside_to_liquidation": -0.311
   },
   "checklist": {
     "A_cycle_not_structural": {

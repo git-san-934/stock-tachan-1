@@ -2,24 +2,10 @@
   "code": "3041",
   "name": "株式会社ビューティカダンホールディングス",
   "edinet_code": "E05597",
-  "latest_doc_id": "S100WRES",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z3BY",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 5076000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 5762623000.0,
-      "ordinary": 137116000.0,
-      "net_income": 75420000.0,
-      "equity": 572242000.0,
-      "assets": 2884384000.0,
-      "equity_ratio": 0.196,
-      "roe": 0.136,
-      "eps": 18.04,
-      "bps": 139.71,
-      "ocf": -59804000.0,
-      "cash": 1096736000.0
-    },
     {
       "fy": 2017,
       "sales": 5680644000.0,
@@ -145,29 +131,43 @@
       "bps": 149.04,
       "ocf": -32589000.0,
       "cash": 1219870000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 7302607000.0,
+      "ordinary": -181363000.0,
+      "net_income": -174427000.0,
+      "equity": 417112000.0,
+      "assets": 2412303000.0,
+      "equity_ratio": 0.173,
+      "roe": -0.34,
+      "eps": -42.54,
+      "bps": 101.72,
+      "ocf": -198197000.0,
+      "cash": 760120000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1219870000.0,
+    "cash_deposits": 760120000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 577221000.0,
-    "intangibles": 70160000.0,
-    "investments_other": 275394000.0,
-    "total_assets": 2897564000.0,
-    "total_liabilities": 2287264000.0,
-    "net_assets_bs": 610300000.0,
-    "short_loans": 530000000.0,
-    "current_lt_loans": 198215000.0,
-    "long_loans": 765007000.0,
-    "bonds": 40000000.0,
+    "ppe": 563248000.0,
+    "intangibles": 54269000.0,
+    "investments_other": 294465000.0,
+    "total_assets": 2412303000.0,
+    "total_liabilities": 1995190000.0,
+    "net_assets_bs": 417112000.0,
+    "short_loans": 570000000.0,
+    "current_lt_loans": 193736000.0,
+    "long_loans": 564294000.0,
+    "bonds": 20000000.0,
     "current_bonds": 20000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WRES",
-    "S100JS4X"
+    "S100Z3BY",
+    "S100MHPY"
   ]
 }

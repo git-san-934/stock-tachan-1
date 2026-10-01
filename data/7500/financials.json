@@ -2,24 +2,10 @@
   "code": "7500",
   "name": "西川計測株式会社",
   "edinet_code": "E02847",
-  "latest_doc_id": "S100WQDH",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z3XS",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 3432475.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 26232349000.0,
-      "ordinary": 1382379000.0,
-      "net_income": 876712000.0,
-      "equity": 7267223000.0,
-      "assets": 17762762000.0,
-      "equity_ratio": 0.409,
-      "roe": 0.124,
-      "eps": 256.07,
-      "bps": 2122.67,
-      "ocf": -441655000.0,
-      "cash": 6057459000.0
-    },
     {
       "fy": 2017,
       "sales": 28661407000.0,
@@ -145,18 +131,32 @@
       "bps": 6045.1,
       "ocf": 2802612000.0,
       "cash": 9606995000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 45220147000.0,
+      "ordinary": 4713777000.0,
+      "net_income": 3293127000.0,
+      "equity": 25622576000.0,
+      "assets": 42562813000.0,
+      "equity_ratio": 0.602,
+      "roe": 0.143,
+      "eps": 971.35,
+      "bps": 7554.4,
+      "ocf": 4188783000.0,
+      "cash": 11669897000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 8606995000.0,
+    "cash_deposits": 11669897000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 326349000.0,
-    "intangibles": 65418000.0,
-    "investments_other": 11034047000.0,
-    "total_assets": 33881559000.0,
-    "total_liabilities": 13401261000.0,
-    "net_assets_bs": 20480298000.0,
+    "ppe": 320802000.0,
+    "intangibles": 94502000.0,
+    "investments_other": 15241199000.0,
+    "total_assets": 42562813000.0,
+    "total_liabilities": 16940237000.0,
+    "net_assets_bs": 25622576000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQDH",
-    "S100JRTG"
+    "S100Z3XS",
+    "S100MI75"
   ]
 }

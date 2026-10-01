@@ -2,9 +2,9 @@
   "code": "6227",
   "name": "AIメカテック株式会社",
   "edinet_code": "E36750",
-  "latest_doc_id": "S100WQVH",
-  "latest_period_end": "2025-06-30",
-  "shares_outstanding": 6283000.0,
+  "latest_doc_id": "S100Z3FB",
+  "latest_period_end": "2026-06-30",
+  "shares_outstanding": 18849000.0,
   "annual": [
     {
       "fy": 2017,
@@ -81,8 +81,8 @@
       "assets": 18836159000.0,
       "equity_ratio": 0.427,
       "roe": 0.061,
-      "eps": 84.96,
-      "bps": 1428.85,
+      "eps": 28.32,
+      "bps": 476.28,
       "ocf": 698089000.0,
       "cash": 2430391000.0
     },
@@ -95,8 +95,8 @@
       "assets": 22134054000.0,
       "equity_ratio": 0.406,
       "roe": 0.14,
-      "eps": 211.91,
-      "bps": 1595.88,
+      "eps": 70.64,
+      "bps": 531.96,
       "ocf": -692268000.0,
       "cash": 2713839000.0
     },
@@ -109,8 +109,8 @@
       "assets": 22774280000.0,
       "equity_ratio": 0.481,
       "roe": 0.011,
-      "eps": 19.4,
-      "bps": 1765.56,
+      "eps": 6.47,
+      "bps": 588.52,
       "ocf": -1131034000.0,
       "cash": 2873563000.0
     },
@@ -123,25 +123,39 @@
       "assets": 27373524000.0,
       "equity_ratio": 0.397,
       "roe": 0.031,
-      "eps": 54.62,
-      "bps": 1753.97,
+      "eps": 18.21,
+      "bps": 584.66,
       "ocf": 1526612000.0,
       "cash": 3647468000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 35244230000.0,
+      "ordinary": 5636987000.0,
+      "net_income": 3560289000.0,
+      "equity": 14490986000.0,
+      "assets": 30048412000.0,
+      "equity_ratio": 0.482,
+      "roe": 0.281,
+      "eps": 189.61,
+      "bps": 770.32,
+      "ocf": 11184066000.0,
+      "cash": 8572363000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3647468000.0,
+    "cash_deposits": 8572363000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 3162641000.0,
-    "intangibles": 209994000.0,
-    "investments_other": 351779000.0,
-    "total_assets": 27373524000.0,
-    "total_liabilities": 16512394000.0,
-    "net_assets_bs": 10861129000.0,
-    "short_loans": 4700000000.0,
-    "current_lt_loans": 260750000.0,
-    "long_loans": 3431250000.0,
+    "ppe": 4080349000.0,
+    "intangibles": 161841000.0,
+    "investments_other": 1403750000.0,
+    "total_assets": 30048412000.0,
+    "total_liabilities": 15557425000.0,
+    "net_assets_bs": 14490986000.0,
+    "short_loans": 500000000.0,
+    "current_lt_loans": 175000000.0,
+    "long_loans": 3181250000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -149,7 +163,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQVH",
+    "S100Z3FB",
     "S100MIK5"
   ]
 }

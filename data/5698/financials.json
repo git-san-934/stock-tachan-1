@@ -2,24 +2,10 @@
   "code": "5698",
   "name": "株式会社エンビプロ・ホールディングス",
   "edinet_code": "E27868",
-  "latest_doc_id": "S100WR6T",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z2QT",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 30317388.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 29130578000.0,
-      "ordinary": 853110000.0,
-      "net_income": 629099000.0,
-      "equity": 8293283000.0,
-      "assets": 15027240000.0,
-      "equity_ratio": 0.534,
-      "roe": 0.08,
-      "eps": 48.63,
-      "bps": 620.71,
-      "ocf": 2534932000.0,
-      "cash": 2852568000.0
-    },
     {
       "fy": 2017,
       "sales": 29122913000.0,
@@ -85,8 +71,8 @@
       "assets": 26548686000.0,
       "equity_ratio": 0.488,
       "roe": 0.121,
-      "eps": 50.57,
-      "bps": 438.86,
+      "eps": 101.15,
+      "bps": 877.72,
       "ocf": -252267000.0,
       "cash": 7117207000.0
     },
@@ -145,21 +131,35 @@
       "bps": 589.7,
       "ocf": 3469840000.0,
       "cash": 6864178000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 44430241000.0,
+      "ordinary": 3582346000.0,
+      "net_income": 2423803000.0,
+      "equity": 19129859000.0,
+      "assets": 34712571000.0,
+      "equity_ratio": 0.541,
+      "roe": 0.136,
+      "eps": 85.16,
+      "bps": 659.26,
+      "ocf": 3071677000.0,
+      "cash": 7386212000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 7007668000.0,
+    "cash_deposits": 7497517000.0,
     "receivables": null,
-    "inventories": 3249531000.0,
-    "ppe": 10975856000.0,
-    "intangibles": 186491000.0,
-    "investments_other": 4262533000.0,
-    "total_assets": 31299404000.0,
-    "total_liabilities": 13989514000.0,
-    "net_assets_bs": 17309889000.0,
-    "short_loans": 2890000000.0,
-    "current_lt_loans": 982078000.0,
-    "long_loans": 3649178000.0,
+    "inventories": 4532134000.0,
+    "ppe": 10773644000.0,
+    "intangibles": 196562000.0,
+    "investments_other": 4676849000.0,
+    "total_assets": 34712571000.0,
+    "total_liabilities": 15582712000.0,
+    "net_assets_bs": 19129859000.0,
+    "short_loans": 2430000000.0,
+    "current_lt_loans": 1056266000.0,
+    "long_loans": 3067712000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WR6T",
-    "S100JRVZ"
+    "S100Z2QT",
+    "S100MHJY"
   ]
 }

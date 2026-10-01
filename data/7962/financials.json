@@ -2,24 +2,10 @@
   "code": "7962",
   "name": "株式会社キングジム",
   "edinet_code": "E02398",
-  "latest_doc_id": "S100WOZY",
-  "latest_period_end": "2025-06-20",
+  "latest_doc_id": "S100Z29T",
+  "latest_period_end": "2026-06-20",
   "shares_outstanding": 31459692.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 34138204000.0,
-      "ordinary": 1313683000.0,
-      "net_income": 809163000.0,
-      "equity": 19247425000.0,
-      "assets": 26993159000.0,
-      "equity_ratio": 0.703,
-      "roe": 0.042,
-      "eps": 28.47,
-      "bps": 667.56,
-      "ocf": 460515000.0,
-      "cash": 4032840000.0
-    },
     {
       "fy": 2017,
       "sales": 34627821000.0,
@@ -145,21 +131,35 @@
       "bps": 852.06,
       "ocf": 1468981000.0,
       "cash": 6399455000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 39134788000.0,
+      "ordinary": 1510944000.0,
+      "net_income": 1000443000.0,
+      "equity": 26232694000.0,
+      "assets": 37352086000.0,
+      "equity_ratio": 0.7,
+      "roe": 0.04,
+      "eps": 35.54,
+      "bps": 928.46,
+      "ocf": 2114256000.0,
+      "cash": 6363511000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 6831528000.0,
+    "cash_deposits": 6832976000.0,
     "receivables": null,
-    "inventories": 9700866000.0,
-    "ppe": 4111615000.0,
-    "intangibles": 1824230000.0,
-    "investments_other": 5513877000.0,
-    "total_assets": 35513167000.0,
-    "total_liabilities": 11460879000.0,
-    "net_assets_bs": 24052288000.0,
-    "short_loans": 4540000000.0,
+    "inventories": 9232373000.0,
+    "ppe": 4189540000.0,
+    "intangibles": 1646702000.0,
+    "investments_other": 7210375000.0,
+    "total_assets": 37352086000.0,
+    "total_liabilities": 11119391000.0,
+    "net_assets_bs": 26232694000.0,
+    "short_loans": 3500000000.0,
     "current_lt_loans": 437806000.0,
-    "long_loans": 1300482000.0,
+    "long_loans": 862676000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WOZY",
-    "S100JPRE"
+    "S100Z29T",
+    "S100MG7J"
   ]
 }

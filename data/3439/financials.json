@@ -2,24 +2,10 @@
   "code": "3439",
   "name": "株式会社三ツ知",
   "edinet_code": "E02491",
-  "latest_doc_id": "S100WQN3",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z3JA",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 5304040.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 13380939000.0,
-      "ordinary": 621045000.0,
-      "net_income": -24916000.0,
-      "equity": 7098879000.0,
-      "assets": 14824965000.0,
-      "equity_ratio": 0.479,
-      "roe": -0.003,
-      "eps": -9.84,
-      "bps": 2803.92,
-      "ocf": 1273809000.0,
-      "cash": 3813814000.0
-    },
     {
       "fy": 2017,
       "sales": 13440253000.0,
@@ -85,8 +71,8 @@
       "assets": 17009418000.0,
       "equity_ratio": 0.507,
       "roe": 0.05,
-      "eps": 82.15,
-      "bps": 1704.78,
+      "eps": 164.31,
+      "bps": 3409.56,
       "ocf": 1455546000.0,
       "cash": 4006996000.0
     },
@@ -145,29 +131,43 @@
       "bps": 2069.19,
       "ocf": 885795000.0,
       "cash": 3988737000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 12570107000.0,
+      "ordinary": 464339000.0,
+      "net_income": 213154000.0,
+      "equity": 10347407000.0,
+      "assets": 15633452000.0,
+      "equity_ratio": 0.662,
+      "roe": 0.021,
+      "eps": 45.62,
+      "bps": 2212.69,
+      "ocf": 1080674000.0,
+      "cash": 3659214000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 4953411000.0,
-    "receivables": 1812036000.0,
-    "inventories": 1113621000.0,
-    "ppe": 4763832000.0,
-    "intangibles": 100912000.0,
-    "investments_other": 640807000.0,
-    "total_assets": 15858257000.0,
-    "total_liabilities": 6211104000.0,
-    "net_assets_bs": 9647152000.0,
-    "short_loans": 2000000000.0,
-    "current_lt_loans": 492977000.0,
-    "long_loans": 908527000.0,
+    "cash_deposits": 4704521000.0,
+    "receivables": 1747633000.0,
+    "inventories": 1299404000.0,
+    "ppe": 4556284000.0,
+    "intangibles": 252924000.0,
+    "investments_other": 839424000.0,
+    "total_assets": 15633452000.0,
+    "total_liabilities": 5286044000.0,
+    "net_assets_bs": 10347407000.0,
+    "short_loans": 1300000000.0,
+    "current_lt_loans": 330774000.0,
+    "long_loans": 925353000.0,
     "bonds": null,
-    "current_bonds": 50000000.0,
+    "current_bonds": null,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQN3",
-    "S100JQLE"
+    "S100Z3JA",
+    "S100MHZ6"
   ]
 }

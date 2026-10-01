@@ -2,24 +2,10 @@
   "code": "6920",
   "name": "レーザーテック株式会社",
   "edinet_code": "E01991",
-  "latest_doc_id": "S100WQ7F",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z32V",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 94286400.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 15291790000.0,
-      "ordinary": 4575466000.0,
-      "net_income": 3227958000.0,
-      "equity": 21808296000.0,
-      "assets": 25870073000.0,
-      "equity_ratio": 0.842,
-      "roe": 0.155,
-      "eps": 71.59,
-      "bps": 483.19,
-      "ocf": 3083029000.0,
-      "cash": 7967900000.0
-    },
     {
       "fy": 2017,
       "sales": 17278121000.0,
@@ -78,17 +64,17 @@
     },
     {
       "fy": 2021,
-      "sales": 70248000000.0,
-      "ordinary": 26438000000.0,
-      "net_income": 19250000000.0,
-      "equity": 55188000000.0,
-      "assets": 118725000000.0,
+      "sales": 70248325000.0,
+      "ordinary": 26438994000.0,
+      "net_income": 19250323000.0,
+      "equity": 55188309000.0,
+      "assets": 118725385000.0,
       "equity_ratio": 0.465,
       "roe": 0.408,
       "eps": 213.47,
       "bps": 611.76,
-      "ocf": 10488000000.0,
-      "cash": 27849000000.0
+      "ocf": 10488732000.0,
+      "cash": 27849721000.0
     },
     {
       "fy": 2022,
@@ -145,18 +131,32 @@
       "bps": 2327.06,
       "ocf": 77874000000.0,
       "cash": 86087000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 230485000000.0,
+      "ordinary": 107895000000.0,
+      "net_income": 77485000000.0,
+      "equity": 246850000000.0,
+      "assets": 336650000000.0,
+      "equity_ratio": 0.733,
+      "roe": 0.339,
+      "eps": 862.99,
+      "bps": 2753.84,
+      "ocf": 48540000000.0,
+      "cash": 91503000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 86087000000.0,
-    "receivables": 24790000000.0,
+    "cash_deposits": 91503000000.0,
+    "receivables": 26963000000.0,
     "inventories": null,
-    "ppe": 30285000000.0,
-    "intangibles": 2451000000.0,
-    "investments_other": 10003000000.0,
-    "total_assets": 329601000000.0,
-    "total_liabilities": 119701000000.0,
-    "net_assets_bs": 209900000000.0,
+    "ppe": 29255000000.0,
+    "intangibles": 1251000000.0,
+    "investments_other": 11061000000.0,
+    "total_assets": 336650000000.0,
+    "total_liabilities": 89800000000.0,
+    "net_assets_bs": 246850000000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQ7F",
-    "S100JRT9"
+    "S100Z32V",
+    "S100MI7Y"
   ]
 }

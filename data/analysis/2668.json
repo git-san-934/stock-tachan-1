@@ -12,8 +12,8 @@
     "level": 0.98,
     "momentum": 0.179
   },
-  "as_of_price": "2026-06-17",
-  "price": 1261.0,
+  "as_of_price": "2026-07-03",
+  "price": 1262.0,
   "market_cap_oku": 85,
   "fy_range": [
     2017,
@@ -117,7 +117,7 @@
     "market_phase_score": null,
     "market_phase_detail": [],
     "price_pctile_10y": 0.943,
-    "price_drawdown_10y": 0.011
+    "price_drawdown_10y": 0.01
   },
   "structural": {
     "sales_cagr": 0.0064,

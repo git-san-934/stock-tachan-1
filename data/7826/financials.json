@@ -2,24 +2,10 @@
   "code": "7826",
   "name": "株式会社フルヤ金属",
   "edinet_code": "E02485",
-  "latest_doc_id": "S100WR44",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z403",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 25389636.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 17382000000.0,
-      "ordinary": 817000000.0,
-      "net_income": 341000000.0,
-      "equity": 14973000000.0,
-      "assets": 19196000000.0,
-      "equity_ratio": 0.777,
-      "roe": 0.023,
-      "eps": 47.56,
-      "bps": 2078.86,
-      "ocf": 1044000000.0,
-      "cash": 1027000000.0
-    },
     {
       "fy": 2017,
       "sales": 14742000000.0,
@@ -85,8 +71,8 @@
       "assets": 55690000000.0,
       "equity_ratio": 0.507,
       "roe": 0.324,
-      "eps": 342.24,
-      "bps": 1350.39,
+      "eps": 1026.73,
+      "bps": 4051.17,
       "ocf": -3450000000.0,
       "cash": 4262000000.0
     },
@@ -145,21 +131,35 @@
       "bps": 2622.14,
       "ocf": 921000000.0,
       "cash": 13044000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 100139000000.0,
+      "ordinary": 24664000000.0,
+      "net_income": 16034000000.0,
+      "equity": 78498000000.0,
+      "assets": 142960000000.0,
+      "equity_ratio": 0.548,
+      "roe": 0.225,
+      "eps": 652.0,
+      "bps": 3185.12,
+      "ocf": 15763000000.0,
+      "cash": 7600000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 13047000000.0,
+    "cash_deposits": 7602000000.0,
     "receivables": null,
-    "inventories": 4146000000.0,
-    "ppe": 19477000000.0,
-    "intangibles": 2999000000.0,
-    "investments_other": 1679000000.0,
-    "total_assets": 123864000000.0,
-    "total_liabilities": 59284000000.0,
-    "net_assets_bs": 64580000000.0,
-    "short_loans": 13400000000.0,
-    "current_lt_loans": 4374000000.0,
-    "long_loans": 10826000000.0,
+    "inventories": 9791000000.0,
+    "ppe": 21850000000.0,
+    "intangibles": 3798000000.0,
+    "investments_other": 2185000000.0,
+    "total_assets": 142960000000.0,
+    "total_liabilities": 64462000000.0,
+    "net_assets_bs": 78498000000.0,
+    "short_loans": null,
+    "current_lt_loans": 4559000000.0,
+    "long_loans": 9237000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WR44",
-    "S100JR2C"
+    "S100Z403",
+    "S100MHSH"
   ]
 }

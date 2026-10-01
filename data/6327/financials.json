@@ -2,23 +2,10 @@
   "code": "6327",
   "name": "北川精機株式会社",
   "edinet_code": "E01713",
-  "latest_doc_id": "S100WQMF",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z4C6",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 8449600.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 3575776000.0,
-      "ordinary": -83297000.0,
-      "net_income": -135016000.0,
-      "equity": 1037656000.0,
-      "assets": 5919871000.0,
-      "equity_ratio": 0.13,
-      "eps": -19.41,
-      "bps": 110.6,
-      "ocf": 323464000.0,
-      "cash": 1467617000.0
-    },
     {
       "fy": 2017,
       "sales": 4855738000.0,
@@ -144,21 +131,35 @@
       "bps": 623.45,
       "ocf": 323369000.0,
       "cash": 3357105000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 6607792000.0,
+      "ordinary": 1031976000.0,
+      "net_income": 750087000.0,
+      "equity": 6302898000.0,
+      "assets": 10732436000.0,
+      "equity_ratio": 0.587,
+      "roe": 0.1318,
+      "eps": 91.92,
+      "bps": 771.68,
+      "ocf": 759370000.0,
+      "cash": 3883587000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3357105000.0,
-    "receivables": 2098476000.0,
-    "inventories": 3624000.0,
-    "ppe": 1844208000.0,
-    "intangibles": 21201000.0,
-    "investments_other": 221934000.0,
-    "total_assets": 8591249000.0,
-    "total_liabilities": 3513639000.0,
-    "net_assets_bs": 5077610000.0,
+    "cash_deposits": 3883587000.0,
+    "receivables": 1437879000.0,
+    "inventories": null,
+    "ppe": 1763488000.0,
+    "intangibles": 19515000.0,
+    "investments_other": 963642000.0,
+    "total_assets": 10732436000.0,
+    "total_liabilities": 4429538000.0,
+    "net_assets_bs": 6302898000.0,
     "short_loans": 1000000000.0,
     "current_lt_loans": 121416000.0,
-    "long_loans": 198881000.0,
+    "long_loans": 77465000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -166,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQMF",
-    "S100JSCO"
+    "S100Z4C6",
+    "S100MI55"
   ]
 }

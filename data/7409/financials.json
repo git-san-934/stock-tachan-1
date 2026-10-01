@@ -2,9 +2,9 @@
   "code": "7409",
   "name": "ＡｅｒｏＥｄｇｅ株式会社",
   "edinet_code": "E38695",
-  "latest_doc_id": "S100WQWW",
-  "latest_period_end": "2025-06-30",
-  "shares_outstanding": 3843379.0,
+  "latest_doc_id": "S100Z4JK",
+  "latest_period_end": "2026-06-30",
+  "shares_outstanding": 12390486.0,
   "annual": [
     {
       "fy": 2019,
@@ -53,8 +53,8 @@
       "assets": 5358096000.0,
       "equity_ratio": 0.177,
       "roe": 0.008,
-      "eps": 2.2,
-      "bps": 285.13,
+      "eps": 0.37,
+      "bps": 47.52,
       "ocf": 38837000.0,
       "cash": 1119296000.0
     },
@@ -67,8 +67,8 @@
       "assets": 5788236000.0,
       "equity_ratio": 0.279,
       "roe": 0.524,
-      "eps": 201.86,
-      "bps": 485.2,
+      "eps": 33.64,
+      "bps": 80.87,
       "ocf": 1077424000.0,
       "cash": 1728427000.0
     },
@@ -81,8 +81,8 @@
       "assets": 7236980000.0,
       "equity_ratio": 0.427,
       "roe": 0.297,
-      "eps": 183.38,
-      "bps": 807.33,
+      "eps": 30.56,
+      "bps": 134.56,
       "ocf": 1391430000.0,
       "cash": 1813651000.0
     },
@@ -95,25 +95,39 @@
       "assets": 8211404000.0,
       "equity_ratio": 0.473,
       "roe": 0.211,
-      "eps": 191.42,
-      "bps": 1011.08,
+      "eps": 31.9,
+      "bps": 168.51,
       "ocf": 1333251000.0,
       "cash": 1573893000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 5084657000.0,
+      "ordinary": 1117905000.0,
+      "net_income": 781015000.0,
+      "equity": 4793994000.0,
+      "assets": 12261369000.0,
+      "equity_ratio": 0.391,
+      "roe": 0.163,
+      "eps": 32.77,
+      "bps": 193.37,
+      "ocf": 2959494000.0,
+      "cash": 2628381000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1573893000.0,
+    "cash_deposits": 2628381000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 4828758000.0,
-    "intangibles": 18784000.0,
-    "investments_other": 350253000.0,
-    "total_assets": 8211404000.0,
-    "total_liabilities": 4321176000.0,
-    "net_assets_bs": 3890227000.0,
+    "ppe": 5952526000.0,
+    "intangibles": 920691000.0,
+    "investments_other": 269466000.0,
+    "total_assets": 12261369000.0,
+    "total_liabilities": 7467374000.0,
+    "net_assets_bs": 4793994000.0,
     "short_loans": null,
-    "current_lt_loans": 210714000.0,
-    "long_loans": 3139286000.0,
+    "current_lt_loans": 388400000.0,
+    "long_loans": 5022509000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -121,7 +135,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQWW",
+    "S100Z4JK",
     "S100RY7W"
   ]
 }

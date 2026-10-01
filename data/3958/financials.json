@@ -2,8 +2,8 @@
   "code": "3958",
   "name": "笹徳印刷株式会社",
   "edinet_code": "E38898",
-  "latest_doc_id": "S100WQWB",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z33V",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 6185000.0,
   "annual": [
     {
@@ -99,21 +99,35 @@
       "bps": 1629.84,
       "ocf": 56792000.0,
       "cash": 610863000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 12223565000.0,
+      "ordinary": 274759000.0,
+      "net_income": 194560000.0,
+      "equity": 9635655000.0,
+      "assets": 15486143000.0,
+      "equity_ratio": 0.622,
+      "roe": 0.021,
+      "eps": 35.24,
+      "bps": 1771.32,
+      "ocf": -147773000.0,
+      "cash": 620738000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 960893000.0,
+    "cash_deposits": 1136718000.0,
     "receivables": null,
-    "inventories": 433144000.0,
-    "ppe": 5034694000.0,
-    "intangibles": 35458000.0,
-    "investments_other": 3816104000.0,
-    "total_assets": 14008998000.0,
-    "total_liabilities": 4860870000.0,
-    "net_assets_bs": 9148127000.0,
-    "short_loans": 350000000.0,
-    "current_lt_loans": 100446000.0,
-    "long_loans": null,
+    "inventories": 517344000.0,
+    "ppe": 5565084000.0,
+    "intangibles": 45983000.0,
+    "investments_other": 4454670000.0,
+    "total_assets": 15486143000.0,
+    "total_liabilities": 5850488000.0,
+    "net_assets_bs": 9635655000.0,
+    "short_loans": 440000000.0,
+    "current_lt_loans": 262680000.0,
+    "long_loans": 612310000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -121,7 +135,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQWB",
+    "S100Z33V",
     "S100RY6P"
   ]
 }

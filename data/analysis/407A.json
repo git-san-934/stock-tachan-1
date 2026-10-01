@@ -1,0 +1,167 @@
+{
+  "code": "407A",
+  "name": "株式会社UNICONホールディングス",
+  "sector33": "建設業",
+  "market": "スタンダード（内国株式）",
+  "profit_basis": "経常利益",
+  "cycle_phase": {
+    "num": 7,
+    "name": "不況",
+    "label": "⑦ 不況",
+    "zone": "buy",
+    "level": 0.237,
+    "momentum": -0.63
+  },
+  "as_of_price": "2026-07-03",
+  "price": 864.0,
+  "market_cap_oku": 85,
+  "fy_range": [
+    2022,
+    2026
+  ],
+  "n_years": 5,
+  "series": {
+    "fy": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "sales": [
+      null,
+      16129963000.0,
+      15611403000.0,
+      17620881000.0,
+      18808443000.0
+    ],
+    "ordinary": [
+      18269000.0,
+      519339000.0,
+      2442231000.0,
+      2469349000.0,
+      414185000.0
+    ],
+    "ordinary_margin": [
+      null,
+      0.0322,
+      0.1564,
+      0.1401,
+      0.022
+    ],
+    "equity_ratio": [
+      0.512,
+      0.47,
+      0.439,
+      0.453,
+      0.446
+    ],
+    "ocf": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "cost_structure": {
+    "variable_cost_ratio": 1.2,
+    "fixed_cost": -6332422222.7,
+    "contribution_margin": -0.2,
+    "breakeven_sales": null,
+    "dol": null,
+    "r2": 0.752,
+    "n_points": 4
+  },
+  "cyclicality": {
+    "score": 0.6,
+    "elasticity": 164.79,
+    "margin_stdev": 0.0704,
+    "has_loss_year": false,
+    "median_margin": 0.0862
+  },
+  "trough": {
+    "score": 0.635,
+    "latest_margin": 0.022,
+    "margin_pctile": 0.25,
+    "market_phase_score": null,
+    "market_phase_detail": [
+      {
+        "key": "japan_iip",
+        "label": "日本 鉱工業生産指数 (OECD 2015=100, 月次)",
+        "hint": "中立",
+        "pctile": 0.535,
+        "yoy": -0.059,
+        "stale": true
+      }
+    ],
+    "price_pctile_10y": 0.214,
+    "price_drawdown_10y": 0.245
+  },
+  "structural": {
+    "sales_cagr": 0.0392,
+    "ok": true,
+    "shrink_flag": false
+  },
+  "survival": {
+    "ok": false,
+    "equity_ratio": 0.446,
+    "min_equity_ratio": 0.439,
+    "net_debt": 6295831000.0,
+    "net_debt_to_equity": 1.22,
+    "survive_years_if_loss": null
+  },
+  "valuation": {
+    "shares_outstanding": 9894900.0,
+    "normalized_sales": 16875422000.0,
+    "normalized_margin": 0.0862,
+    "normalized_ordinary": 1454111392.1,
+    "normalized_eps": 102.87,
+    "normalized_per": 8.4,
+    "midcycle_per": 12.0,
+    "fair_value": 1234.4,
+    "expected_return_x": 1.43,
+    "pbr": 1.66
+  },
+  "liquidation": {
+    "value": 1642702600.0,
+    "per_share": 166.0,
+    "downside_to_liquidation": 0.808
+  },
+  "checklist": {
+    "A_cycle_not_structural": {
+      "mark": "○",
+      "criteria": "○＝売上が長期で減っていない（谷から戻れる見込み）／△＝やや不安／×＝売上が10年で縮小傾向（構造的衰退の疑い）",
+      "note": "売上の10年成長率 +3.9%、直近5年のピーク売上は過去のピークの 9割以上。EV化・脱炭素などで市場そのものが消えていないかは要目視。"
+    },
+    "B_survive_to_next_peak": {
+      "mark": "△",
+      "criteria": "○＝自己資本比率25%以上かつネット有利子負債が自己資本以下／△＝自己資本比率15%以上／×＝それ未満（谷で資金繰りに窮する恐れ）",
+      "note": "自己資本比率 45%（この10年の最低は 44%）、ネット有利子負債は自己資本の 1.22 倍。"
+    },
+    "C_operating_leverage_upside": {
+      "mark": "×",
+      "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.4倍（+43%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
+    }
+  },
+  "auto_score": 45.8,
+  "passes": {
+    "s0_size": false,
+    "s1_cheap": false,
+    "s2_cyclical": true,
+    "s3_trough": true,
+    "s4_structural_ok": true,
+    "s5_survivable": true,
+    "s6_upside": true,
+    "pass_all": false
+  },
+  "catalyst": {
+    "note": "",
+    "kpi": "",
+    "manual_score": null
+  },
+  "phase_manual": {
+    "note": ""
+  }
+}

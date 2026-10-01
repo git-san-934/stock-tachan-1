@@ -2,24 +2,10 @@
   "code": "3140",
   "name": "ＢＲＵＮＯ株式会社",
   "edinet_code": "E21259",
-  "latest_doc_id": "S100WS12",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z4IM",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 14717350.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 6160000000.0,
-      "ordinary": 148000000.0,
-      "net_income": 223000000.0,
-      "equity": 617000000.0,
-      "assets": 3633000000.0,
-      "equity_ratio": 0.167,
-      "roe": 0.472,
-      "eps": 18.92,
-      "bps": 50.94,
-      "ocf": 116000000.0,
-      "cash": 912000000.0
-    },
     {
       "fy": 2017,
       "sales": 7205000000.0,
@@ -145,21 +131,35 @@
       "bps": 363.14,
       "ocf": 497000000.0,
       "cash": 1888000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 12877000000.0,
+      "ordinary": 436000000.0,
+      "net_income": 818000000.0,
+      "equity": 6010000000.0,
+      "assets": 10407000000.0,
+      "equity_ratio": 0.577,
+      "roe": 0.146,
+      "eps": 57.05,
+      "bps": 419.05,
+      "ocf": 2692000000.0,
+      "cash": 3120000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1898000000.0,
+    "cash_deposits": 3130000000.0,
     "receivables": null,
-    "inventories": 2739000000.0,
-    "ppe": 192000000.0,
-    "intangibles": 1355000000.0,
-    "investments_other": 334000000.0,
-    "total_assets": 10507000000.0,
-    "total_liabilities": 5299000000.0,
-    "net_assets_bs": 5208000000.0,
-    "short_loans": 1341000000.0,
-    "current_lt_loans": 210000000.0,
-    "long_loans": 466000000.0,
+    "inventories": 1690000000.0,
+    "ppe": 148000000.0,
+    "intangibles": 1254000000.0,
+    "investments_other": 924000000.0,
+    "total_assets": 10407000000.0,
+    "total_liabilities": 4397000000.0,
+    "net_assets_bs": 6010000000.0,
+    "short_loans": 171000000.0,
+    "current_lt_loans": 170000000.0,
+    "long_loans": 296000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WS12",
-    "S100JREX"
+    "S100Z4IM",
+    "S100MIOS"
   ]
 }

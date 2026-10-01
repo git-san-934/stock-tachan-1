@@ -2,24 +2,10 @@
   "code": "3154",
   "name": "メディアスホールディングス株式会社",
   "edinet_code": "E22995",
-  "latest_doc_id": "S100WQP5",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z48T",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 22238217.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 158400395000.0,
-      "ordinary": 1449437000.0,
-      "net_income": 899912000.0,
-      "equity": 9290431000.0,
-      "assets": 47936988000.0,
-      "equity_ratio": 0.194,
-      "roe": 0.101,
-      "eps": 138.78,
-      "bps": 1432.76,
-      "ocf": 2628060000.0,
-      "cash": 5501055000.0
-    },
     {
       "fy": 2017,
       "sales": 162654100000.0,
@@ -78,11 +64,11 @@
     },
     {
       "fy": 2021,
-      "sales": 213329593000.0,
+      "sales": 246787302000.0,
       "ordinary": 3176970000.0,
       "net_income": 2065996000.0,
       "equity": 15843153000.0,
-      "assets": 84479914000.0,
+      "assets": 84437162000.0,
       "equity_ratio": 0.188,
       "roe": 0.139,
       "eps": 94.81,
@@ -145,29 +131,43 @@
       "bps": 920.89,
       "ocf": 7011529000.0,
       "cash": 14320367000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 302336775000.0,
+      "ordinary": 2306403000.0,
+      "net_income": 944092000.0,
+      "equity": 20746745000.0,
+      "assets": 112594534000.0,
+      "equity_ratio": 0.184,
+      "roe": 0.046,
+      "eps": 42.45,
+      "bps": 932.55,
+      "ocf": 374267000.0,
+      "cash": 10033053000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 14333767000.0,
-    "receivables": 57988850000.0,
-    "inventories": 13600867000.0,
-    "ppe": 13100283000.0,
-    "intangibles": 2427681000.0,
-    "investments_other": 8444136000.0,
-    "total_assets": 113024980000.0,
-    "total_liabilities": 92546850000.0,
-    "net_assets_bs": 20478129000.0,
-    "short_loans": 16755998000.0,
+    "cash_deposits": 10051053000.0,
+    "receivables": 58565803000.0,
+    "inventories": 14318178000.0,
+    "ppe": 12772735000.0,
+    "intangibles": 1687968000.0,
+    "investments_other": 8037907000.0,
+    "total_assets": 112594534000.0,
+    "total_liabilities": 91847789000.0,
+    "net_assets_bs": 20746745000.0,
+    "short_loans": 14806736000.0,
     "current_lt_loans": null,
-    "long_loans": 4471997000.0,
+    "long_loans": 3584736000.0,
     "bonds": null,
-    "current_bonds": 8000000.0,
+    "current_bonds": null,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQP5",
-    "S100JS7R"
+    "S100Z48T",
+    "S100MIHH"
   ]
 }

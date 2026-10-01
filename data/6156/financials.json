@@ -2,24 +2,10 @@
   "code": "6156",
   "name": "株式会社エーワン精密",
   "edinet_code": "E02343",
-  "latest_doc_id": "S100WQRX",
-  "latest_period_end": "2025-06-30",
+  "latest_doc_id": "S100Z4CW",
+  "latest_period_end": "2026-06-30",
   "shares_outstanding": 5300000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 1925952000.0,
-      "ordinary": 544808000.0,
-      "net_income": 561834000.0,
-      "equity": 7338862000.0,
-      "assets": 8071240000.0,
-      "equity_ratio": 0.909,
-      "roe": 0.078,
-      "eps": 117.08,
-      "bps": 1529.31,
-      "ocf": 471938000.0,
-      "cash": 459163000.0
-    },
     {
       "fy": 2017,
       "sales": 1932444000.0,
@@ -145,18 +131,32 @@
       "bps": 1491.04,
       "ocf": 151438000.0,
       "cash": 433389000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 1682072000.0,
+      "ordinary": 287647000.0,
+      "net_income": 200502000.0,
+      "equity": 7403505000.0,
+      "assets": 8121730000.0,
+      "equity_ratio": 0.912,
+      "roe": 0.027,
+      "eps": 39.84,
+      "bps": 1469.48,
+      "ocf": 547048000.0,
+      "cash": 759598000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 4676064000.0,
+    "cash_deposits": 4104345000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 802009000.0,
-    "intangibles": 50728000.0,
-    "investments_other": 1858452000.0,
-    "total_assets": 8058590000.0,
-    "total_liabilities": 573243000.0,
-    "net_assets_bs": 7485347000.0,
+    "ppe": 838624000.0,
+    "intangibles": 41409000.0,
+    "investments_other": 2506444000.0,
+    "total_assets": 8121730000.0,
+    "total_liabilities": 718224000.0,
+    "net_assets_bs": 7403505000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WQRX",
-    "S100JQNS"
+    "S100Z4CW",
+    "S100MGLI"
   ]
 }
