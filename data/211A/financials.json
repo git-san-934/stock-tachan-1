@@ -2,8 +2,8 @@
   "code": "211A",
   "name": "株式会社カドス・コーポレーション",
   "edinet_code": "E39729",
-  "latest_doc_id": "S100WW30",
-  "latest_period_end": "2025-07-31",
+  "latest_doc_id": "S100Z7YE",
+  "latest_period_end": "2026-07-31",
   "shares_outstanding": 1012500.0,
   "annual": [
     {
@@ -89,21 +89,35 @@
       "bps": 4331.24,
       "ocf": 786930000.0,
       "cash": 1009824000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 5883646000.0,
+      "ordinary": 449133000.0,
+      "net_income": 314988000.0,
+      "equity": 4525081000.0,
+      "assets": 9507191000.0,
+      "equity_ratio": 0.476,
+      "roe": 0.071,
+      "eps": 312.83,
+      "bps": 4494.07,
+      "ocf": 302453000.0,
+      "cash": 542226000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1009824000.0,
+    "cash_deposits": 542226000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 4422710000.0,
-    "intangibles": 351841000.0,
-    "investments_other": 1048842000.0,
-    "total_assets": 7821551000.0,
-    "total_liabilities": 3460423000.0,
-    "net_assets_bs": 4361128000.0,
-    "short_loans": null,
+    "ppe": 6258325000.0,
+    "intangibles": 322820000.0,
+    "investments_other": 1172130000.0,
+    "total_assets": 9507191000.0,
+    "total_liabilities": 4982110000.0,
+    "net_assets_bs": 4525081000.0,
+    "short_loans": 300000000.0,
     "current_lt_loans": null,
-    "long_loans": 540183000.0,
+    "long_loans": 2094734000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -111,7 +125,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WW30",
+    "S100Z7YE",
     "S100UL09"
   ]
 }

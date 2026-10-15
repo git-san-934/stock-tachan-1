@@ -1,7 +1,7 @@
 {
   "symbol": "168A.T",
-  "as_of": "2026-07-03",
-  "latest": 1091.0,
+  "as_of": "2026-07-17",
+  "latest": 1048.0,
   "monthly": [
     [
       "2024-04",
@@ -124,9 +124,9 @@
       1088.0
     ]
   ],
-  "pctile_10y": 0.516,
-  "drawdown_from_peak_10y": 0.268,
-  "chg_1y": -0.144,
+  "pctile_10y": 0.355,
+  "drawdown_from_peak_10y": 0.297,
+  "chg_1y": -0.178,
   "currency": "JPY",
   "latest_source": "jquants"
 }

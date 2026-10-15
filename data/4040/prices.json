@@ -1,7 +1,7 @@
 {
   "symbol": "4040.T",
-  "as_of": "2026-07-03",
-  "latest": 3610.0,
+  "as_of": "2026-07-17",
+  "latest": 3495.0,
   "monthly": [
     [
       "2023-04",
@@ -172,9 +172,9 @@
       3965.0
     ]
   ],
-  "pctile_10y": 0.698,
-  "drawdown_from_peak_10y": 0.307,
-  "chg_1y": 0.355,
+  "pctile_10y": 0.674,
+  "drawdown_from_peak_10y": 0.329,
+  "chg_1y": 0.312,
   "currency": "JPY",
   "latest_source": "jquants"
 }

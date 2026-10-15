@@ -1,7 +1,7 @@
 {
   "symbol": "542A.T",
-  "as_of": "2026-07-03",
-  "latest": 975.0,
+  "as_of": "2026-07-17",
+  "latest": 1084.0,
   "monthly": [
     [
       "2026-04",
@@ -28,8 +28,8 @@
       1055.0
     ]
   ],
-  "pctile_10y": 0.286,
-  "drawdown_from_peak_10y": 0.106,
+  "pctile_10y": 0.857,
+  "drawdown_from_peak_10y": 0.006,
   "chg_1y": null,
   "currency": "JPY",
   "latest_source": "jquants"

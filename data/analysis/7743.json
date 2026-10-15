@@ -9,11 +9,11 @@
     "name": "底入れ",
     "label": "① 底入れ",
     "zone": "buy",
-    "level": 0.345,
+    "level": 0.342,
     "momentum": -0.003
   },
-  "as_of_price": "2026-07-03",
-  "price": 512.0,
+  "as_of_price": "2026-07-17",
+  "price": 509.0,
   "market_cap_oku": 154,
   "fy_range": [
     2017,
@@ -125,8 +125,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.246,
-    "price_drawdown_10y": 0.756
+    "price_pctile_10y": 0.238,
+    "price_drawdown_10y": 0.757
   },
   "structural": {
     "sales_cagr": 0.0371,
@@ -147,7 +147,7 @@
     "normalized_margin": 0.0478,
     "normalized_ordinary": 1435445210.8,
     "normalized_eps": 33.2,
-    "normalized_per": 15.4,
+    "normalized_per": 15.3,
     "midcycle_per": 12.0,
     "fair_value": 398.4,
     "expected_return_x": 0.78,
@@ -156,7 +156,7 @@
   "liquidation": {
     "value": -3427561100.0,
     "per_share": -113.2,
-    "downside_to_liquidation": 1.221
+    "downside_to_liquidation": 1.222
   },
   "checklist": {
     "A_cycle_not_structural": {

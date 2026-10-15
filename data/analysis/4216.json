@@ -9,12 +9,12 @@
     "name": "後退",
     "label": "⑥ 後退",
     "zone": "sell",
-    "level": 0.743,
+    "level": 0.741,
     "momentum": -0.318
   },
-  "as_of_price": "2026-07-03",
-  "price": 6990.0,
-  "market_cap_oku": 1384,
+  "as_of_price": "2026-07-17",
+  "price": 6090.0,
+  "market_cap_oku": 1205,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0888
   },
   "trough": {
-    "score": 0.223,
+    "score": 0.243,
     "latest_margin": 0.0993,
     "margin_pctile": 0.6,
     "market_phase_score": 0.25,
@@ -133,8 +133,8 @@
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.992,
-    "price_drawdown_10y": 0.026
+    "price_pctile_10y": 0.984,
+    "price_drawdown_10y": 0.152
   },
   "structural": {
     "sales_cagr": 0.0743,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0888,
     "normalized_ordinary": 5684993219.9,
     "normalized_eps": 200.98,
-    "normalized_per": 34.8,
+    "normalized_per": 30.3,
     "midcycle_per": 12.0,
     "fair_value": 2411.8,
-    "expected_return_x": 0.35,
-    "pbr": 1.62
+    "expected_return_x": 0.4,
+    "pbr": 1.41
   },
   "liquidation": {
     "value": 34507300000.0,
     "per_share": 1742.8,
-    "downside_to_liquidation": 0.751
+    "downside_to_liquidation": 0.714
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.3倍（-65%）。営業レバレッジ DOL は 2.69（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-60%）。営業レバレッジ DOL は 2.69（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 40.6,
+  "auto_score": 41.1,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

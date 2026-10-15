@@ -9,12 +9,12 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.992,
+    "level": 0.967,
     "momentum": 0.0
   },
-  "as_of_price": "2026-07-03",
-  "price": 3800.0,
-  "market_cap_oku": 1845,
+  "as_of_price": "2026-07-17",
+  "price": 3405.0,
+  "market_cap_oku": 1653,
   "fy_range": [
     2017,
     2026
@@ -103,7 +103,7 @@
     "median_margin": null
   },
   "trough": {
-    "score": 0.04,
+    "score": 0.1,
     "latest_margin": null,
     "margin_pctile": null,
     "market_phase_score": null,
@@ -117,8 +117,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.992,
-    "price_drawdown_10y": 0.073
+    "price_pctile_10y": 0.967,
+    "price_drawdown_10y": 0.17
   },
   "structural": {
     "sales_cagr": null,
@@ -143,12 +143,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 2.09
+    "pbr": 1.87
   },
   "liquidation": {
     "value": -5587800000.0,
     "per_share": -115.1,
-    "downside_to_liquidation": 1.03
+    "downside_to_liquidation": 1.034
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -167,7 +167,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 42.0,
+  "auto_score": 43.5,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

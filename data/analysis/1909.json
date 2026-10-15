@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.991,
+    "level": 0.985,
     "momentum": 0.783
   },
-  "as_of_price": "2026-07-03",
-  "price": 3695.0,
-  "market_cap_oku": 265,
+  "as_of_price": "2026-07-17",
+  "price": 3690.0,
+  "market_cap_oku": 264,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0718
   },
   "trough": {
-    "score": 0.007,
+    "score": 0.01,
     "latest_margin": 0.136,
     "margin_pctile": 1.0,
     "market_phase_score": 0.0,
@@ -133,8 +133,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.975,
-    "price_drawdown_10y": 0.012
+    "price_pctile_10y": 0.959,
+    "price_drawdown_10y": 0.013
   },
   "structural": {
     "sales_cagr": 0.0775,
@@ -164,7 +164,7 @@
   "liquidation": {
     "value": 15971333200.0,
     "per_share": 2224.1,
-    "downside_to_liquidation": 0.398
+    "downside_to_liquidation": 0.397
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 1.0倍（+4%）。営業レバレッジ DOL は 1.52（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 35.9,
+  "auto_score": 36.0,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

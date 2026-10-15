@@ -9,12 +9,12 @@
     "name": "不況",
     "label": "⑦ 不況",
     "zone": "buy",
-    "level": 0.146,
+    "level": 0.143,
     "momentum": -1.0
   },
-  "as_of_price": "2026-07-03",
-  "price": 124.0,
-  "market_cap_oku": 126,
+  "as_of_price": "2026-07-17",
+  "price": 107.0,
+  "market_cap_oku": 109,
   "fy_range": [
     2016,
     2025
@@ -133,7 +133,7 @@
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.049,
+    "price_pctile_10y": 0.041,
     "price_drawdown_10y": 1.0
   },
   "structural": {
@@ -159,12 +159,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 15.03
+    "pbr": 12.97
   },
   "liquidation": {
     "value": 441109300.0,
     "per_share": 4.3,
-    "downside_to_liquidation": 0.965
+    "downside_to_liquidation": 0.96
   },
   "checklist": {
     "A_cycle_not_structural": {

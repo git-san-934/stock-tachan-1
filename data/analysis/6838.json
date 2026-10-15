@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.804,
+    "level": 0.772,
     "momentum": 1.0
   },
-  "as_of_price": "2026-07-03",
-  "price": 1747.0,
-  "market_cap_oku": 115,
+  "as_of_price": "2026-07-17",
+  "price": 1344.0,
+  "market_cap_oku": 88,
   "fy_range": [
     2017,
     2025
@@ -105,7 +105,7 @@
     "median_margin": -0.0196
   },
   "trough": {
-    "score": 0.164,
+    "score": 0.204,
     "latest_margin": 0.0414,
     "margin_pctile": 0.778,
     "market_phase_score": 0.0,
@@ -127,8 +127,8 @@
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.852,
-    "price_drawdown_10y": 0.399
+    "price_pctile_10y": 0.762,
+    "price_drawdown_10y": 0.538
   },
   "structural": {
     "sales_cagr": 0.0291,
@@ -153,12 +153,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 2.09
+    "pbr": 1.6
   },
   "liquidation": {
     "value": 864718500.0,
     "per_share": 131.3,
-    "downside_to_liquidation": 0.925
+    "downside_to_liquidation": 0.902
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -177,9 +177,9 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 40.4,
+  "auto_score": 41.4,
   "passes": {
-    "s0_size": true,
+    "s0_size": false,
     "s1_cheap": false,
     "s2_cyclical": true,
     "s3_trough": false,

@@ -12,8 +12,8 @@
     "level": 0.737,
     "momentum": 0.278
   },
-  "as_of_price": "2026-07-03",
-  "price": 903.0,
+  "as_of_price": "2026-07-17",
+  "price": 902.0,
   "market_cap_oku": 205,
   "fy_range": [
     2017,
@@ -134,7 +134,7 @@
       }
     ],
     "price_pctile_10y": 0.803,
-    "price_drawdown_10y": 0.227
+    "price_drawdown_10y": 0.228
   },
   "structural": {
     "sales_cagr": -0.0258,
@@ -164,7 +164,7 @@
   "liquidation": {
     "value": 17809000000.0,
     "per_share": 781.9,
-    "downside_to_liquidation": 0.134
+    "downside_to_liquidation": 0.133
   },
   "checklist": {
     "A_cycle_not_structural": {
