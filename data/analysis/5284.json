@@ -9,12 +9,12 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.901,
+    "level": 0.984,
     "momentum": 0.231
   },
-  "as_of_price": "2026-07-17",
-  "price": 2235.0,
-  "market_cap_oku": 140,
+  "as_of_price": "2026-08-04",
+  "price": 2250.0,
+  "market_cap_oku": 141,
   "fy_range": [
     2017,
     2026
@@ -111,30 +111,30 @@
     "median_margin": 0.0918
   },
   "trough": {
-    "score": 0.11,
+    "score": 0.02,
     "latest_margin": 0.1654,
     "margin_pctile": 1.0,
-    "market_phase_score": 0.25,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "crude_brent",
         "label": "原油ブレント ($/bbl, 月次)",
-        "hint": "中立",
-        "pctile": 0.631,
-        "yoy": 0.204,
+        "hint": "山寄り",
+        "pctile": 0.741,
+        "yoy": 0.509,
         "stale": false
       },
       {
         "key": "lng_japan",
         "label": "LNG 日本 ($/mmbtu, 月次)",
         "hint": "山寄り",
-        "pctile": 0.893,
-        "yoy": 0.595,
+        "pctile": 0.931,
+        "yoy": 1.362,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.902,
-    "price_drawdown_10y": 0.063
+    "price_pctile_10y": 0.934,
+    "price_drawdown_10y": 0.056
   },
   "structural": {
     "sales_cagr": -0.0022,
@@ -155,11 +155,11 @@
     "normalized_margin": 0.0918,
     "normalized_ordinary": 2036605709.1,
     "normalized_eps": 226.07,
-    "normalized_per": 9.9,
+    "normalized_per": 10.0,
     "midcycle_per": 12.0,
     "fair_value": 2712.9,
     "expected_return_x": 1.21,
-    "pbr": 0.98
+    "pbr": 0.99
   },
   "liquidation": {
     "value": 1583867600.0,
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 1.2倍（+21%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 42.0,
+  "auto_score": 39.6,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

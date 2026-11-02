@@ -2,24 +2,10 @@
   "code": "6778",
   "name": "株式会社アルチザネットワークス",
   "edinet_code": "E02342",
-  "latest_doc_id": "S100WW7U",
-  "latest_period_end": "2025-07-31",
+  "latest_doc_id": "S100Z9AN",
+  "latest_period_end": "2026-07-31",
   "shares_outstanding": 9562000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 2249790000.0,
-      "ordinary": 347646000.0,
-      "net_income": 221134000.0,
-      "equity": 4357309000.0,
-      "assets": 4645375000.0,
-      "equity_ratio": 0.938,
-      "roe": 0.051,
-      "eps": 27.4,
-      "bps": 539.87,
-      "ocf": 294586000.0,
-      "cash": 2570283000.0
-    },
     {
       "fy": 2017,
       "sales": 1991168000.0,
@@ -143,29 +129,43 @@
       "bps": 747.25,
       "ocf": 398846000.0,
       "cash": 2126175000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 2499115000.0,
+      "ordinary": 335527000.0,
+      "net_income": 296489000.0,
+      "equity": 6677427000.0,
+      "assets": 7965177000.0,
+      "equity_ratio": 0.838,
+      "roe": 0.045,
+      "eps": 33.81,
+      "bps": 773.5,
+      "ocf": 335744000.0,
+      "cash": 1603447000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 2726175000.0,
+    "cash_deposits": 2245234000.0,
     "receivables": null,
-    "inventories": 168933000.0,
-    "ppe": 606243000.0,
-    "intangibles": 1161000.0,
-    "investments_other": 3856633000.0,
-    "total_assets": 8399744000.0,
-    "total_liabilities": 1839235000.0,
-    "net_assets_bs": 6560508000.0,
-    "short_loans": 1000000000.0,
-    "current_lt_loans": 75118000.0,
-    "long_loans": 54000000.0,
-    "bonds": 105000000.0,
+    "inventories": 177755000.0,
+    "ppe": 571756000.0,
+    "intangibles": 732000.0,
+    "investments_other": 3916485000.0,
+    "total_assets": 7965177000.0,
+    "total_liabilities": 1287749000.0,
+    "net_assets_bs": 6677427000.0,
+    "short_loans": 600000000.0,
+    "current_lt_loans": 54000000.0,
+    "long_loans": null,
+    "bonds": 45000000.0,
     "current_bonds": 60000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WW7U",
-    "S100JZKF"
+    "S100Z9AN",
+    "S100MO8P"
   ]
 }

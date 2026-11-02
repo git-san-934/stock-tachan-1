@@ -104,8 +104,8 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],

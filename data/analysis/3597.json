@@ -5,15 +5,15 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 3,
-    "name": "拡大",
-    "label": "③ 拡大",
-    "zone": "hold",
-    "level": 0.58,
-    "momentum": 0.413
+    "num": 4,
+    "name": "過熱",
+    "label": "④ 過熱",
+    "zone": "sell",
+    "level": 0.732,
+    "momentum": 0.54
   },
-  "as_of_price": "2026-07-17",
-  "price": 8990.0,
+  "as_of_price": "2026-08-04",
+  "price": 9000.0,
   "market_cap_oku": 259,
   "fy_range": [
     2017,
@@ -111,22 +111,22 @@
     "median_margin": 0.1657
   },
   "trough": {
-    "score": 0.4,
+    "score": 0.233,
     "latest_margin": 0.1566,
     "margin_pctile": 0.5,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.82,
-    "price_drawdown_10y": 0.229
+    "price_pctile_10y": 0.828,
+    "price_drawdown_10y": 0.228
   },
   "structural": {
     "sales_cagr": -0.0277,
@@ -150,13 +150,13 @@
     "normalized_per": 13.1,
     "midcycle_per": 12.0,
     "fair_value": 8229.0,
-    "expected_return_x": 0.92,
+    "expected_return_x": 0.91,
     "pbr": 0.67
   },
   "liquidation": {
     "value": 21350375600.0,
     "per_share": 7406.0,
-    "downside_to_liquidation": 0.176
+    "downside_to_liquidation": 0.177
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -172,10 +172,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.9倍（-8%）。営業レバレッジ DOL は 1.05（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.9倍（-9%）。営業レバレッジ DOL は 1.05（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 45.0,
+  "auto_score": 40.8,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

@@ -5,15 +5,15 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 3,
-    "name": "拡大",
-    "label": "③ 拡大",
-    "zone": "hold",
-    "level": 0.646,
-    "momentum": 0.06
+    "num": 5,
+    "name": "高原",
+    "label": "⑤ 高原",
+    "zone": "sell",
+    "level": 0.796,
+    "momentum": 0.186
   },
-  "as_of_price": "2026-07-17",
-  "price": 1021.0,
+  "as_of_price": "2026-08-04",
+  "price": 1023.0,
   "market_cap_oku": 39,
   "fy_range": [
     2016,
@@ -111,22 +111,22 @@
     "median_margin": 0.0181
   },
   "trough": {
-    "score": 0.34,
+    "score": 0.173,
     "latest_margin": 0.0183,
     "margin_pctile": 0.6,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.902,
-    "price_drawdown_10y": 0.141
+    "price_drawdown_10y": 0.139
   },
   "structural": {
     "sales_cagr": -0.0098,
@@ -156,7 +156,7 @@
   "liquidation": {
     "value": 4366268100.0,
     "per_share": 1131.2,
-    "downside_to_liquidation": -0.108
+    "downside_to_liquidation": -0.106
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -175,7 +175,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-59%）。営業レバレッジ DOL は 16.88（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 43.5,
+  "auto_score": 39.3,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

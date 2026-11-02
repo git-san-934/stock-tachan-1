@@ -9,11 +9,11 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.664,
+    "level": 0.67,
     "momentum": 0.542
   },
-  "as_of_price": "2026-07-17",
-  "price": 3825.0,
+  "as_of_price": "2026-08-04",
+  "price": 3845.0,
   "market_cap_oku": 47,
   "fy_range": [
     2016,
@@ -111,7 +111,7 @@
     "median_margin": 0.0688
   },
   "trough": {
-    "score": 0.193,
+    "score": 0.19,
     "latest_margin": 0.0559,
     "margin_pctile": 0.5,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.959,
-    "price_drawdown_10y": 0.114
+    "price_pctile_10y": 0.975,
+    "price_drawdown_10y": 0.109
   },
   "structural": {
     "sales_cagr": 0.0502,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0688,
     "normalized_ordinary": 438605385.5,
     "normalized_eps": 247.6,
-    "normalized_per": 15.4,
+    "normalized_per": 15.5,
     "midcycle_per": 12.0,
     "fair_value": 2971.2,
-    "expected_return_x": 0.78,
+    "expected_return_x": 0.77,
     "pbr": 0.65
   },
   "liquidation": {
     "value": 2541763200.0,
     "per_share": 2049.8,
-    "downside_to_liquidation": 0.464
+    "downside_to_liquidation": 0.467
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,7 +180,7 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.8倍（-22%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.8倍（-23%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
     }
   },
   "auto_score": 39.8,

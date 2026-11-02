@@ -9,11 +9,11 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.408,
-    "momentum": 0.067
+    "level": 0.556,
+    "momentum": 0.194
   },
-  "as_of_price": "2026-07-17",
-  "price": 1030.0,
+  "as_of_price": "2026-08-04",
+  "price": 1026.0,
   "market_cap_oku": 131,
   "fy_range": [
     2017,
@@ -111,22 +111,22 @@
     "median_margin": 0.0319
   },
   "trough": {
-    "score": 0.513,
+    "score": 0.347,
     "latest_margin": 0.0148,
     "margin_pctile": 0.1,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.852,
-    "price_drawdown_10y": 0.127
+    "price_pctile_10y": 0.844,
+    "price_drawdown_10y": 0.13
   },
   "structural": {
     "sales_cagr": 0.0043,
@@ -147,7 +147,7 @@
     "normalized_margin": 0.0319,
     "normalized_ordinary": 1349906364.2,
     "normalized_eps": 73.76,
-    "normalized_per": 14.0,
+    "normalized_per": 13.9,
     "midcycle_per": 12.0,
     "fair_value": 885.1,
     "expected_return_x": 0.86,
@@ -156,7 +156,7 @@
   "liquidation": {
     "value": 2149500000.0,
     "per_share": 167.8,
-    "downside_to_liquidation": 0.837
+    "downside_to_liquidation": 0.836
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -175,7 +175,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.9倍（-14%）。営業レバレッジ DOL は 5.72（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 35.4,
+  "auto_score": 31.2,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

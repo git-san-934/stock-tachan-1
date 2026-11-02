@@ -2,24 +2,10 @@
   "code": "1844",
   "name": "株式会社大盛工業",
   "edinet_code": "E00239",
-  "latest_doc_id": "S100WWZA",
-  "latest_period_end": "2025-07-31",
-  "shares_outstanding": 18672849.0,
+  "latest_doc_id": "S100Z2GT",
+  "latest_period_end": "2026-07-31",
+  "shares_outstanding": 18735209.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 3565969000.0,
-      "ordinary": 147886000.0,
-      "net_income": 133192000.0,
-      "equity": 3567624000.0,
-      "assets": 6045315000.0,
-      "equity_ratio": 0.587,
-      "roe": 0.04,
-      "eps": 9.02,
-      "bps": 239.21,
-      "ocf": -177642000.0,
-      "cash": 1971685000.0
-    },
     {
       "fy": 2017,
       "sales": 3858546000.0,
@@ -145,21 +131,35 @@
       "bps": 314.75,
       "ocf": -871232000.0,
       "cash": 2411022000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 8075297000.0,
+      "ordinary": 756698000.0,
+      "net_income": 676069000.0,
+      "equity": 6410988000.0,
+      "assets": 12084342000.0,
+      "equity_ratio": 0.525,
+      "roe": 0.111,
+      "eps": 36.15,
+      "bps": 339.03,
+      "ocf": 1011230000.0,
+      "cash": 2569035000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 2506436000.0,
+    "cash_deposits": 2664485000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 813528000.0,
-    "intangibles": 800000.0,
-    "investments_other": 453438000.0,
-    "total_assets": 12037244000.0,
-    "total_liabilities": 6087478000.0,
-    "net_assets_bs": 5949765000.0,
-    "short_loans": 291174000.0,
+    "ppe": 831494000.0,
+    "intangibles": 2736000.0,
+    "investments_other": 528368000.0,
+    "total_assets": 12084342000.0,
+    "total_liabilities": 5673354000.0,
+    "net_assets_bs": 6410988000.0,
+    "short_loans": 380066000.0,
     "current_lt_loans": null,
-    "long_loans": 4018633000.0,
+    "long_loans": 3379169000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WWZA",
-    "S100JWT3"
+    "S100Z2GT",
+    "S100MLKF"
   ]
 }

@@ -9,12 +9,12 @@
     "name": "回復",
     "label": "② 回復",
     "zone": "buy",
-    "level": 0.342,
+    "level": 0.333,
     "momentum": 1.0
   },
-  "as_of_price": "2026-07-17",
-  "price": 74.0,
-  "market_cap_oku": 28,
+  "as_of_price": "2026-08-04",
+  "price": 67.0,
+  "market_cap_oku": 25,
   "fy_range": [
     2016,
     2025
@@ -111,7 +111,7 @@
     "median_margin": -0.0702
   },
   "trough": {
-    "score": 0.603,
+    "score": 0.608,
     "latest_margin": -0.0703,
     "margin_pctile": 0.5,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.057,
-    "price_drawdown_10y": 0.872
+    "price_pctile_10y": 0.033,
+    "price_drawdown_10y": 0.884
   },
   "structural": {
     "sales_cagr": -0.1281,
@@ -159,12 +159,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 0.88
+    "pbr": 0.8
   },
   "liquidation": {
     "value": -127103250100.0,
     "per_share": -3334.8,
-    "downside_to_liquidation": 46.065
+    "downside_to_liquidation": 50.773
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 27.6,
+  "auto_score": 27.7,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

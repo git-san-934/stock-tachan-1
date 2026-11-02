@@ -1,0 +1,102 @@
+{
+  "code": "604A",
+  "name": "株式会社ビーエイブル",
+  "edinet_code": "E41918",
+  "latest_doc_id": "S100ZAWS",
+  "latest_period_end": "2026-07-31",
+  "shares_outstanding": 10175000.0,
+  "annual": [
+    {
+      "fy": 2022,
+      "sales": 6507090000.0,
+      "ordinary": 491204000.0,
+      "net_income": 317317000.0,
+      "equity": 3599074000.0,
+      "assets": 7846368000.0,
+      "equity_ratio": 0.459,
+      "roe": 0.095,
+      "eps": 219.6,
+      "bps": 2490.71,
+      "ocf": 73381000.0,
+      "cash": 1204880000.0
+    },
+    {
+      "fy": 2023,
+      "sales": 7426081000.0,
+      "ordinary": 1132764000.0,
+      "net_income": 488582000.0,
+      "equity": 4089778000.0,
+      "assets": 9102254000.0,
+      "equity_ratio": 0.449,
+      "roe": 0.127,
+      "eps": 338.12,
+      "bps": 2830.3,
+      "ocf": -11191000.0,
+      "cash": 1081231000.0
+    },
+    {
+      "fy": 2024,
+      "sales": 8680037000.0,
+      "ordinary": 767217000.0,
+      "net_income": 526092000.0,
+      "equity": 4618488000.0,
+      "assets": 8938804000.0,
+      "equity_ratio": 0.517,
+      "roe": 0.121,
+      "eps": 72.82,
+      "bps": 639.24,
+      "ocf": 1834962000.0,
+      "cash": 1585854000.0
+    },
+    {
+      "fy": 2025,
+      "sales": 8984171000.0,
+      "ordinary": 656824000.0,
+      "net_income": 475639000.0,
+      "equity": 5095907000.0,
+      "assets": 9578630000.0,
+      "equity_ratio": 0.532,
+      "roe": 0.098,
+      "eps": 65.83,
+      "bps": 705.32,
+      "ocf": -305797000.0,
+      "cash": 1197283000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 9908530000.0,
+      "ordinary": 1022092000.0,
+      "net_income": 735517000.0,
+      "equity": 7575491000.0,
+      "assets": 12156308000.0,
+      "equity_ratio": 0.623,
+      "roe": 0.116,
+      "eps": 97.99,
+      "bps": 767.14,
+      "ocf": 946691000.0,
+      "cash": 1879342000.0
+    }
+  ],
+  "balance_sheet": {
+    "cash_deposits": 1879342000.0,
+    "receivables": null,
+    "inventories": null,
+    "ppe": 3318586000.0,
+    "intangibles": 197155000.0,
+    "investments_other": 3311169000.0,
+    "total_assets": 12156308000.0,
+    "total_liabilities": 4580817000.0,
+    "net_assets_bs": 7575491000.0,
+    "short_loans": null,
+    "current_lt_loans": 348595000.0,
+    "long_loans": 2539128000.0,
+    "bonds": null,
+    "current_bonds": null,
+    "commercial_papers": null,
+    "lease_current": null,
+    "lease_noncurrent": null
+  },
+  "source_docs": [
+    "S100ZAWS"
+  ]
+}

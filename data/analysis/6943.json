@@ -9,11 +9,11 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.784,
+    "level": 0.775,
     "momentum": 0.827
   },
-  "as_of_price": "2026-07-03",
-  "price": 4980.0,
+  "as_of_price": "2026-08-04",
+  "price": 4965.0,
   "market_cap_oku": 41,
   "fy_range": [
     2017,
@@ -111,7 +111,7 @@
     "median_margin": 0.0224
   },
   "trough": {
-    "score": 0.137,
+    "score": 0.14,
     "latest_margin": 0.0487,
     "margin_pctile": 0.8,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.754,
-    "price_drawdown_10y": 0.171
+    "price_pctile_10y": 0.73,
+    "price_drawdown_10y": 0.173
   },
   "structural": {
     "sales_cagr": 0.0202,
@@ -155,7 +155,7 @@
     "normalized_margin": 0.0224,
     "normalized_ordinary": 118360704.8,
     "normalized_eps": 98.34,
-    "normalized_per": 50.6,
+    "normalized_per": 50.5,
     "midcycle_per": 12.0,
     "fair_value": 1180.1,
     "expected_return_x": 0.24,
@@ -164,7 +164,7 @@
   "liquidation": {
     "value": 6279248100.0,
     "per_share": 7452.9,
-    "downside_to_liquidation": -0.497
+    "downside_to_liquidation": -0.501
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.2倍（-76%）。営業レバレッジ DOL は 7.44（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 38.4,
+  "auto_score": 38.5,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

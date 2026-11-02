@@ -12,7 +12,7 @@
     "level": 0.909,
     "momentum": -0.043
   },
-  "as_of_price": "2026-07-17",
+  "as_of_price": "2026-08-04",
   "price": 243.0,
   "market_cap_oku": 255,
   "fy_range": [
@@ -128,8 +128,8 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],

@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.608,
+    "level": 0.611,
     "momentum": 0.077
   },
-  "as_of_price": "2026-07-17",
-  "price": 362.0,
-  "market_cap_oku": 123,
+  "as_of_price": "2026-08-04",
+  "price": 365.0,
+  "market_cap_oku": 124,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0319
   },
   "trough": {
-    "score": 0.263,
+    "score": 0.26,
     "latest_margin": 0.0323,
     "margin_pctile": 0.6,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.623,
-    "price_drawdown_10y": 0.394
+    "price_pctile_10y": 0.631,
+    "price_drawdown_10y": 0.389
   },
   "structural": {
     "sales_cagr": 0.0097,
@@ -158,13 +158,13 @@
     "normalized_per": 5.7,
     "midcycle_per": 12.0,
     "fair_value": 765.2,
-    "expected_return_x": 2.11,
-    "pbr": 0.3
+    "expected_return_x": 2.1,
+    "pbr": 0.31
   },
   "liquidation": {
     "value": -20531000000.0,
     "per_share": -603.0,
-    "downside_to_liquidation": 2.666
+    "downside_to_liquidation": 2.652
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "○",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 2.1倍（+111%）。営業レバレッジ DOL は 1.31（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 2.1倍（+110%）。営業レバレッジ DOL は 1.31（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 51.3,
+  "auto_score": 50.8,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

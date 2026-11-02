@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.944,
+    "level": 0.946,
     "momentum": 0.955
   },
-  "as_of_price": "2026-07-17",
-  "price": 983.0,
-  "market_cap_oku": 56,
+  "as_of_price": "2026-08-04",
+  "price": 1008.0,
+  "market_cap_oku": 58,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0217
   },
   "trough": {
-    "score": 0.128,
+    "score": 0.122,
     "latest_margin": 0.0901,
     "margin_pctile": 1.0,
     "market_phase_score": 0.12,
@@ -120,37 +120,37 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       },
       {
         "key": "nickel",
         "label": "ニッケル ($/mt, 月次)",
         "hint": "中立",
-        "pctile": 0.594,
-        "yoy": 0.106,
+        "pctile": 0.55,
+        "yoy": 0.081,
         "stale": false
       },
       {
         "key": "zinc",
         "label": "亜鉛 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.968,
-        "yoy": 0.301,
+        "pctile": 0.995,
+        "yoy": 0.369,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.926,
-    "price_drawdown_10y": 0.439
+    "price_pctile_10y": 0.934,
+    "price_drawdown_10y": 0.424
   },
   "structural": {
     "sales_cagr": 0.0422,
@@ -171,16 +171,16 @@
     "normalized_margin": 0.0217,
     "normalized_ordinary": 124839596.9,
     "normalized_eps": 15.09,
-    "normalized_per": 65.1,
+    "normalized_per": 66.8,
     "midcycle_per": 12.0,
     "fair_value": 181.1,
     "expected_return_x": 0.18,
-    "pbr": 0.98
+    "pbr": 1.0
   },
   "liquidation": {
     "value": 1136914400.0,
     "per_share": 196.3,
-    "downside_to_liquidation": 0.8
+    "downside_to_liquidation": 0.805
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -199,10 +199,10 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.2倍（-82%）。営業レバレッジ DOL は 2.51（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 38.2,
+  "auto_score": 38.0,
   "passes": {
     "s0_size": false,
-    "s1_cheap": true,
+    "s1_cheap": false,
     "s2_cyclical": true,
     "s3_trough": false,
     "s4_structural_ok": true,

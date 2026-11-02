@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.655,
+    "level": 0.658,
     "momentum": 0.567
   },
-  "as_of_price": "2026-07-17",
-  "price": 221.0,
-  "market_cap_oku": 303,
+  "as_of_price": "2026-08-04",
+  "price": 222.0,
+  "market_cap_oku": 305,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": -0.3513
   },
   "trough": {
-    "score": 0.647,
+    "score": 0.643,
     "latest_margin": -0.1614,
     "margin_pctile": 0.9,
     "market_phase_score": null,
@@ -125,7 +125,7 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.213,
+    "price_pctile_10y": 0.221,
     "price_drawdown_10y": 0.886
   },
   "structural": {
@@ -156,7 +156,7 @@
   "liquidation": {
     "value": 24167600000.0,
     "per_share": 175.8,
-    "downside_to_liquidation": 0.204
+    "downside_to_liquidation": 0.208
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -175,7 +175,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 57.2,
+  "auto_score": 57.1,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

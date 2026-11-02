@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.561,
+    "level": 0.568,
     "momentum": 0.045
   },
-  "as_of_price": "2026-07-17",
-  "price": 1642.0,
-  "market_cap_oku": 158,
+  "as_of_price": "2026-08-04",
+  "price": 1662.0,
+  "market_cap_oku": 160,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0479
   },
   "trough": {
-    "score": 0.27,
+    "score": 0.267,
     "latest_margin": 0.0436,
     "margin_pctile": 0.5,
     "market_phase_score": 0.0,
@@ -120,8 +120,8 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
@@ -133,8 +133,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.672,
-    "price_drawdown_10y": 0.289
+    "price_pctile_10y": 0.689,
+    "price_drawdown_10y": 0.28
   },
   "structural": {
     "sales_cagr": 0.0059,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0479,
     "normalized_ordinary": 3005563585.8,
     "normalized_eps": 218.02,
-    "normalized_per": 7.5,
+    "normalized_per": 7.6,
     "midcycle_per": 12.0,
     "fair_value": 2616.2,
-    "expected_return_x": 1.59,
+    "expected_return_x": 1.57,
     "pbr": 0.33
   },
   "liquidation": {
     "value": 4873400000.0,
     "per_share": 505.0,
-    "downside_to_liquidation": 0.692
+    "downside_to_liquidation": 0.696
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "△",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.6倍（+59%）。営業レバレッジ DOL は 2.37（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.6倍（+57%）。営業レバレッジ DOL は 2.37（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 53.6,
+  "auto_score": 53.1,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

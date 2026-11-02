@@ -9,11 +9,11 @@
     "name": "不況",
     "label": "⑦ 不況",
     "zone": "buy",
-    "level": 0.188,
+    "level": 0.175,
     "momentum": -0.844
   },
-  "as_of_price": "2026-07-17",
-  "price": 640.0,
+  "as_of_price": "2026-08-04",
+  "price": 638.0,
   "market_cap_oku": 29,
   "fy_range": [
     2016,
@@ -111,7 +111,7 @@
     "median_margin": 0.0402
   },
   "trough": {
-    "score": 0.635,
+    "score": 0.64,
     "latest_margin": -0.0133,
     "margin_pctile": 0.1,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.345,
-    "price_drawdown_10y": 0.627
+    "price_pctile_10y": 0.31,
+    "price_drawdown_10y": 0.629
   },
   "structural": {
     "sales_cagr": 0.1265,
@@ -164,7 +164,7 @@
   "liquidation": {
     "value": -1047535900.0,
     "per_share": -228.0,
-    "downside_to_liquidation": 1.356
+    "downside_to_liquidation": 1.357
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 1.4倍（+36%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 44.2,
+  "auto_score": 44.5,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

@@ -9,12 +9,12 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.833,
+    "level": 0.836,
     "momentum": 0.115
   },
-  "as_of_price": "2026-07-17",
-  "price": 3005.0,
-  "market_cap_oku": 1778,
+  "as_of_price": "2026-08-04",
+  "price": 3015.0,
+  "market_cap_oku": 1784,
   "fy_range": [
     2017,
     2026
@@ -116,8 +116,8 @@
     "margin_pctile": 0.8,
     "market_phase_score": null,
     "market_phase_detail": [],
-    "price_pctile_10y": 0.893,
-    "price_drawdown_10y": 0.082
+    "price_pctile_10y": 0.902,
+    "price_drawdown_10y": 0.079
   },
   "structural": {
     "sales_cagr": 0.0478,
@@ -142,7 +142,7 @@
     "midcycle_per": 12.0,
     "fair_value": 1468.7,
     "expected_return_x": 0.49,
-    "pbr": 1.45
+    "pbr": 1.46
   },
   "liquidation": {
     "value": 24389800000.0,

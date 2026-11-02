@@ -5,16 +5,16 @@
   "market": "プライム（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 5,
-    "name": "高原",
-    "label": "⑤ 高原",
+    "num": 4,
+    "name": "過熱",
+    "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.795,
-    "momentum": 0.217
+    "level": 0.945,
+    "momentum": 0.343
   },
-  "as_of_price": "2026-07-17",
-  "price": 1847.0,
-  "market_cap_oku": 1371,
+  "as_of_price": "2026-08-04",
+  "price": 1904.0,
+  "market_cap_oku": 1414,
   "fy_range": [
     2016,
     2025
@@ -111,22 +111,22 @@
     "median_margin": 0.0971
   },
   "trough": {
-    "score": 0.227,
+    "score": 0.053,
     "latest_margin": 0.1086,
     "margin_pctile": 0.9,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.959,
-    "price_drawdown_10y": 0.11
+    "price_drawdown_10y": 0.083
   },
   "structural": {
     "sales_cagr": 0.0188,
@@ -147,16 +147,16 @@
     "normalized_margin": 0.0971,
     "normalized_ordinary": 10649147147.0,
     "normalized_eps": 100.36,
-    "normalized_per": 18.4,
+    "normalized_per": 19.0,
     "midcycle_per": 12.0,
     "fair_value": 1204.3,
-    "expected_return_x": 0.65,
-    "pbr": 0.94
+    "expected_return_x": 0.63,
+    "pbr": 0.97
   },
   "liquidation": {
     "value": 69652700000.0,
     "per_share": 937.7,
-    "downside_to_liquidation": 0.492
+    "downside_to_liquidation": 0.507
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -172,10 +172,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.7倍（-35%）。営業レバレッジ DOL は 1.14（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.6倍（-37%）。営業レバレッジ DOL は 1.14（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 40.7,
+  "auto_score": 36.3,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

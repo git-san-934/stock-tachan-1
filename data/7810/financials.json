@@ -2,24 +2,10 @@
   "code": "7810",
   "name": "株式会社クロスフォー",
   "edinet_code": "E33313",
-  "latest_doc_id": "S100WWNJ",
-  "latest_period_end": "2025-07-31",
-  "shares_outstanding": 17845000.0,
+  "latest_doc_id": "S100Z9I0",
+  "latest_period_end": "2026-07-31",
+  "shares_outstanding": 18345000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 4111016000.0,
-      "ordinary": 973659000.0,
-      "net_income": 339436000.0,
-      "equity": 996028000.0,
-      "assets": 2984576000.0,
-      "equity_ratio": 0.334,
-      "roe": 0.363,
-      "eps": 27.06,
-      "bps": 79.39,
-      "ocf": 365595000.0,
-      "cash": 586438000.0
-    },
     {
       "fy": 2017,
       "sales": 4211451000.0,
@@ -145,29 +131,43 @@
       "bps": 105.99,
       "ocf": -125812000.0,
       "cash": 549188000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 5536172000.0,
+      "ordinary": 61610000.0,
+      "net_income": 26251000.0,
+      "equity": 1929359000.0,
+      "assets": 5947705000.0,
+      "equity_ratio": 0.324,
+      "roe": 0.014,
+      "eps": 1.53,
+      "bps": 108.29,
+      "ocf": -58951000.0,
+      "cash": 1029262000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 629593000.0,
+    "cash_deposits": 1139841000.0,
     "receivables": null,
-    "inventories": 957550000.0,
-    "ppe": 1208836000.0,
-    "intangibles": 163451000.0,
-    "investments_other": 95954000.0,
-    "total_assets": 5057989000.0,
-    "total_liabilities": 3251127000.0,
-    "net_assets_bs": 1806861000.0,
-    "short_loans": 849624000.0,
-    "current_lt_loans": 581553000.0,
-    "long_loans": 1460574000.0,
-    "bonds": 41000000.0,
-    "current_bonds": 54000000.0,
+    "inventories": 1097002000.0,
+    "ppe": 1234521000.0,
+    "intangibles": 130812000.0,
+    "investments_other": 78890000.0,
+    "total_assets": 5947705000.0,
+    "total_liabilities": 4018345000.0,
+    "net_assets_bs": 1929359000.0,
+    "short_loans": 984472000.0,
+    "current_lt_loans": 460551000.0,
+    "long_loans": 1316855000.0,
+    "bonds": 7000000.0,
+    "current_bonds": 34000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WWNJ",
-    "S100JYRR"
+    "S100Z9I0",
+    "S100MOEB"
   ]
 }

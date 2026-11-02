@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.903,
+    "level": 0.969,
     "momentum": 0.529
   },
-  "as_of_price": "2026-07-17",
-  "price": 2585.0,
-  "market_cap_oku": 615,
+  "as_of_price": "2026-08-04",
+  "price": 2551.0,
+  "market_cap_oku": 607,
   "fy_range": [
     2017,
     2026
@@ -111,30 +111,30 @@
     "median_margin": 0.1356
   },
   "trough": {
-    "score": 0.113,
+    "score": 0.037,
     "latest_margin": 0.1648,
     "margin_pctile": 1.0,
-    "market_phase_score": 0.25,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "crude_brent",
         "label": "原油ブレント ($/bbl, 月次)",
-        "hint": "中立",
-        "pctile": 0.631,
-        "yoy": 0.204,
+        "hint": "山寄り",
+        "pctile": 0.741,
+        "yoy": 0.509,
         "stale": false
       },
       {
         "key": "lng_japan",
         "label": "LNG 日本 ($/mmbtu, 月次)",
         "hint": "山寄り",
-        "pctile": 0.893,
-        "yoy": 0.595,
+        "pctile": 0.931,
+        "yoy": 1.362,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.91,
-    "price_drawdown_10y": 0.087
+    "price_pctile_10y": 0.877,
+    "price_drawdown_10y": 0.099
   },
   "structural": {
     "sales_cagr": 0.0334,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.1356,
     "normalized_ordinary": 4386262442.2,
     "normalized_eps": 128.89,
-    "normalized_per": 20.1,
+    "normalized_per": 19.8,
     "midcycle_per": 12.0,
     "fair_value": 1546.7,
-    "expected_return_x": 0.6,
-    "pbr": 1.09
+    "expected_return_x": 0.61,
+    "pbr": 1.08
   },
   "liquidation": {
     "value": 31238198400.0,
     "per_share": 1311.3,
-    "downside_to_liquidation": 0.493
+    "downside_to_liquidation": 0.486
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.6倍（-40%）。営業レバレッジ DOL は 1.58（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.6倍（-39%）。営業レバレッジ DOL は 1.58（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 37.8,
+  "auto_score": 35.9,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

@@ -10,7 +10,7 @@
     "label": "③ 拡大",
     "zone": "hold",
     "level": 0.653,
-    "momentum": 0.285
+    "momentum": 0.346
   },
   "as_of_price": "2026-07-17",
   "price": 4450.0,
@@ -120,16 +120,16 @@
         "key": "iron_ore",
         "label": "鉄鉱石 中国CFR ($/dmt, 月次)",
         "hint": "中立",
-        "pctile": 0.444,
-        "yoy": 0.004,
+        "pctile": 0.413,
+        "yoy": -0.056,
         "stale": false
       },
       {
         "key": "coal_aus",
         "label": "石炭 豪州 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.786,
-        "yoy": 0.207,
+        "pctile": 0.878,
+        "yoy": 0.367,
         "stale": false
       }
     ],

@@ -5,16 +5,16 @@
   "market": "グロース（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 5,
-    "name": "高原",
-    "label": "⑤ 高原",
+    "num": 4,
+    "name": "過熱",
+    "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.704,
-    "momentum": 0.742
+    "level": 0.792,
+    "momentum": 0.869
   },
-  "as_of_price": "2026-07-17",
-  "price": 991.0,
-  "market_cap_oku": 17,
+  "as_of_price": "2026-08-04",
+  "price": 953.0,
+  "market_cap_oku": 16,
   "fy_range": [
     2021,
     2025
@@ -81,22 +81,22 @@
     "median_margin": -0.0422
   },
   "trough": {
-    "score": 0.353,
+    "score": 0.23,
     "latest_margin": 0.0382,
     "margin_pctile": 1.0,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.417,
-    "price_drawdown_10y": 0.536
+    "price_pctile_10y": 0.167,
+    "price_drawdown_10y": 0.554
   },
   "structural": {
     "sales_cagr": 0.2833,
@@ -121,12 +121,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 1.23
+    "pbr": 1.18
   },
   "liquidation": {
     "value": -439312200.0,
     "per_share": -251.3,
-    "downside_to_liquidation": 1.254
+    "downside_to_liquidation": 1.264
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -145,7 +145,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 49.8,
+  "auto_score": 46.8,
   "passes": {
     "s0_size": false,
     "s1_cheap": false,

@@ -2,24 +2,10 @@
   "code": "3421",
   "name": "株式会社稲葉製作所",
   "edinet_code": "E01451",
-  "latest_doc_id": "S100WWG0",
-  "latest_period_end": "2025-07-31",
+  "latest_doc_id": "S100Z9XX",
+  "latest_period_end": "2026-07-31",
   "shares_outstanding": 17022429.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 31699930000.0,
-      "ordinary": 2224016000.0,
-      "net_income": 1424620000.0,
-      "equity": 37327298000.0,
-      "assets": 51574886000.0,
-      "equity_ratio": 0.724,
-      "roe": 0.039,
-      "eps": 81.13,
-      "bps": 2125.61,
-      "ocf": 2101915000.0,
-      "cash": 14480933000.0
-    },
     {
       "fy": 2017,
       "sales": 31548247000.0,
@@ -145,18 +131,32 @@
       "bps": 2772.17,
       "ocf": 3018213000.0,
       "cash": 16047907000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 41468624000.0,
+      "ordinary": 2168753000.0,
+      "net_income": 1546012000.0,
+      "equity": 44773380000.0,
+      "assets": 60488781000.0,
+      "equity_ratio": 0.74,
+      "roe": 0.035,
+      "eps": 97.63,
+      "bps": 2844.63,
+      "ocf": 3635531000.0,
+      "cash": 15745607000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 13747907000.0,
-    "receivables": 6171630000.0,
-    "inventories": 2740387000.0,
-    "ppe": 24299146000.0,
-    "intangibles": 548322000.0,
-    "investments_other": 3329198000.0,
-    "total_assets": 59467447000.0,
-    "total_liabilities": 15447320000.0,
-    "net_assets_bs": 44020126000.0,
+    "cash_deposits": 13445607000.0,
+    "receivables": 5812109000.0,
+    "inventories": 2310793000.0,
+    "ppe": 26540445000.0,
+    "intangibles": 430072000.0,
+    "investments_other": 3695678000.0,
+    "total_assets": 60488781000.0,
+    "total_liabilities": 15715401000.0,
+    "net_assets_bs": 44773380000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WWG0",
-    "S100JYGQ"
+    "S100Z9XX",
+    "S100MMYW"
   ]
 }

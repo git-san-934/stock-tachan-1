@@ -5,16 +5,16 @@
   "market": "グロース（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 6,
-    "name": "後退",
-    "label": "⑥ 後退",
+    "num": 5,
+    "name": "高原",
+    "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.713,
-    "momentum": -0.22
+    "level": 0.827,
+    "momentum": -0.093
   },
-  "as_of_price": "2026-07-17",
-  "price": 1633.0,
-  "market_cap_oku": 123,
+  "as_of_price": "2026-08-04",
+  "price": 1502.0,
+  "market_cap_oku": 113,
   "fy_range": [
     2021,
     2025
@@ -81,22 +81,22 @@
     "median_margin": 0.0882
   },
   "trough": {
-    "score": 0.283,
+    "score": 0.153,
     "latest_margin": 0.104,
     "margin_pctile": 0.8,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.81,
-    "price_drawdown_10y": 0.118
+    "price_pctile_10y": 0.667,
+    "price_drawdown_10y": 0.189
   },
   "structural": {
     "sales_cagr": 0.9043,
@@ -117,16 +117,16 @@
     "normalized_margin": 0.0882,
     "normalized_ordinary": 586736326.4,
     "normalized_eps": 54.21,
-    "normalized_per": 30.1,
+    "normalized_per": 27.7,
     "midcycle_per": 12.0,
     "fair_value": 650.5,
-    "expected_return_x": 0.4,
-    "pbr": 2.66
+    "expected_return_x": 0.43,
+    "pbr": 2.45
   },
   "liquidation": {
     "value": 1967672800.0,
     "per_share": 259.7,
-    "downside_to_liquidation": 0.841
+    "downside_to_liquidation": 0.827
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -142,10 +142,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-60%）。営業レバレッジ DOL は 1.33（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-57%）。営業レバレッジ DOL は 1.33（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 42.1,
+  "auto_score": 38.8,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

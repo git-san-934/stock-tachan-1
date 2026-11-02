@@ -5,12 +5,12 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 2,
-    "name": "回復",
-    "label": "② 回復",
-    "zone": "buy",
-    "level": 0.472,
-    "momentum": -0.022
+    "num": 3,
+    "name": "拡大",
+    "label": "③ 拡大",
+    "zone": "hold",
+    "level": 0.622,
+    "momentum": 0.104
   },
   "as_of_price": "2026-07-17",
   "price": 1701.0,
@@ -111,17 +111,17 @@
     "median_margin": 0.0019
   },
   "trough": {
-    "score": 0.625,
+    "score": 0.5,
     "latest_margin": -0.0224,
     "margin_pctile": 0.2,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
@@ -175,7 +175,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 62.6,
+  "auto_score": 59.5,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

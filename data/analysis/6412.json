@@ -5,16 +5,16 @@
   "market": "プライム（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 6,
-    "name": "後退",
-    "label": "⑥ 後退",
+    "num": 5,
+    "name": "高原",
+    "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.544,
+    "level": 0.559,
     "momentum": -0.124
   },
-  "as_of_price": "2026-07-17",
-  "price": 2015.0,
-  "market_cap_oku": 2011,
+  "as_of_price": "2026-08-04",
+  "price": 2088.0,
+  "market_cap_oku": 2084,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.1536
   },
   "trough": {
-    "score": 0.26,
+    "score": 0.247,
     "latest_margin": 0.1304,
     "margin_pctile": 0.4,
     "market_phase_score": 0.0,
@@ -120,8 +120,8 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
@@ -133,8 +133,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.803,
-    "price_drawdown_10y": 0.161
+    "price_pctile_10y": 0.844,
+    "price_drawdown_10y": 0.13
   },
   "structural": {
     "sales_cagr": 0.0369,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.1536,
     "normalized_ordinary": 23145886468.9,
     "normalized_eps": 162.33,
-    "normalized_per": 12.4,
+    "normalized_per": 12.9,
     "midcycle_per": 12.0,
     "fair_value": 1948.0,
-    "expected_return_x": 0.97,
-    "pbr": 0.8
+    "expected_return_x": 0.93,
+    "pbr": 0.83
   },
   "liquidation": {
     "value": -224796600000.0,
     "per_share": -2252.3,
-    "downside_to_liquidation": 2.118
+    "downside_to_liquidation": 2.079
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.0倍（-3%）。営業レバレッジ DOL は 1.35（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.9倍（-7%）。営業レバレッジ DOL は 1.35（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 16.2,
+  "auto_score": 15.9,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

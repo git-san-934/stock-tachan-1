@@ -12,7 +12,7 @@
     "level": 0.489,
     "momentum": 0.242
   },
-  "as_of_price": "2026-07-17",
+  "as_of_price": "2026-08-04",
   "price": 429.0,
   "market_cap_oku": 42,
   "fy_range": [
@@ -128,8 +128,8 @@
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],

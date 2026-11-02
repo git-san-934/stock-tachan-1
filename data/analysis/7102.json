@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.98,
+    "level": 0.974,
     "momentum": 0.683
   },
-  "as_of_price": "2026-07-17",
-  "price": 3580.0,
-  "market_cap_oku": 525,
+  "as_of_price": "2026-08-04",
+  "price": 3405.0,
+  "market_cap_oku": 499,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0762
   },
   "trough": {
-    "score": 0.033,
+    "score": 0.043,
     "latest_margin": 0.1199,
     "margin_pctile": 1.0,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.943,
-    "price_drawdown_10y": 0.152
+    "price_pctile_10y": 0.926,
+    "price_drawdown_10y": 0.193
   },
   "structural": {
     "sales_cagr": -0.0012,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0762,
     "normalized_ordinary": 7306259403.2,
     "normalized_eps": 348.51,
-    "normalized_per": 10.3,
+    "normalized_per": 9.8,
     "midcycle_per": 12.0,
     "fair_value": 4182.1,
-    "expected_return_x": 1.17,
-    "pbr": 0.63
+    "expected_return_x": 1.23,
+    "pbr": 0.6
   },
   "liquidation": {
     "value": 8400900000.0,
     "per_share": 572.5,
-    "downside_to_liquidation": 0.84
+    "downside_to_liquidation": 0.832
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.2倍（+17%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.2倍（+23%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 37.9,
+  "auto_score": 39.4,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

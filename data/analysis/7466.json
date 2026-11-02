@@ -9,12 +9,12 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.795,
+    "level": 0.792,
     "momentum": 0.108
   },
-  "as_of_price": "2026-07-17",
-  "price": 1346.0,
-  "market_cap_oku": 140,
+  "as_of_price": "2026-08-04",
+  "price": 1329.0,
+  "market_cap_oku": 138,
   "fy_range": [
     2017,
     2026
@@ -111,13 +111,13 @@
     "median_margin": 0.0484
   },
   "trough": {
-    "score": 0.18,
+    "score": 0.185,
     "latest_margin": 0.0517,
     "margin_pctile": 0.7,
     "market_phase_score": null,
     "market_phase_detail": [],
-    "price_pctile_10y": 0.967,
-    "price_drawdown_10y": 0.089
+    "price_pctile_10y": 0.959,
+    "price_drawdown_10y": 0.1
   },
   "structural": {
     "sales_cagr": 0.0792,
@@ -138,16 +138,16 @@
     "normalized_margin": 0.0484,
     "normalized_ordinary": 2195047520.7,
     "normalized_eps": 146.99,
-    "normalized_per": 9.2,
+    "normalized_per": 9.0,
     "midcycle_per": 12.0,
     "fair_value": 1763.9,
-    "expected_return_x": 1.31,
-    "pbr": 0.93
+    "expected_return_x": 1.33,
+    "pbr": 0.92
   },
   "liquidation": {
     "value": 11454000000.0,
     "per_share": 1095.8,
-    "downside_to_liquidation": 0.186
+    "downside_to_liquidation": 0.175
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -163,10 +163,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.3倍（+31%）。営業レバレッジ DOL は 1.19（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.3倍（+33%）。営業レバレッジ DOL は 1.19（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 45.7,
+  "auto_score": 46.2,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

@@ -5,16 +5,16 @@
   "market": "プライム（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 5,
-    "name": "高原",
-    "label": "⑤ 高原",
+    "num": 4,
+    "name": "過熱",
+    "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.681,
+    "level": 0.759,
     "momentum": 0.468
   },
-  "as_of_price": "2026-07-17",
-  "price": 2082.0,
-  "market_cap_oku": 3123,
+  "as_of_price": "2026-08-04",
+  "price": 2136.0,
+  "market_cap_oku": 3204,
   "fy_range": [
     2017,
     2026
@@ -111,30 +111,30 @@
     "median_margin": 0.0887
   },
   "trough": {
-    "score": 0.3,
+    "score": 0.21,
     "latest_margin": 0.0877,
     "margin_pctile": 0.5,
-    "market_phase_score": 0.25,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "crude_brent",
         "label": "原油ブレント ($/bbl, 月次)",
-        "hint": "中立",
-        "pctile": 0.631,
-        "yoy": 0.204,
+        "hint": "山寄り",
+        "pctile": 0.741,
+        "yoy": 0.509,
         "stale": false
       },
       {
         "key": "lng_japan",
         "label": "LNG 日本 ($/mmbtu, 月次)",
         "hint": "山寄り",
-        "pctile": 0.893,
-        "yoy": 0.595,
+        "pctile": 0.931,
+        "yoy": 1.362,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.926,
-    "price_drawdown_10y": 0.221
+    "price_pctile_10y": 0.934,
+    "price_drawdown_10y": 0.201
   },
   "structural": {
     "sales_cagr": -0.0258,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0887,
     "normalized_ordinary": 20472147699.7,
     "normalized_eps": 95.54,
-    "normalized_per": 21.8,
+    "normalized_per": 22.4,
     "midcycle_per": 12.0,
     "fair_value": 1146.4,
-    "expected_return_x": 0.55,
-    "pbr": 1.18
+    "expected_return_x": 0.54,
+    "pbr": 1.21
   },
   "liquidation": {
     "value": 79922400000.0,
     "per_share": 532.8,
-    "downside_to_liquidation": 0.744
+    "downside_to_liquidation": 0.751
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.6倍（-45%）。営業レバレッジ DOL は 1.39（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.5倍（-46%）。営業レバレッジ DOL は 1.39（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 42.5,
+  "auto_score": 40.2,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

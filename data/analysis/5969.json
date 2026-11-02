@@ -5,16 +5,16 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 7,
-    "name": "不況",
-    "label": "⑦ 不況",
-    "zone": "buy",
-    "level": 0.328,
+    "num": 6,
+    "name": "後退",
+    "label": "⑥ 後退",
+    "zone": "sell",
+    "level": 0.407,
     "momentum": -0.234
   },
-  "as_of_price": "2026-07-17",
-  "price": 1181.0,
-  "market_cap_oku": 23,
+  "as_of_price": "2026-08-04",
+  "price": 1258.0,
+  "market_cap_oku": 25,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0647
   },
   "trough": {
-    "score": 0.36,
+    "score": 0.313,
     "latest_margin": 0.0335,
     "margin_pctile": 0.1,
     "market_phase_score": 0.0,
@@ -120,21 +120,21 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.738,
-    "price_drawdown_10y": 0.105
+    "price_pctile_10y": 0.959,
+    "price_drawdown_10y": 0.046
   },
   "structural": {
     "sales_cagr": -0.001,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0647,
     "normalized_ordinary": 368535228.8,
     "normalized_eps": 128.99,
-    "normalized_per": 9.2,
+    "normalized_per": 9.8,
     "midcycle_per": 12.0,
     "fair_value": 1547.8,
-    "expected_return_x": 1.31,
-    "pbr": 0.44
+    "expected_return_x": 1.23,
+    "pbr": 0.47
   },
   "liquidation": {
     "value": 1228937000.0,
     "per_share": 614.5,
-    "downside_to_liquidation": 0.48
+    "downside_to_liquidation": 0.512
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.3倍（+31%）。営業レバレッジ DOL は 8.6（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.2倍（+23%）。営業レバレッジ DOL は 8.6（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 50.2,
+  "auto_score": 47.4,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

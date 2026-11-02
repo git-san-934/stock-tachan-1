@@ -12,9 +12,9 @@
     "level": 0.953,
     "momentum": 1.0
   },
-  "as_of_price": "2026-07-17",
-  "price": 3470.0,
-  "market_cap_oku": 213398,
+  "as_of_price": "2026-08-04",
+  "price": 3539.0,
+  "market_cap_oku": 217641,
   "fy_range": [
     2017,
     2026
@@ -128,13 +128,13 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.869,
-    "price_drawdown_10y": 0.239
+    "price_drawdown_10y": 0.223
   },
   "structural": {
     "sales_cagr": -0.0478,
@@ -155,11 +155,11 @@
     "normalized_margin": 0.5771,
     "normalized_ordinary": 280398922234.5,
     "normalized_eps": 31.92,
-    "normalized_per": 108.7,
+    "normalized_per": 110.9,
     "midcycle_per": 12.0,
     "fair_value": 383.0,
     "expected_return_x": 0.11,
-    "pbr": 7.66
+    "pbr": 7.81
   },
   "liquidation": {
     "value": -41635300000.0,

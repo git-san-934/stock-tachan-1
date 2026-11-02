@@ -9,12 +9,12 @@
     "name": "後退",
     "label": "⑥ 後退",
     "zone": "sell",
-    "level": 0.572,
-    "momentum": -0.543
+    "level": 0.72,
+    "momentum": -0.417
   },
-  "as_of_price": "2026-07-17",
-  "price": 1607.0,
-  "market_cap_oku": 592,
+  "as_of_price": "2026-08-04",
+  "price": 1591.0,
+  "market_cap_oku": 586,
   "fy_range": [
     2017,
     2026
@@ -111,22 +111,22 @@
     "median_margin": 0.2084
   },
   "trough": {
-    "score": 0.373,
+    "score": 0.21,
     "latest_margin": 0.1377,
     "margin_pctile": 0.4,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.969,
-    "price_drawdown_10y": 0.012
+    "price_pctile_10y": 0.959,
+    "price_drawdown_10y": 0.022
   },
   "structural": {
     "sales_cagr": -0.2556,
@@ -147,16 +147,16 @@
     "normalized_margin": 0.2084,
     "normalized_ordinary": 4815115454.8,
     "normalized_eps": 91.45,
-    "normalized_per": 17.6,
+    "normalized_per": 17.4,
     "midcycle_per": 12.0,
     "fair_value": 1097.3,
-    "expected_return_x": 0.68,
-    "pbr": 3.97
+    "expected_return_x": 0.69,
+    "pbr": 3.94
   },
   "liquidation": {
     "value": -15600900000.0,
     "per_share": -423.3,
-    "downside_to_liquidation": 1.263
+    "downside_to_liquidation": 1.266
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -172,10 +172,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.7倍（-32%）。営業レバレッジ DOL は 0.13（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.7倍（-31%）。営業レバレッジ DOL は 0.13（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 19.4,
+  "auto_score": 15.4,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

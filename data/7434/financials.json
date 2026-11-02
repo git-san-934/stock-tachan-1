@@ -2,8 +2,8 @@
   "code": "7434",
   "name": "株式会社オータケ",
   "edinet_code": "E02803",
-  "latest_doc_id": "S100WLHT",
-  "latest_period_end": "2025-05-31",
+  "latest_doc_id": "S100Z9XT",
+  "latest_period_end": "2026-05-31",
   "shares_outstanding": 4284500.0,
   "annual": [
     {
@@ -131,21 +131,35 @@
       "bps": 3929.93,
       "ocf": 983891000.0,
       "cash": 2699444000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 35653685000.0,
+      "ordinary": 1362035000.0,
+      "net_income": 878651000.0,
+      "equity": 17466544000.0,
+      "assets": 30887287000.0,
+      "equity_ratio": 0.565,
+      "roe": 0.053,
+      "eps": 224.16,
+      "bps": 4453.03,
+      "ocf": 1391056000.0,
+      "cash": 2428421000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 2715444000.0,
+    "cash_deposits": 2444421000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 4980671000.0,
-    "intangibles": 438051000.0,
-    "investments_other": 3417666000.0,
-    "total_assets": 26064870000.0,
-    "total_liabilities": 10676471000.0,
-    "net_assets_bs": 15388398000.0,
-    "short_loans": null,
-    "current_lt_loans": 19000000.0,
-    "long_loans": 52500000.0,
+    "ppe": 7690747000.0,
+    "intangibles": 454525000.0,
+    "investments_other": 5365851000.0,
+    "total_assets": 30887287000.0,
+    "total_liabilities": 13420743000.0,
+    "net_assets_bs": 17466544000.0,
+    "short_loans": 700000000.0,
+    "current_lt_loans": 299000000.0,
+    "long_loans": 525500000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -153,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WLHT",
+    "S100Z9XT",
     "S100MBX5"
   ]
 }

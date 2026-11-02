@@ -2,24 +2,10 @@
   "code": "7850",
   "name": "総合商研株式会社",
   "edinet_code": "E00735",
-  "latest_doc_id": "S100WXH6",
-  "latest_period_end": "2025-07-31",
+  "latest_doc_id": "S100ZAAO",
+  "latest_period_end": "2026-07-31",
   "shares_outstanding": 3060110.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 16376971000.0,
-      "ordinary": 113477000.0,
-      "net_income": 91203000.0,
-      "equity": 2038309000.0,
-      "assets": 8597540000.0,
-      "equity_ratio": 0.237,
-      "roe": 0.044,
-      "eps": 30.39,
-      "bps": 679.18,
-      "ocf": 386999000.0,
-      "cash": 1373720000.0
-    },
     {
       "fy": 2017,
       "sales": 16632186000.0,
@@ -145,29 +131,43 @@
       "bps": 1046.31,
       "ocf": 610126000.0,
       "cash": 1298768000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 16030976000.0,
+      "ordinary": 452233000.0,
+      "net_income": 313746000.0,
+      "equity": 3485566000.0,
+      "assets": 7658077000.0,
+      "equity_ratio": 0.451,
+      "roe": 0.095,
+      "eps": 104.6,
+      "bps": 1151.72,
+      "ocf": 644356000.0,
+      "cash": 1024271000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1298768000.0,
-    "receivables": 1294889000.0,
-    "inventories": 38738000.0,
-    "ppe": 2726439000.0,
-    "intangibles": 227784000.0,
-    "investments_other": 1543738000.0,
-    "total_assets": 7982774000.0,
-    "total_liabilities": 4809146000.0,
-    "net_assets_bs": 3173627000.0,
-    "short_loans": null,
-    "current_lt_loans": 1014084000.0,
-    "long_loans": 1545618000.0,
-    "bonds": 10000000.0,
-    "current_bonds": 20000000.0,
+    "cash_deposits": 1024271000.0,
+    "receivables": 1281229000.0,
+    "inventories": 34195000.0,
+    "ppe": 2539137000.0,
+    "intangibles": 264901000.0,
+    "investments_other": 1682664000.0,
+    "total_assets": 7658077000.0,
+    "total_liabilities": 4172510000.0,
+    "net_assets_bs": 3485566000.0,
+    "short_loans": 400000000.0,
+    "current_lt_loans": 798964000.0,
+    "long_loans": 955654000.0,
+    "bonds": null,
+    "current_bonds": 10000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WXH6",
-    "S100JZ6G"
+    "S100ZAAO",
+    "S100MNPN"
   ]
 }

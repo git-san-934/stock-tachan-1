@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.974,
+    "level": 0.969,
     "momentum": 0.706
   },
-  "as_of_price": "2026-07-17",
-  "price": 1766.0,
-  "market_cap_oku": 738,
+  "as_of_price": "2026-08-04",
+  "price": 1626.0,
+  "market_cap_oku": 680,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": -0.8008
   },
   "trough": {
-    "score": 0.305,
+    "score": 0.312,
     "latest_margin": -0.2227,
     "margin_pctile": 1.0,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.928,
-    "price_drawdown_10y": 0.37
+    "price_pctile_10y": 0.913,
+    "price_drawdown_10y": 0.42
   },
   "structural": {
     "sales_cagr": 0.1005,
@@ -159,12 +159,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 15.11
+    "pbr": 13.91
   },
   "liquidation": {
     "value": 3460476400.0,
     "per_share": 82.7,
-    "downside_to_liquidation": 0.953
+    "downside_to_liquidation": 0.949
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 48.6,
+  "auto_score": 48.8,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

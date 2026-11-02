@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.559,
+    "level": 0.572,
     "momentum": 0.544
   },
-  "as_of_price": "2026-07-17",
-  "price": 762.0,
-  "market_cap_oku": 225,
+  "as_of_price": "2026-08-04",
+  "price": 905.0,
+  "market_cap_oku": 267,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0372
   },
   "trough": {
-    "score": 0.468,
+    "score": 0.455,
     "latest_margin": 0.0452,
     "margin_pctile": 0.6,
     "market_phase_score": 0.12,
@@ -120,37 +120,37 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       },
       {
         "key": "nickel",
         "label": "ニッケル ($/mt, 月次)",
         "hint": "中立",
-        "pctile": 0.594,
-        "yoy": 0.106,
+        "pctile": 0.55,
+        "yoy": 0.081,
         "stale": false
       },
       {
         "key": "zinc",
         "label": "亜鉛 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.968,
-        "yoy": 0.301,
+        "pctile": 0.995,
+        "yoy": 0.369,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.107,
-    "price_drawdown_10y": 0.863
+    "price_pctile_10y": 0.156,
+    "price_drawdown_10y": 0.838
   },
   "structural": {
     "sales_cagr": 0.0108,
@@ -171,16 +171,16 @@
     "normalized_margin": 0.0372,
     "normalized_ordinary": 4649372522.4,
     "normalized_eps": 110.17,
-    "normalized_per": 6.9,
+    "normalized_per": 8.2,
     "midcycle_per": 12.0,
     "fair_value": 1322.1,
-    "expected_return_x": 1.74,
-    "pbr": 0.99
+    "expected_return_x": 1.46,
+    "pbr": 1.17
   },
   "liquidation": {
     "value": -45146500000.0,
     "per_share": -1528.3,
-    "downside_to_liquidation": 3.006
+    "downside_to_liquidation": 2.689
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -194,15 +194,15 @@
       "note": "自己資本比率 14%（この10年の最低は 2%）、ネット有利子負債は自己資本の 3.76 倍。"
     },
     "C_operating_leverage_upside": {
-      "mark": "△",
+      "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.7倍（+74%）。営業レバレッジ DOL は 4.11（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.5倍（+46%）。営業レバレッジ DOL は 4.11（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 32.2,
+  "auto_score": 26.4,
   "passes": {
     "s0_size": true,
-    "s1_cheap": true,
+    "s1_cheap": false,
     "s2_cyclical": true,
     "s3_trough": false,
     "s4_structural_ok": true,

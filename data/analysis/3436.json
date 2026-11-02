@@ -12,9 +12,9 @@
     "level": 0.416,
     "momentum": -0.702
   },
-  "as_of_price": "2026-07-17",
-  "price": 3914.0,
-  "market_cap_oku": 13705,
+  "as_of_price": "2026-08-04",
+  "price": 3545.0,
+  "market_cap_oku": 12413,
   "fy_range": [
     2016,
     2025
@@ -111,7 +111,7 @@
     "median_margin": 0.1466
   },
   "trough": {
-    "score": 0.48,
+    "score": 0.492,
     "latest_margin": -0.0095,
     "margin_pctile": 0.1,
     "market_phase_score": 0.0,
@@ -120,21 +120,21 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.984,
-    "price_drawdown_10y": 0.029
+    "price_drawdown_10y": 0.12
   },
   "structural": {
     "sales_cagr": 0.0763,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.1466,
     "normalized_ordinary": 47419982914.5,
     "normalized_eps": 94.79,
-    "normalized_per": 41.3,
+    "normalized_per": 37.4,
     "midcycle_per": 12.0,
     "fair_value": 1137.5,
-    "expected_return_x": 0.29,
-    "pbr": 2.37
+    "expected_return_x": 0.32,
+    "pbr": 2.14
   },
   "liquidation": {
     "value": 157555700000.0,
     "per_share": 449.9,
-    "downside_to_liquidation": 0.885
+    "downside_to_liquidation": 0.873
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.3倍（-71%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.3倍（-68%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 43.4,
+  "auto_score": 43.8,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

@@ -5,16 +5,16 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 4,
-    "name": "過熱",
-    "label": "④ 過熱",
+    "num": 5,
+    "name": "高原",
+    "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.734,
+    "level": 0.708,
     "momentum": 1.0
   },
-  "as_of_price": "2026-07-17",
-  "price": 474.0,
-  "market_cap_oku": 90,
+  "as_of_price": "2026-08-04",
+  "price": 330.0,
+  "market_cap_oku": 62,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0464
   },
   "trough": {
-    "score": 0.287,
+    "score": 0.3,
     "latest_margin": 0.104,
     "margin_pctile": 0.9,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.434,
-    "price_drawdown_10y": 0.955
+    "price_pctile_10y": 0.361,
+    "price_drawdown_10y": 0.969
   },
   "structural": {
     "sales_cagr": 0.3829,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0464,
     "normalized_ordinary": 3347138941.4,
     "normalized_eps": 123.1,
-    "normalized_per": 3.9,
+    "normalized_per": 2.7,
     "midcycle_per": 12.0,
     "fair_value": 1477.2,
-    "expected_return_x": 3.12,
-    "pbr": 0.22
+    "expected_return_x": 4.48,
+    "pbr": 0.15
   },
   "liquidation": {
     "value": -41843400000.0,
     "per_share": -2198.4,
-    "downside_to_liquidation": 5.638
+    "downside_to_liquidation": 7.662
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "○",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 3.1倍（+212%）。営業レバレッジ DOL は 0.41（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 4.5倍（+348%）。営業レバレッジ DOL は 0.41（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 67.7,
+  "auto_score": 68.0,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

@@ -9,11 +9,11 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.741,
+    "level": 0.816,
     "momentum": 0.274
   },
-  "as_of_price": "2026-07-17",
-  "price": 676.0,
+  "as_of_price": "2026-08-04",
+  "price": 679.0,
   "market_cap_oku": 47,
   "fy_range": [
     2017,
@@ -111,30 +111,30 @@
     "median_margin": 0.0465
   },
   "trough": {
-    "score": 0.22,
+    "score": 0.137,
     "latest_margin": 0.0483,
     "margin_pctile": 0.6,
-    "market_phase_score": 0.25,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "crude_brent",
         "label": "原油ブレント ($/bbl, 月次)",
-        "hint": "中立",
-        "pctile": 0.631,
-        "yoy": 0.204,
+        "hint": "山寄り",
+        "pctile": 0.741,
+        "yoy": 0.509,
         "stale": false
       },
       {
         "key": "lng_japan",
         "label": "LNG 日本 ($/mmbtu, 月次)",
         "hint": "山寄り",
-        "pctile": 0.893,
-        "yoy": 0.595,
+        "pctile": 0.931,
+        "yoy": 1.362,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.984,
-    "price_drawdown_10y": 0.009
+    "price_drawdown_10y": 0.004
   },
   "structural": {
     "sales_cagr": 0.0302,
@@ -155,11 +155,11 @@
     "normalized_margin": 0.0465,
     "normalized_ordinary": 414298177.4,
     "normalized_eps": 41.16,
-    "normalized_per": 16.4,
+    "normalized_per": 16.5,
     "midcycle_per": 12.0,
     "fair_value": 494.0,
     "expected_return_x": 0.73,
-    "pbr": 0.72
+    "pbr": 0.73
   },
   "liquidation": {
     "value": 117889400.0,
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.7倍（-27%）。営業レバレッジ DOL は 2.42（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 40.5,
+  "auto_score": 38.4,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

@@ -2,24 +2,10 @@
   "code": "3441",
   "name": "株式会社　山王",
   "edinet_code": "E02121",
-  "latest_doc_id": "S100WWVN",
-  "latest_period_end": "2025-07-31",
+  "latest_doc_id": "S100ZA1D",
+  "latest_period_end": "2026-07-31",
   "shares_outstanding": 5000000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 6406350000.0,
-      "ordinary": -476318000.0,
-      "net_income": -555535000.0,
-      "equity": 4837945000.0,
-      "assets": 8519638000.0,
-      "equity_ratio": 0.568,
-      "roe": -0.104,
-      "eps": -120.35,
-      "bps": 1048.09,
-      "ocf": -218730000.0,
-      "cash": 2483282000.0
-    },
     {
       "fy": 2017,
       "sales": 7317592000.0,
@@ -145,21 +131,35 @@
       "bps": 1561.75,
       "ocf": 461747000.0,
       "cash": 2938628000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 15531141000.0,
+      "ordinary": 1319936000.0,
+      "net_income": 1181636000.0,
+      "equity": 8038204000.0,
+      "assets": 13785633000.0,
+      "equity_ratio": 0.583,
+      "roe": 0.16,
+      "eps": 274.75,
+      "bps": 1894.96,
+      "ocf": 1144102000.0,
+      "cash": 2304843000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3610800000.0,
+    "cash_deposits": 3111743000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 3483685000.0,
-    "intangibles": 116347000.0,
-    "investments_other": 655042000.0,
-    "total_assets": 12851797000.0,
-    "total_liabilities": 6096358000.0,
-    "net_assets_bs": 6755438000.0,
-    "short_loans": 3100000000.0,
-    "current_lt_loans": 347560000.0,
-    "long_loans": 786044000.0,
+    "ppe": 3587073000.0,
+    "intangibles": 102309000.0,
+    "investments_other": 873656000.0,
+    "total_assets": 13785633000.0,
+    "total_liabilities": 5747428000.0,
+    "net_assets_bs": 8038204000.0,
+    "short_loans": 2650000000.0,
+    "current_lt_loans": 346148000.0,
+    "long_loans": 427054000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WWVN",
-    "S100JZQ0"
+    "S100ZA1D",
+    "S100MO6X"
   ]
 }

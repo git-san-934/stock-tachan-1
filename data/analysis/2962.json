@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.563,
+    "level": 0.554,
     "momentum": 0.842
   },
-  "as_of_price": "2026-07-17",
-  "price": 1395.0,
-  "market_cap_oku": 128,
+  "as_of_price": "2026-08-04",
+  "price": 1192.0,
+  "market_cap_oku": 109,
   "fy_range": [
     2019,
     2026
@@ -99,7 +99,7 @@
     "median_margin": 0.0503
   },
   "trough": {
-    "score": 0.275,
+    "score": 0.295,
     "latest_margin": 0.0048,
     "margin_pctile": 0.375,
     "market_phase_score": 0.0,
@@ -108,21 +108,21 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.9,
-    "price_drawdown_10y": 0.299
+    "price_pctile_10y": 0.875,
+    "price_drawdown_10y": 0.401
   },
   "structural": {
     "sales_cagr": 0.2468,
@@ -143,16 +143,16 @@
     "normalized_margin": 0.0503,
     "normalized_ordinary": 105343072.4,
     "normalized_eps": 8.02,
-    "normalized_per": 173.9,
+    "normalized_per": 148.6,
     "midcycle_per": 12.0,
     "fair_value": 96.3,
-    "expected_return_x": 0.07,
-    "pbr": 7.27
+    "expected_return_x": 0.08,
+    "pbr": 6.21
   },
   "liquidation": {
     "value": -884909200.0,
     "per_share": -96.3,
-    "downside_to_liquidation": 1.069
+    "downside_to_liquidation": 1.081
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -168,10 +168,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.1倍（-93%）。営業レバレッジ DOL は 32.54（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.1倍（-92%）。営業レバレッジ DOL は 32.54（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 20.4,
+  "auto_score": 20.9,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

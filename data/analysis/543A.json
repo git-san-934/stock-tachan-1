@@ -9,11 +9,11 @@
     "name": "底入れ",
     "label": "① 底入れ",
     "zone": "buy",
-    "level": 0.049,
+    "level": 0.008,
     "momentum": 0.0
   },
-  "as_of_price": "2026-07-17",
-  "price": 295.0,
+  "as_of_price": "2026-08-04",
+  "price": 261.0,
   "market_cap_oku": 0,
   "fy_range": [
     2026,
@@ -49,7 +49,7 @@
     "median_margin": null
   },
   "trough": {
-    "score": 0.435,
+    "score": 0.45,
     "latest_margin": null,
     "margin_pctile": null,
     "market_phase_score": 0.0,
@@ -66,13 +66,13 @@
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.049,
-    "price_drawdown_10y": 0.78
+    "price_pctile_10y": 0.008,
+    "price_drawdown_10y": 0.805
   },
   "structural": {
     "sales_cagr": null,
@@ -102,7 +102,7 @@
   "liquidation": {
     "value": -407000000.0,
     "per_share": -407000000.0,
-    "downside_to_liquidation": 1379662.017
+    "downside_to_liquidation": 1559387.973
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -121,7 +121,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 22.9,
+  "auto_score": 23.2,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

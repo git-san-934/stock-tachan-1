@@ -12,9 +12,9 @@
     "level": 0.86,
     "momentum": 0.808
   },
-  "as_of_price": "2026-07-17",
-  "price": 1965.0,
-  "market_cap_oku": 374,
+  "as_of_price": "2026-08-04",
+  "price": 1953.0,
+  "market_cap_oku": 372,
   "fy_range": [
     2017,
     2026
@@ -128,13 +128,13 @@
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.969,
-    "price_drawdown_10y": 0.162
+    "price_drawdown_10y": 0.168
   },
   "structural": {
     "sales_cagr": 0.8669,
@@ -155,11 +155,11 @@
     "normalized_margin": 0.0291,
     "normalized_ordinary": 1028771710.8,
     "normalized_eps": 37.78,
-    "normalized_per": 52.0,
+    "normalized_per": 51.7,
     "midcycle_per": 12.0,
     "fair_value": 453.3,
     "expected_return_x": 0.23,
-    "pbr": 2.65
+    "pbr": 2.63
   },
   "liquidation": {
     "value": -85347000.0,

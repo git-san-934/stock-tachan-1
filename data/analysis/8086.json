@@ -12,9 +12,9 @@
     "level": 0.544,
     "momentum": 0.328
   },
-  "as_of_price": "2026-07-17",
-  "price": 1592.0,
-  "market_cap_oku": 2729,
+  "as_of_price": "2026-08-04",
+  "price": 1591.5,
+  "market_cap_oku": 2728,
   "fy_range": [
     2017,
     2026
@@ -147,7 +147,7 @@
     "normalized_margin": 0.0528,
     "normalized_ordinary": 25071016232.1,
     "normalized_eps": 102.36,
-    "normalized_per": 15.6,
+    "normalized_per": 15.5,
     "midcycle_per": 12.0,
     "fair_value": 1228.3,
     "expected_return_x": 0.77,

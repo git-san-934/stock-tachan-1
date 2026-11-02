@@ -2,8 +2,8 @@
   "code": "4934",
   "name": "プレミアアンチエイジング株式会社",
   "edinet_code": "E36046",
-  "latest_doc_id": "S100WWWK",
-  "latest_period_end": "2025-07-31",
+  "latest_doc_id": "S100Z9QW",
+  "latest_period_end": "2026-07-31",
   "shares_outstanding": 8720534.0,
   "annual": [
     {
@@ -61,17 +61,17 @@
     },
     {
       "fy": 2021,
-      "sales": 32815000000.0,
-      "ordinary": 4653000000.0,
-      "net_income": 2793000000.0,
-      "equity": 6903000000.0,
-      "assets": 13071000000.0,
+      "sales": 32815296000.0,
+      "ordinary": 4653138000.0,
+      "net_income": 2793627000.0,
+      "equity": 6903117000.0,
+      "assets": 13071332000.0,
       "equity_ratio": 0.5281,
       "roe": 0.669,
       "eps": 326.87,
       "bps": 791.65,
-      "ocf": 2753000000.0,
-      "cash": 6052000000.0
+      "ocf": 2753427000.0,
+      "cash": 6052155000.0
     },
     {
       "fy": 2022,
@@ -126,29 +126,43 @@
       "bps": 756.65,
       "ocf": 1472000000.0,
       "cash": 4655000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 13883000000.0,
+      "ordinary": 602000000.0,
+      "net_income": 364000000.0,
+      "equity": 6957000000.0,
+      "assets": 10244000000.0,
+      "equity_ratio": 0.6761,
+      "roe": 0.0539,
+      "eps": 41.77,
+      "bps": 794.33,
+      "ocf": 217000000.0,
+      "cash": 4951000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 4655000000.0,
+    "cash_deposits": 4951000000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 553000000.0,
-    "intangibles": 914000000.0,
-    "investments_other": 599000000.0,
-    "total_assets": 10140000000.0,
-    "total_liabilities": 3530000000.0,
-    "net_assets_bs": 6610000000.0,
-    "short_loans": 405000000.0,
-    "current_lt_loans": 208000000.0,
-    "long_loans": 451000000.0,
-    "bonds": 17000000.0,
-    "current_bonds": 26000000.0,
+    "ppe": 559000000.0,
+    "intangibles": 802000000.0,
+    "investments_other": 584000000.0,
+    "total_assets": 10244000000.0,
+    "total_liabilities": 3287000000.0,
+    "net_assets_bs": 6957000000.0,
+    "short_loans": 860000000.0,
+    "current_lt_loans": 114000000.0,
+    "long_loans": 383000000.0,
+    "bonds": null,
+    "current_bonds": 17000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WWWK",
+    "S100Z9QW",
     "S100MOK9"
   ]
 }

@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.88,
-    "momentum": 0.47
+    "level": 0.868,
+    "momentum": 0.531
   },
-  "as_of_price": "2026-07-17",
-  "price": 7720.0,
-  "market_cap_oku": 243,
+  "as_of_price": "2026-08-04",
+  "price": 7160.0,
+  "market_cap_oku": 226,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.072
   },
   "trough": {
-    "score": 0.117,
+    "score": 0.137,
     "latest_margin": 0.0926,
     "margin_pctile": 0.9,
     "market_phase_score": 0.25,
@@ -120,21 +120,21 @@
         "key": "iron_ore",
         "label": "鉄鉱石 中国CFR ($/dmt, 月次)",
         "hint": "中立",
-        "pctile": 0.444,
-        "yoy": 0.004,
+        "pctile": 0.413,
+        "yoy": -0.056,
         "stale": false
       },
       {
         "key": "coal_aus",
         "label": "石炭 豪州 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.786,
-        "yoy": 0.207,
+        "pctile": 0.878,
+        "yoy": 0.367,
         "stale": false
       }
     ],
-    "price_pctile_10y": 1.0,
-    "price_drawdown_10y": 0.0
+    "price_pctile_10y": 0.951,
+    "price_drawdown_10y": 0.065
   },
   "structural": {
     "sales_cagr": 0.0613,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.072,
     "normalized_ordinary": 2253462646.7,
     "normalized_eps": 499.6,
-    "normalized_per": 15.5,
+    "normalized_per": 14.3,
     "midcycle_per": 12.0,
     "fair_value": 5995.2,
-    "expected_return_x": 0.78,
-    "pbr": 0.85
+    "expected_return_x": 0.84,
+    "pbr": 0.79
   },
   "liquidation": {
     "value": 12495100000.0,
     "per_share": 3957.4,
-    "downside_to_liquidation": 0.487
+    "downside_to_liquidation": 0.447
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.8倍（-22%）。営業レバレッジ DOL は 1.56（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.8倍（-16%）。営業レバレッジ DOL は 1.56（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 37.9,
+  "auto_score": 38.4,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

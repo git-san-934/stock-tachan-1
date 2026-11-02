@@ -5,14 +5,14 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 6,
-    "name": "後退",
-    "label": "⑥ 後退",
+    "num": 5,
+    "name": "高原",
+    "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.482,
-    "momentum": -0.181
+    "level": 0.632,
+    "momentum": -0.055
   },
-  "as_of_price": "2026-07-17",
+  "as_of_price": "2026-08-04",
   "price": 365.0,
   "market_cap_oku": 29,
   "fy_range": [
@@ -111,17 +111,17 @@
     "median_margin": 0.0047
   },
   "trough": {
-    "score": 0.63,
+    "score": 0.505,
     "latest_margin": -0.004,
     "margin_pctile": 0.4,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
@@ -175,7 +175,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 62.7,
+  "auto_score": 59.6,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

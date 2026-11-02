@@ -9,12 +9,12 @@
     "name": "不況",
     "label": "⑦ 不況",
     "zone": "buy",
-    "level": 0.082,
+    "level": 0.085,
     "momentum": -0.88
   },
-  "as_of_price": "2026-07-17",
-  "price": 329.0,
-  "market_cap_oku": 29,
+  "as_of_price": "2026-08-04",
+  "price": 332.0,
+  "market_cap_oku": 30,
   "fy_range": [
     2017,
     2026
@@ -120,8 +120,8 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
@@ -133,8 +133,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.049,
-    "price_drawdown_10y": 0.855
+    "price_pctile_10y": 0.057,
+    "price_drawdown_10y": 0.854
   },
   "structural": {
     "sales_cagr": -0.0276,
@@ -155,7 +155,7 @@
     "normalized_margin": 0.0188,
     "normalized_ordinary": 166394859.4,
     "normalized_eps": 12.87,
-    "normalized_per": 25.6,
+    "normalized_per": 25.8,
     "midcycle_per": 12.0,
     "fair_value": 154.4,
     "expected_return_x": 0.47,
@@ -164,7 +164,7 @@
   "liquidation": {
     "value": 4145122900.0,
     "per_share": 457.9,
-    "downside_to_liquidation": -0.392
+    "downside_to_liquidation": -0.379
   },
   "checklist": {
     "A_cycle_not_structural": {

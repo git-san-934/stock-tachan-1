@@ -5,16 +5,16 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 6,
-    "name": "後退",
-    "label": "⑥ 後退",
-    "zone": "sell",
-    "level": 0.406,
+    "num": 7,
+    "name": "不況",
+    "label": "⑦ 不況",
+    "zone": "buy",
+    "level": 0.342,
     "momentum": -0.423
   },
-  "as_of_price": "2026-07-17",
-  "price": 1124.0,
-  "market_cap_oku": 45,
+  "as_of_price": "2026-08-04",
+  "price": 942.0,
+  "market_cap_oku": 37,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0389
   },
   "trough": {
-    "score": 0.417,
+    "score": 0.457,
     "latest_margin": 0.0317,
     "margin_pctile": 0.4,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.418,
-    "price_drawdown_10y": 0.723
+    "price_pctile_10y": 0.238,
+    "price_drawdown_10y": 0.768
   },
   "structural": {
     "sales_cagr": 0.0155,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0389,
     "normalized_ordinary": 64877706.8,
     "normalized_eps": 11.32,
-    "normalized_per": 99.3,
+    "normalized_per": 83.2,
     "midcycle_per": 12.0,
     "fair_value": 135.8,
-    "expected_return_x": 0.12,
-    "pbr": 5.47
+    "expected_return_x": 0.14,
+    "pbr": 4.58
   },
   "liquidation": {
     "value": -1578552500.0,
     "per_share": -393.4,
-    "downside_to_liquidation": 1.35
+    "downside_to_liquidation": 1.418
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.1倍（-88%）。営業レバレッジ DOL は 11.66（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.1倍（-86%）。営業レバレッジ DOL は 11.66（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 19.7,
+  "auto_score": 20.7,
   "passes": {
     "s0_size": false,
     "s1_cheap": false,

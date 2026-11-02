@@ -9,12 +9,12 @@
     "name": "後退",
     "label": "⑥ 後退",
     "zone": "sell",
-    "level": 0.848,
+    "level": 0.854,
     "momentum": -0.155
   },
-  "as_of_price": "2026-07-17",
-  "price": 1144.0,
-  "market_cap_oku": 163,
+  "as_of_price": "2026-08-04",
+  "price": 1169.0,
+  "market_cap_oku": 166,
   "fy_range": [
     2016,
     2025
@@ -111,7 +111,7 @@
     "median_margin": 0.0607
   },
   "trough": {
-    "score": 0.087,
+    "score": 0.083,
     "latest_margin": 0.0691,
     "margin_pctile": 0.8,
     "market_phase_score": 0.0,
@@ -120,21 +120,21 @@
         "key": "copper",
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.386,
+        "pctile": 1.0,
+        "yoy": 0.448,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.963,
-        "yoy": 0.212,
+        "pctile": 0.974,
+        "yoy": 0.237,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.934,
-    "price_drawdown_10y": 0.064
+    "price_pctile_10y": 0.951,
+    "price_drawdown_10y": 0.044
   },
   "structural": {
     "sales_cagr": 0.0308,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0607,
     "normalized_ordinary": 2249935586.0,
     "normalized_eps": 110.35,
-    "normalized_per": 10.4,
+    "normalized_per": 10.6,
     "midcycle_per": 12.0,
     "fair_value": 1324.2,
-    "expected_return_x": 1.16,
-    "pbr": 0.57
+    "expected_return_x": 1.13,
+    "pbr": 0.58
   },
   "liquidation": {
     "value": 6161109000.0,
     "per_share": 431.7,
-    "downside_to_liquidation": 0.623
+    "downside_to_liquidation": 0.631
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.2倍（+16%）。営業レバレッジ DOL は 1.82（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.1倍（+13%）。営業レバレッジ DOL は 1.82（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 40.3,
+  "auto_score": 39.7,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

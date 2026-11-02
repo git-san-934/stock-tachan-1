@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.754,
-    "momentum": 0.269
+    "level": 0.908,
+    "momentum": 0.396
   },
-  "as_of_price": "2026-07-17",
-  "price": 743.0,
-  "market_cap_oku": 1054,
+  "as_of_price": "2026-08-04",
+  "price": 753.0,
+  "market_cap_oku": 1068,
   "fy_range": [
     2017,
     2026
@@ -111,22 +111,22 @@
     "median_margin": 0.0236
   },
   "trough": {
-    "score": 0.25,
+    "score": 0.077,
     "latest_margin": 0.0472,
     "margin_pctile": 0.8,
-    "market_phase_score": 0.5,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "中立",
-        "pctile": 0.578,
-        "yoy": 0.125,
+        "hint": "山寄り",
+        "pctile": 0.778,
+        "yoy": 0.229,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.975,
-    "price_drawdown_10y": 0.072
+    "price_pctile_10y": 0.992,
+    "price_drawdown_10y": 0.059
   },
   "structural": {
     "sales_cagr": -0.0037,
@@ -147,16 +147,16 @@
     "normalized_margin": 0.0236,
     "normalized_ordinary": 4554995494.6,
     "normalized_eps": 22.47,
-    "normalized_per": 33.1,
+    "normalized_per": 33.5,
     "midcycle_per": 12.0,
     "fair_value": 269.6,
     "expected_return_x": 0.36,
-    "pbr": 1.08
+    "pbr": 1.09
   },
   "liquidation": {
     "value": 21078500000.0,
     "per_share": 148.5,
-    "downside_to_liquidation": 0.8
+    "downside_to_liquidation": 0.803
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -175,7 +175,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-64%）。営業レバレッジ DOL は 1.94（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 38.4,
+  "auto_score": 34.1,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

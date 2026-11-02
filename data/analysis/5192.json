@@ -5,16 +5,16 @@
   "market": "プライム（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 3,
-    "name": "拡大",
-    "label": "③ 拡大",
-    "zone": "hold",
-    "level": 0.631,
-    "momentum": 0.432
+    "num": 5,
+    "name": "高原",
+    "label": "⑤ 高原",
+    "zone": "sell",
+    "level": 0.706,
+    "momentum": 0.45
   },
-  "as_of_price": "2026-07-17",
-  "price": 4030.0,
-  "market_cap_oku": 1253,
+  "as_of_price": "2026-08-04",
+  "price": 4060.0,
+  "market_cap_oku": 1262,
   "fy_range": [
     2017,
     2026
@@ -111,30 +111,30 @@
     "median_margin": 0.1143
   },
   "trough": {
-    "score": 0.317,
+    "score": 0.23,
     "latest_margin": 0.1103,
     "margin_pctile": 0.4,
-    "market_phase_score": 0.25,
+    "market_phase_score": 0.0,
     "market_phase_detail": [
       {
         "key": "rubber",
         "label": "天然ゴム ($/kg, 月次)",
         "hint": "山寄り",
-        "pctile": 0.845,
-        "yoy": 0.266,
+        "pctile": 0.825,
+        "yoy": 0.294,
         "stale": false
       },
       {
         "key": "crude_brent",
         "label": "原油ブレント ($/bbl, 月次)",
-        "hint": "中立",
-        "pctile": 0.631,
-        "yoy": 0.204,
+        "hint": "山寄り",
+        "pctile": 0.741,
+        "yoy": 0.509,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.902,
-    "price_drawdown_10y": 0.094
+    "price_drawdown_10y": 0.088
   },
   "structural": {
     "sales_cagr": 0.0373,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.1143,
     "normalized_ordinary": 8391929735.8,
     "normalized_eps": 188.86,
-    "normalized_per": 21.3,
+    "normalized_per": 21.5,
     "midcycle_per": 12.0,
     "fair_value": 2266.3,
     "expected_return_x": 0.56,
-    "pbr": 1.11
+    "pbr": 1.12
   },
   "liquidation": {
     "value": 61717700000.0,
     "per_share": 1984.2,
-    "downside_to_liquidation": 0.508
+    "downside_to_liquidation": 0.511
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.6倍（-44%）。営業レバレッジ DOL は 0.91（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 42.9,
+  "auto_score": 40.8,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,
