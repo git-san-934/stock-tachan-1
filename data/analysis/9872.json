@@ -12,8 +12,8 @@
     "level": 0.603,
     "momentum": -0.231
   },
-  "as_of_price": "2026-08-04",
-  "price": 942.0,
+  "as_of_price": "2026-08-18",
+  "price": 948.0,
   "market_cap_oku": 94,
   "fy_range": [
     2016,
@@ -111,13 +111,13 @@
     "median_margin": 0.016
   },
   "trough": {
-    "score": 0.325,
+    "score": 0.32,
     "latest_margin": 0.0154,
     "margin_pctile": 0.4,
     "market_phase_score": null,
     "market_phase_detail": [],
     "price_pctile_10y": 0.967,
-    "price_drawdown_10y": 0.057
+    "price_drawdown_10y": 0.051
   },
   "structural": {
     "sales_cagr": 0.0167,
@@ -138,11 +138,11 @@
     "normalized_margin": 0.016,
     "normalized_ordinary": 910191457.6,
     "normalized_eps": 63.64,
-    "normalized_per": 14.8,
+    "normalized_per": 14.9,
     "midcycle_per": 12.0,
     "fair_value": 763.7,
     "expected_return_x": 0.81,
-    "pbr": 0.62
+    "pbr": 0.63
   },
   "liquidation": {
     "value": -293000000.0,
@@ -166,7 +166,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.8倍（-19%）。営業レバレッジ DOL は 2.54（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 43.1,
+  "auto_score": 43.0,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

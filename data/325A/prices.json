@@ -1,7 +1,7 @@
 {
   "symbol": "325A.T",
-  "as_of": "2026-08-04",
-  "latest": 1502.0,
+  "as_of": "2026-08-18",
+  "latest": 1745.0,
   "monthly": [
     [
       "2025-02",
@@ -84,9 +84,9 @@
       1774.0
     ]
   ],
-  "pctile_10y": 0.667,
-  "drawdown_from_peak_10y": 0.189,
-  "chg_1y": 0.111,
+  "pctile_10y": 0.857,
+  "drawdown_from_peak_10y": 0.057,
+  "chg_1y": 0.291,
   "currency": "JPY",
   "latest_source": "jquants"
 }

@@ -12,9 +12,9 @@
     "level": 1.0,
     "momentum": 1.0
   },
-  "as_of_price": "2026-08-04",
-  "price": 21150.0,
-  "market_cap_oku": 1974,
+  "as_of_price": "2026-08-18",
+  "price": 25920.0,
+  "market_cap_oku": 2419,
   "fy_range": [
     2017,
     2026
@@ -155,16 +155,16 @@
     "normalized_margin": 0.1,
     "normalized_ordinary": 2248839068.9,
     "normalized_eps": 168.66,
-    "normalized_per": 125.4,
+    "normalized_per": 153.7,
     "midcycle_per": 12.0,
     "fair_value": 2023.9,
-    "expected_return_x": 0.1,
-    "pbr": 5.59
+    "expected_return_x": 0.08,
+    "pbr": 6.85
   },
   "liquidation": {
     "value": 18366899200.0,
     "per_share": 1967.8,
-    "downside_to_liquidation": 0.907
+    "downside_to_liquidation": 0.924
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,7 +180,7 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.1倍（-90%）。営業レバレッジ DOL は 1.55（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.1倍（-92%）。営業レバレッジ DOL は 1.55（大きいほど山で利益が跳ねる）。"
     }
   },
   "auto_score": 35.0,

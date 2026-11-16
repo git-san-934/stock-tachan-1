@@ -1,7 +1,7 @@
 {
   "symbol": "407A.T",
-  "as_of": "2026-08-04",
-  "latest": 870.0,
+  "as_of": "2026-08-18",
+  "latest": 908.0,
   "monthly": [
     [
       "2025-09",
@@ -56,9 +56,9 @@
       949.0
     ]
   ],
-  "pctile_10y": 0.214,
-  "drawdown_from_peak_10y": 0.24,
-  "chg_1y": -0.159,
+  "pctile_10y": 0.286,
+  "drawdown_from_peak_10y": 0.207,
+  "chg_1y": -0.122,
   "currency": "JPY",
   "latest_source": "jquants"
 }

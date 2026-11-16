@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.652,
+    "level": 0.649,
     "momentum": 0.659
   },
-  "as_of_price": "2026-08-04",
-  "price": 2398.0,
-  "market_cap_oku": 17186,
+  "as_of_price": "2026-08-18",
+  "price": 2386.5,
+  "market_cap_oku": 17103,
   "fy_range": [
     2017,
     2026
@@ -125,8 +125,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.926,
-    "price_drawdown_10y": 0.301
+    "price_pctile_10y": 0.918,
+    "price_drawdown_10y": 0.305
   },
   "structural": {
     "sales_cagr": 0.0307,
@@ -147,16 +147,16 @@
     "normalized_margin": 0.0659,
     "normalized_ordinary": 110865598017.3,
     "normalized_eps": 108.28,
-    "normalized_per": 22.1,
+    "normalized_per": 22.0,
     "midcycle_per": 12.0,
     "fair_value": 1299.4,
     "expected_return_x": 0.54,
-    "pbr": 1.67
+    "pbr": 1.66
   },
   "liquidation": {
     "value": -714964800000.0,
     "per_share": -997.6,
-    "downside_to_liquidation": 1.416
+    "downside_to_liquidation": 1.418
   },
   "checklist": {
     "A_cycle_not_structural": {

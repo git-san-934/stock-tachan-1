@@ -12,9 +12,9 @@
     "level": 0.333,
     "momentum": 1.0
   },
-  "as_of_price": "2026-08-04",
-  "price": 67.0,
-  "market_cap_oku": 25,
+  "as_of_price": "2026-08-18",
+  "price": 69.0,
+  "market_cap_oku": 26,
   "fy_range": [
     2016,
     2025
@@ -111,7 +111,7 @@
     "median_margin": -0.0702
   },
   "trough": {
-    "score": 0.608,
+    "score": 0.605,
     "latest_margin": -0.0703,
     "margin_pctile": 0.5,
     "market_phase_score": 0.0,
@@ -134,7 +134,7 @@
       }
     ],
     "price_pctile_10y": 0.033,
-    "price_drawdown_10y": 0.884
+    "price_drawdown_10y": 0.88
   },
   "structural": {
     "sales_cagr": -0.1281,
@@ -159,12 +159,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 0.8
+    "pbr": 0.82
   },
   "liquidation": {
     "value": -127103250100.0,
     "per_share": -3334.8,
-    "downside_to_liquidation": 50.773
+    "downside_to_liquidation": 49.33
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 27.7,
+  "auto_score": 27.6,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

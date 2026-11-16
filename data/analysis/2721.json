@@ -9,12 +9,12 @@
     "name": "不況",
     "label": "⑦ 不況",
     "zone": "buy",
-    "level": 0.149,
+    "level": 0.14,
     "momentum": -0.654
   },
-  "as_of_price": "2026-08-04",
-  "price": 126.0,
-  "market_cap_oku": 12,
+  "as_of_price": "2026-08-18",
+  "price": 112.0,
+  "market_cap_oku": 10,
   "fy_range": [
     2016,
     2025
@@ -111,13 +111,13 @@
     "median_margin": -0.649
   },
   "trough": {
-    "score": 0.903,
+    "score": 0.91,
     "latest_margin": -1.627,
     "margin_pctile": 0.2,
     "market_phase_score": null,
     "market_phase_detail": [],
-    "price_pctile_10y": 0.057,
-    "price_drawdown_10y": 0.883
+    "price_pctile_10y": 0.033,
+    "price_drawdown_10y": 0.896
   },
   "structural": {
     "sales_cagr": -0.1935,
@@ -142,12 +142,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 10.93
+    "pbr": 9.71
   },
   "liquidation": {
     "value": -145140100.0,
     "per_share": -14.9,
-    "downside_to_liquidation": 1.118
+    "downside_to_liquidation": 1.133
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -166,7 +166,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 51.4,
+  "auto_score": 51.6,
   "passes": {
     "s0_size": false,
     "s1_cheap": false,

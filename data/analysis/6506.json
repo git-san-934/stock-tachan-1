@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.813,
+    "level": 0.816,
     "momentum": 0.609
   },
-  "as_of_price": "2026-08-04",
-  "price": 5133.0,
-  "market_cap_oku": 13689,
+  "as_of_price": "2026-08-18",
+  "price": 5171.0,
+  "market_cap_oku": 13790,
   "fy_range": [
     2017,
     2026
@@ -133,8 +133,8 @@
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.836,
-    "price_drawdown_10y": 0.283
+    "price_pctile_10y": 0.844,
+    "price_drawdown_10y": 0.277
   },
   "structural": {
     "sales_cagr": -0.083,
@@ -155,11 +155,11 @@
     "normalized_margin": 0.1152,
     "normalized_ordinary": 24792733525.6,
     "normalized_eps": 65.08,
-    "normalized_per": 78.9,
+    "normalized_per": 79.5,
     "midcycle_per": 12.0,
     "fair_value": 780.9,
     "expected_return_x": 0.15,
-    "pbr": 6.4
+    "pbr": 6.45
   },
   "liquidation": {
     "value": 23041300000.0,

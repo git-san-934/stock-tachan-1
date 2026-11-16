@@ -1,7 +1,7 @@
 {
   "symbol": "4628.T",
-  "as_of": "2026-08-04",
-  "latest": 8680.0,
+  "as_of": "2026-08-18",
+  "latest": 8900.0,
   "monthly": [
     [
       "2016-09",
@@ -488,9 +488,9 @@
       9730.0
     ]
   ],
-  "pctile_10y": 0.615,
-  "drawdown_from_peak_10y": 0.225,
-  "chg_1y": -0.022,
+  "pctile_10y": 0.705,
+  "drawdown_from_peak_10y": 0.205,
+  "chg_1y": 0.002,
   "currency": "JPY",
   "latest_source": "jquants"
 }

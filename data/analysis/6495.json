@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.544,
+    "level": 0.556,
     "momentum": 0.088
   },
-  "as_of_price": "2026-08-04",
-  "price": 124.0,
-  "market_cap_oku": 60,
+  "as_of_price": "2026-08-18",
+  "price": 127.0,
+  "market_cap_oku": 62,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0156
   },
   "trough": {
-    "score": 0.32,
+    "score": 0.313,
     "latest_margin": 0.0142,
     "margin_pctile": 0.5,
     "market_phase_score": 0.0,
@@ -133,8 +133,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.623,
-    "price_drawdown_10y": 0.545
+    "price_pctile_10y": 0.656,
+    "price_drawdown_10y": 0.534
   },
   "structural": {
     "sales_cagr": 0.0507,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0156,
     "normalized_ordinary": 79662104.6,
     "normalized_eps": 1.14,
-    "normalized_per": 108.6,
+    "normalized_per": 111.3,
     "midcycle_per": 12.0,
     "fair_value": 13.7,
     "expected_return_x": 0.11,
-    "pbr": 1.5
+    "pbr": 1.54
   },
   "liquidation": {
     "value": -230287600.0,
     "per_share": -4.7,
-    "downside_to_liquidation": 1.038
+    "downside_to_liquidation": 1.037
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.1倍（-89%）。営業レバレッジ DOL は 2.92（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 36.5,
+  "auto_score": 36.3,
   "passes": {
     "s0_size": false,
     "s1_cheap": false,

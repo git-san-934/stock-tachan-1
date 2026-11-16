@@ -2,24 +2,10 @@
   "code": "3035",
   "name": "ケイティケイ株式会社",
   "edinet_code": "E02995",
-  "latest_doc_id": "S100WXKZ",
-  "latest_period_end": "2025-08-20",
+  "latest_doc_id": "S100ZBQZ",
+  "latest_period_end": "2026-08-20",
   "shares_outstanding": 5725000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 17185733000.0,
-      "ordinary": 214411000.0,
-      "net_income": 97109000.0,
-      "equity": 2590118000.0,
-      "assets": 8198743000.0,
-      "equity_ratio": 0.316,
-      "roe": 0.038,
-      "eps": 16.97,
-      "bps": 452.64,
-      "ocf": -39710000.0,
-      "cash": 1970599000.0
-    },
     {
       "fy": 2017,
       "sales": 16860547000.0,
@@ -145,21 +131,35 @@
       "bps": 820.19,
       "ocf": 264573000.0,
       "cash": 2197752000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 20192379000.0,
+      "ordinary": 648903000.0,
+      "net_income": 489557000.0,
+      "equity": 5030553000.0,
+      "assets": 10469002000.0,
+      "equity_ratio": 0.481,
+      "roe": 0.103,
+      "eps": 89.52,
+      "bps": 919.13,
+      "ocf": 1020832000.0,
+      "cash": 2961560000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 2522722000.0,
+    "cash_deposits": 3278356000.0,
     "receivables": null,
-    "inventories": 689991000.0,
-    "ppe": 1554147000.0,
-    "intangibles": 308139000.0,
-    "investments_other": 1211661000.0,
-    "total_assets": 9335132000.0,
-    "total_liabilities": 4857374000.0,
-    "net_assets_bs": 4477758000.0,
-    "short_loans": 968996000.0,
+    "inventories": 632512000.0,
+    "ppe": 1615276000.0,
+    "intangibles": 222320000.0,
+    "investments_other": 1520421000.0,
+    "total_assets": 10469002000.0,
+    "total_liabilities": 5438449000.0,
+    "net_assets_bs": 5030553000.0,
+    "short_loans": 946246000.0,
     "current_lt_loans": null,
-    "long_loans": 25432000.0,
+    "long_loans": 9186000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100WXKZ",
-    "S100K088"
+    "S100ZBQZ",
+    "S100MOIM"
   ]
 }

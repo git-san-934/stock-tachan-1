@@ -5,16 +5,16 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 5,
-    "name": "高原",
-    "label": "⑤ 高原",
+    "num": 4,
+    "name": "過熱",
+    "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.717,
+    "level": 0.735,
     "momentum": 0.72
   },
-  "as_of_price": "2026-08-04",
-  "price": 718.0,
-  "market_cap_oku": 30,
+  "as_of_price": "2026-08-18",
+  "price": 817.0,
+  "market_cap_oku": 34,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0327
   },
   "trough": {
-    "score": 0.338,
+    "score": 0.322,
     "latest_margin": 0.0331,
     "margin_pctile": 0.7,
     "market_phase_score": 0.12,
@@ -149,8 +149,8 @@
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.557,
-    "price_drawdown_10y": 0.746
+    "price_pctile_10y": 0.631,
+    "price_drawdown_10y": 0.711
   },
   "structural": {
     "sales_cagr": 0.0329,
@@ -171,16 +171,16 @@
     "normalized_margin": 0.0327,
     "normalized_ordinary": 301602043.9,
     "normalized_eps": 49.33,
-    "normalized_per": 14.6,
+    "normalized_per": 16.6,
     "midcycle_per": 12.0,
     "fair_value": 591.9,
-    "expected_return_x": 0.82,
-    "pbr": 0.39
+    "expected_return_x": 0.72,
+    "pbr": 0.44
   },
   "liquidation": {
     "value": 342770700.0,
     "per_share": 80.1,
-    "downside_to_liquidation": 0.888
+    "downside_to_liquidation": 0.902
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -196,10 +196,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.8倍（-18%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.7倍（-28%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 43.5,
+  "auto_score": 43.0,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,
