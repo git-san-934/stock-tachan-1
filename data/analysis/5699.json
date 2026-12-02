@@ -10,11 +10,11 @@
     "label": "⑥ 後退",
     "zone": "sell",
     "level": 0.712,
-    "momentum": -0.176
+    "momentum": -0.178
   },
-  "as_of_price": "2026-08-18",
-  "price": 1613.0,
-  "market_cap_oku": 55,
+  "as_of_price": "2026-09-03",
+  "price": 1602.0,
+  "market_cap_oku": 54,
   "fy_range": [
     2016,
     2025
@@ -120,21 +120,21 @@
         "key": "iron_ore",
         "label": "鉄鉱石 中国CFR ($/dmt, 月次)",
         "hint": "中立",
-        "pctile": 0.413,
-        "yoy": -0.056,
+        "pctile": 0.358,
+        "yoy": -0.117,
         "stale": false
       },
       {
         "key": "coal_aus",
         "label": "石炭 豪州 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.878,
-        "yoy": 0.367,
+        "pctile": 0.879,
+        "yoy": 0.424,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.869,
-    "price_drawdown_10y": 0.434
+    "price_drawdown_10y": 0.438
   },
   "structural": {
     "sales_cagr": 0.1029,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0663,
     "normalized_ordinary": 479355853.3,
     "normalized_eps": 97.91,
-    "normalized_per": 16.5,
+    "normalized_per": 16.4,
     "midcycle_per": 12.0,
     "fair_value": 1174.9,
     "expected_return_x": 0.73,
-    "pbr": 1.04
+    "pbr": 1.03
   },
   "liquidation": {
     "value": 3197525700.0,
     "per_share": 933.0,
-    "downside_to_liquidation": 0.422
+    "downside_to_liquidation": 0.418
   },
   "checklist": {
     "A_cycle_not_structural": {

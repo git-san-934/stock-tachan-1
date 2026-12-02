@@ -5,16 +5,16 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 3,
-    "name": "拡大",
-    "label": "③ 拡大",
-    "zone": "hold",
-    "level": 0.465,
-    "momentum": 0.043
+    "num": 6,
+    "name": "後退",
+    "label": "⑥ 後退",
+    "zone": "sell",
+    "level": 0.467,
+    "momentum": -0.054
   },
-  "as_of_price": "2026-08-18",
-  "price": 53.0,
-  "market_cap_oku": 92,
+  "as_of_price": "2026-09-03",
+  "price": 56.0,
+  "market_cap_oku": 98,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": -0.1795
   },
   "trough": {
-    "score": 0.656,
+    "score": 0.654,
     "latest_margin": -1.7513,
     "margin_pctile": 0.1,
     "market_phase_score": 0.12,
@@ -121,36 +121,36 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.974,
-        "yoy": 0.237,
+        "pctile": 0.937,
+        "yoy": 0.096,
         "stale": false
       },
       {
         "key": "nickel",
         "label": "ニッケル ($/mt, 月次)",
         "hint": "中立",
-        "pctile": 0.55,
-        "yoy": 0.081,
+        "pctile": 0.468,
+        "yoy": 0.023,
         "stale": false
       },
       {
         "key": "zinc",
         "label": "亜鉛 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.369,
+        "pctile": 0.979,
+        "yoy": 0.211,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.631,
-    "price_drawdown_10y": 0.832
+    "price_pctile_10y": 0.639,
+    "price_drawdown_10y": 0.822
   },
   "structural": {
     "sales_cagr": 0.011,
@@ -175,12 +175,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 1.97
+    "pbr": 2.09
   },
   "liquidation": {
     "value": 2944603900.0,
     "per_share": 16.8,
-    "downside_to_liquidation": 0.683
+    "downside_to_liquidation": 0.7
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -199,7 +199,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 57.4,
+  "auto_score": 57.3,
   "passes": {
     "s0_size": false,
     "s1_cheap": false,

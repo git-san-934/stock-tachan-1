@@ -2,24 +2,10 @@
   "code": "3607",
   "name": "株式会社クラウディアホールディングス",
   "edinet_code": "E00617",
-  "latest_doc_id": "S100X5IQ",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZIVB",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 9689200.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 13020497000.0,
-      "ordinary": 346928000.0,
-      "net_income": -1652571000.0,
-      "equity": 5348221000.0,
-      "assets": 12260655000.0,
-      "equity_ratio": 0.4362,
-      "roe": -0.263,
-      "eps": -190.69,
-      "bps": 617.13,
-      "ocf": 1225741000.0,
-      "cash": 1222441000.0
-    },
     {
       "fy": 2017,
       "sales": 12514194000.0,
@@ -78,17 +64,17 @@
     },
     {
       "fy": 2021,
-      "sales": 7015000000.0,
-      "ordinary": -405000000.0,
-      "net_income": -810000000.0,
-      "equity": 2368000000.0,
-      "assets": 13785000000.0,
+      "sales": 7015542000.0,
+      "ordinary": -405549000.0,
+      "net_income": -810807000.0,
+      "equity": 2368645000.0,
+      "assets": 13785061000.0,
       "equity_ratio": 0.1718,
       "roe": -0.2936,
       "eps": -92.2,
       "bps": 268.9,
-      "ocf": 515000000.0,
-      "cash": 4777000000.0
+      "ocf": 515309000.0,
+      "cash": 4777910000.0
     },
     {
       "fy": 2022,
@@ -145,21 +131,35 @@
       "bps": 440.28,
       "ocf": 859000000.0,
       "cash": 1860000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 13880000000.0,
+      "ordinary": 668000000.0,
+      "net_income": 423000000.0,
+      "equity": 4374000000.0,
+      "assets": 12972000000.0,
+      "equity_ratio": 0.3372,
+      "roe": 0.1016,
+      "eps": 46.84,
+      "bps": 482.62,
+      "ocf": 999000000.0,
+      "cash": 1800000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1894385000.0,
-    "receivables": 870924000.0,
-    "inventories": 200622000.0,
-    "ppe": 5434531000.0,
-    "intangibles": 164205000.0,
-    "investments_other": 3320899000.0,
-    "total_assets": 12625436000.0,
-    "total_liabilities": 8657732000.0,
-    "net_assets_bs": 3967703000.0,
-    "short_loans": 1050000000.0,
-    "current_lt_loans": 1064720000.0,
-    "long_loans": 3619069000.0,
+    "cash_deposits": 1882664000.0,
+    "receivables": 821982000.0,
+    "inventories": 161654000.0,
+    "ppe": 5737973000.0,
+    "intangibles": 136484000.0,
+    "investments_other": 3462699000.0,
+    "total_assets": 12972978000.0,
+    "total_liabilities": 8598836000.0,
+    "net_assets_bs": 4374142000.0,
+    "short_loans": 300000000.0,
+    "current_lt_loans": 1280148000.0,
+    "long_loans": 3563756000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X5IQ",
-    "S100K95P"
+    "S100ZIVB",
+    "S100MXZV"
   ]
 }

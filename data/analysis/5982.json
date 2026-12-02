@@ -9,12 +9,12 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.991,
+    "level": 0.997,
     "momentum": 0.172
   },
-  "as_of_price": "2026-08-18",
-  "price": 4125.0,
-  "market_cap_oku": 815,
+  "as_of_price": "2026-09-03",
+  "price": 4155.0,
+  "market_cap_oku": 821,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0929
   },
   "trough": {
-    "score": 0.007,
+    "score": 0.003,
     "latest_margin": 0.1099,
     "margin_pctile": 1.0,
     "market_phase_score": 0.0,
@@ -121,20 +121,20 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.974,
-        "yoy": 0.237,
+        "pctile": 0.937,
+        "yoy": 0.096,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.975,
-    "price_drawdown_10y": 0.01
+    "price_pctile_10y": 0.992,
+    "price_drawdown_10y": 0.002
   },
   "structural": {
     "sales_cagr": 0.039,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0929,
     "normalized_ordinary": 4874741336.9,
     "normalized_eps": 172.51,
-    "normalized_per": 23.9,
+    "normalized_per": 24.1,
     "midcycle_per": 12.0,
     "fair_value": 2070.2,
     "expected_return_x": 0.5,
-    "pbr": 1.25
+    "pbr": 1.26
   },
   "liquidation": {
     "value": 31314638400.0,
     "per_share": 1583.1,
-    "downside_to_liquidation": 0.616
+    "downside_to_liquidation": 0.619
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.5倍（-50%）。営業レバレッジ DOL は 1.25（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 35.2,
+  "auto_score": 35.1,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

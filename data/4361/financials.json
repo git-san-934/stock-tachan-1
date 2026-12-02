@@ -2,8 +2,8 @@
   "code": "4361",
   "name": "川口化学工業株式会社",
   "edinet_code": "E01006",
-  "latest_doc_id": "S100XLSD",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100V9D5",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 1220000.0,
   "annual": [
     {
@@ -131,35 +131,21 @@
       "bps": 2367.69,
       "ocf": 143369000.0,
       "cash": 744643000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 8814476000.0,
-      "ordinary": 404876000.0,
-      "net_income": 298393000.0,
-      "equity": 3133512000.0,
-      "assets": 8868081000.0,
-      "equity_ratio": 0.353,
-      "roe": 0.099,
-      "eps": 245.11,
-      "bps": 2574.02,
-      "ocf": 829948000.0,
-      "cash": 1212523000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1212523000.0,
+    "cash_deposits": 744643000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 2335333000.0,
-    "intangibles": 9687000.0,
-    "investments_other": 151509000.0,
-    "total_assets": 8868081000.0,
-    "total_liabilities": 5734568000.0,
-    "net_assets_bs": 3133512000.0,
+    "ppe": 2061341000.0,
+    "intangibles": 13265000.0,
+    "investments_other": 118291000.0,
+    "total_assets": 8531532000.0,
+    "total_liabilities": 5649135000.0,
+    "net_assets_bs": 2882396000.0,
     "short_loans": 2160000000.0,
-    "current_lt_loans": 99666000.0,
-    "long_loans": 1255668000.0,
+    "current_lt_loans": 452136000.0,
+    "long_loans": 452626000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XLSD",
+    "S100V9D5",
     "S100KV87"
   ]
 }

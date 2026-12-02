@@ -9,12 +9,12 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.991,
+    "level": 0.997,
     "momentum": 0.082
   },
-  "as_of_price": "2026-08-18",
-  "price": 2028.0,
-  "market_cap_oku": 147,
+  "as_of_price": "2026-09-03",
+  "price": 2055.0,
+  "market_cap_oku": 149,
   "fy_range": [
     2017,
     2026
@@ -111,13 +111,13 @@
     "median_margin": 0.0088
   },
   "trough": {
-    "score": 0.015,
+    "score": 0.01,
     "latest_margin": 0.0223,
     "margin_pctile": 1.0,
     "market_phase_score": null,
     "market_phase_detail": [],
-    "price_pctile_10y": 0.975,
-    "price_drawdown_10y": 0.037
+    "price_pctile_10y": 0.992,
+    "price_drawdown_10y": 0.024
   },
   "structural": {
     "sales_cagr": -0.027,
@@ -138,16 +138,16 @@
     "normalized_margin": 0.0088,
     "normalized_ordinary": 359384173.1,
     "normalized_eps": 34.64,
-    "normalized_per": 58.5,
+    "normalized_per": 59.3,
     "midcycle_per": 12.0,
     "fair_value": 415.7,
     "expected_return_x": 0.2,
-    "pbr": 0.58
+    "pbr": 0.59
   },
   "liquidation": {
     "value": 9930424700.0,
     "per_share": 1367.5,
-    "downside_to_liquidation": 0.326
+    "downside_to_liquidation": 0.335
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -166,7 +166,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.2倍（-80%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 35.4,
+  "auto_score": 35.2,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

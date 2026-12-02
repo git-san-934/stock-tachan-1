@@ -2,8 +2,8 @@
   "code": "7265",
   "name": "エイケン工業株式会社",
   "edinet_code": "E02232",
-  "latest_doc_id": "S100XH0G",
-  "latest_period_end": "2025-10-31",
+  "latest_doc_id": "S100V4W1",
+  "latest_period_end": "2024-10-31",
   "shares_outstanding": 1240000.0,
   "annual": [
     {
@@ -131,32 +131,18 @@
       "bps": 5695.27,
       "ocf": 464705000.0,
       "cash": 824919000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 8100115000.0,
-      "ordinary": 453004000.0,
-      "net_income": 326533000.0,
-      "equity": 6055815000.0,
-      "assets": 7782880000.0,
-      "equity_ratio": 0.778,
-      "roe": 0.055,
-      "eps": 319.31,
-      "bps": 5911.12,
-      "ocf": 762395000.0,
-      "cash": 1147075000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1873825000.0,
+    "cash_deposits": 1487919000.0,
     "receivables": null,
-    "inventories": 797609000.0,
-    "ppe": 2088769000.0,
-    "intangibles": 8796000.0,
-    "investments_other": 762942000.0,
-    "total_assets": 7782880000.0,
-    "total_liabilities": 1727064000.0,
-    "net_assets_bs": 6055815000.0,
+    "inventories": 763765000.0,
+    "ppe": 2021085000.0,
+    "intangibles": 13274000.0,
+    "investments_other": 723936000.0,
+    "total_assets": 7429630000.0,
+    "total_liabilities": 1626070000.0,
+    "net_assets_bs": 5803560000.0,
     "short_loans": 460000000.0,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XH0G",
+    "S100V4W1",
     "S100KKYH"
   ]
 }

@@ -2,8 +2,8 @@
   "code": "3089",
   "name": "テクノアルファ株式会社",
   "edinet_code": "E03007",
-  "latest_doc_id": "S100XN4S",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100VBCN",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 2316000.0,
   "annual": [
     {
@@ -131,33 +131,19 @@
       "bps": 1107.63,
       "ocf": -336029000.0,
       "cash": 449332000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 4522433000.0,
-      "ordinary": 603191000.0,
-      "net_income": 412655000.0,
-      "equity": 2313099000.0,
-      "assets": 3329146000.0,
-      "equity_ratio": 0.695,
-      "roe": 0.193,
-      "eps": 233.71,
-      "bps": 1310.06,
-      "ocf": 606589000.0,
-      "cash": 725118000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 725118000.0,
-    "receivables": 1062567000.0,
+    "cash_deposits": 449332000.0,
+    "receivables": 963727000.0,
     "inventories": null,
-    "ppe": 262950000.0,
-    "intangibles": 60239000.0,
-    "investments_other": 245879000.0,
-    "total_assets": 3329146000.0,
-    "total_liabilities": 1016046000.0,
-    "net_assets_bs": 2313099000.0,
-    "short_loans": 300000000.0,
+    "ppe": 211212000.0,
+    "intangibles": 43492000.0,
+    "investments_other": 210067000.0,
+    "total_assets": 3014471000.0,
+    "total_liabilities": 1058776000.0,
+    "net_assets_bs": 1955694000.0,
+    "short_loans": 510000000.0,
     "current_lt_loans": null,
     "long_loans": null,
     "bonds": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XN4S",
+    "S100VBCN",
     "S100KVER"
   ]
 }

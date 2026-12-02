@@ -2,24 +2,10 @@
   "code": "7805",
   "name": "プリントネット株式会社",
   "edinet_code": "E34363",
-  "latest_doc_id": "S100X68N",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZJ80",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 5460400.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 5858142000.0,
-      "ordinary": 523029000.0,
-      "net_income": 386717000.0,
-      "equity": 908478000.0,
-      "assets": 4233078000.0,
-      "equity_ratio": 0.215,
-      "roe": 0.603,
-      "eps": 96.57,
-      "bps": 214.26,
-      "ocf": 875947000.0,
-      "cash": 1151207000.0
-    },
     {
       "fy": 2017,
       "sales": 6848390000.0,
@@ -145,21 +131,35 @@
       "bps": 861.15,
       "ocf": 1348048000.0,
       "cash": 1528457000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 9076536000.0,
+      "ordinary": 486653000.0,
+      "net_income": 327844000.0,
+      "equity": 4543605000.0,
+      "assets": 7981171000.0,
+      "equity_ratio": 0.568,
+      "roe": 0.075,
+      "eps": 67.62,
+      "bps": 930.85,
+      "ocf": 660950000.0,
+      "cash": 1347486000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1526957000.0,
+    "cash_deposits": 1345836000.0,
     "receivables": null,
-    "inventories": 12875000.0,
-    "ppe": 3740202000.0,
-    "intangibles": 165123000.0,
-    "investments_other": 257488000.0,
-    "total_assets": 7488080000.0,
-    "total_liabilities": 3317858000.0,
-    "net_assets_bs": 4170221000.0,
-    "short_loans": 300000000.0,
-    "current_lt_loans": 416765000.0,
-    "long_loans": 421486000.0,
+    "inventories": 10274000.0,
+    "ppe": 4480722000.0,
+    "intangibles": 158851000.0,
+    "investments_other": 266758000.0,
+    "total_assets": 7981171000.0,
+    "total_liabilities": 3437565000.0,
+    "net_assets_bs": 4543605000.0,
+    "short_loans": 1472984000.0,
+    "current_lt_loans": 71550000.0,
+    "long_loans": 49900000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X68N",
-    "S100KLLX"
+    "S100ZJ80",
+    "S100MY7V"
   ]
 }

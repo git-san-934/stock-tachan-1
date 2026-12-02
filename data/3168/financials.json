@@ -1,24 +1,11 @@
 {
   "code": "3168",
-  "name": "株式会社MERF",
+  "name": "株式会社ＭＥＲＦ",
   "edinet_code": "E25443",
-  "latest_doc_id": "S100X5OB",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZIF8",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 14337200.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 42955523000.0,
-      "ordinary": -458888000.0,
-      "net_income": -389248000.0,
-      "equity": 6607025000.0,
-      "assets": 14375755000.0,
-      "equity_ratio": 0.46,
-      "eps": -27.15,
-      "bps": 460.84,
-      "ocf": -311488000.0,
-      "cash": 1229111000.0
-    },
     {
       "fy": 2017,
       "sales": 52868768000.0,
@@ -142,21 +129,35 @@
       "bps": 652.05,
       "ocf": 2322916000.0,
       "cash": 1637668000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 106845741000.0,
+      "ordinary": 4342249000.0,
+      "net_income": 2791693000.0,
+      "equity": 12452703000.0,
+      "assets": 33456930000.0,
+      "equity_ratio": 0.372,
+      "roe": 0.258,
+      "eps": 197.33,
+      "bps": 879.81,
+      "ocf": 1966146000.0,
+      "cash": 3908801000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1639166000.0,
+    "cash_deposits": 4070502000.0,
     "receivables": null,
-    "inventories": 1462166000.0,
-    "ppe": 3315423000.0,
-    "intangibles": 121512000.0,
-    "investments_other": 1056500000.0,
-    "total_assets": 25705307000.0,
-    "total_liabilities": 16487204000.0,
-    "net_assets_bs": 9218102000.0,
-    "short_loans": 7700000000.0,
-    "current_lt_loans": 1433390000.0,
-    "long_loans": 3581646000.0,
+    "inventories": 3083763000.0,
+    "ppe": 3291681000.0,
+    "intangibles": 32473000.0,
+    "investments_other": 2416027000.0,
+    "total_assets": 33456930000.0,
+    "total_liabilities": 21004226000.0,
+    "net_assets_bs": 12452703000.0,
+    "short_loans": 8749999000.0,
+    "current_lt_loans": 1320971000.0,
+    "long_loans": 3702259000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -164,7 +165,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X5OB",
-    "S100K8TS"
+    "S100ZIF8",
+    "S100MX84"
   ]
 }

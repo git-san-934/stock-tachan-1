@@ -2,9 +2,9 @@
   "code": "6309",
   "name": "巴工業株式会社",
   "edinet_code": "E01705",
-  "latest_doc_id": "S100XHQ6",
-  "latest_period_end": "2025-10-31",
-  "shares_outstanding": 29949600.0,
+  "latest_doc_id": "S100V5U9",
+  "latest_period_end": "2024-10-31",
+  "shares_outstanding": 10533200.0,
   "annual": [
     {
       "fy": 2016,
@@ -85,8 +85,8 @@
       "assets": 43254004000.0,
       "equity_ratio": 0.736,
       "roe": 0.069,
-      "eps": 70.43,
-      "bps": 1063.69,
+      "eps": 211.3,
+      "bps": 3191.07,
       "ocf": 2142851000.0,
       "cash": 12607490000.0
     },
@@ -99,8 +99,8 @@
       "assets": 45742272000.0,
       "equity_ratio": 0.752,
       "roe": 0.08,
-      "eps": 88.84,
-      "bps": 1148.76,
+      "eps": 266.53,
+      "bps": 3446.27,
       "ocf": -1739586000.0,
       "cash": 10732583000.0
     },
@@ -113,8 +113,8 @@
       "assets": 49007016000.0,
       "equity_ratio": 0.752,
       "roe": 0.077,
-      "eps": 91.32,
-      "bps": 1230.44,
+      "eps": 273.95,
+      "bps": 3691.32,
       "ocf": 3512252000.0,
       "cash": 13519519000.0
     },
@@ -127,37 +127,23 @@
       "assets": 53189759000.0,
       "equity_ratio": 0.74,
       "roe": 0.095,
-      "eps": 120.8,
-      "bps": 1314.57,
+      "eps": 362.4,
+      "bps": 3943.7,
       "ocf": 3363993000.0,
       "cash": 14933001000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 59365470000.0,
-      "ordinary": 5401879000.0,
-      "net_income": 3851323000.0,
-      "equity": 42737093000.0,
-      "assets": 56385763000.0,
-      "equity_ratio": 0.758,
-      "roe": 0.094,
-      "eps": 128.66,
-      "bps": 1427.68,
-      "ocf": 2376391000.0,
-      "cash": 13367527000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 13367527000.0,
-    "receivables": 13547857000.0,
-    "inventories": 7013653000.0,
-    "ppe": 7814842000.0,
-    "intangibles": 75300000.0,
-    "investments_other": 6739178000.0,
-    "total_assets": 56385763000.0,
-    "total_liabilities": 13648669000.0,
-    "net_assets_bs": 42737093000.0,
-    "short_loans": 154100000.0,
+    "cash_deposits": 14933001000.0,
+    "receivables": 13697782000.0,
+    "inventories": 5749852000.0,
+    "ppe": 5660328000.0,
+    "intangibles": 103598000.0,
+    "investments_other": 5186039000.0,
+    "total_assets": 53189759000.0,
+    "total_liabilities": 13838457000.0,
+    "net_assets_bs": 39351302000.0,
+    "short_loans": 76820000.0,
     "current_lt_loans": null,
     "long_loans": null,
     "bonds": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHQ6",
+    "S100V5U9",
     "S100KLK1"
   ]
 }

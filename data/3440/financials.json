@@ -2,24 +2,10 @@
   "code": "3440",
   "name": "日創グループ株式会社",
   "edinet_code": "E02493",
-  "latest_doc_id": "S100X6MC",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZJO1",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 6832500.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 4270759000.0,
-      "ordinary": 614756000.0,
-      "net_income": 389240000.0,
-      "equity": 7407883000.0,
-      "assets": 9452078000.0,
-      "equity_ratio": 0.784,
-      "roe": 0.053,
-      "eps": 54.55,
-      "bps": 1039.75,
-      "ocf": 902653000.0,
-      "cash": 4280054000.0
-    },
     {
       "fy": 2017,
       "sales": 6372369000.0,
@@ -78,17 +64,17 @@
     },
     {
       "fy": 2021,
-      "sales": 7534000000.0,
-      "ordinary": 528000000.0,
-      "net_income": 427000000.0,
-      "equity": 9735000000.0,
-      "assets": 12220000000.0,
+      "sales": 7534636000.0,
+      "ordinary": 528604000.0,
+      "net_income": 427125000.0,
+      "equity": 9735120000.0,
+      "assets": 12220672000.0,
       "equity_ratio": 0.789,
       "roe": 0.045,
       "eps": 66.48,
       "bps": 1501.73,
-      "ocf": 1481000000.0,
-      "cash": 5695000000.0
+      "ocf": 1481512000.0,
+      "cash": 5695456000.0
     },
     {
       "fy": 2022,
@@ -145,21 +131,35 @@
       "bps": 1969.95,
       "ocf": 2920000000.0,
       "cash": 7060000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 21512000000.0,
+      "ordinary": 605000000.0,
+      "net_income": 517000000.0,
+      "equity": 12958000000.0,
+      "assets": 35104000000.0,
+      "equity_ratio": 0.369,
+      "roe": 0.04,
+      "eps": 80.58,
+      "bps": 2018.23,
+      "ocf": 2402000000.0,
+      "cash": 10769000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 7752000000.0,
+    "cash_deposits": 10982000000.0,
     "receivables": null,
-    "inventories": 1410000000.0,
-    "ppe": 7471000000.0,
-    "intangibles": 2155000000.0,
-    "investments_other": 1489000000.0,
-    "total_assets": 26948000000.0,
-    "total_liabilities": 14299000000.0,
-    "net_assets_bs": 12648000000.0,
-    "short_loans": 4150000000.0,
-    "current_lt_loans": 1093000000.0,
-    "long_loans": 4849000000.0,
+    "inventories": 1345000000.0,
+    "ppe": 8559000000.0,
+    "intangibles": 3695000000.0,
+    "investments_other": 1231000000.0,
+    "total_assets": 35104000000.0,
+    "total_liabilities": 22145000000.0,
+    "net_assets_bs": 12958000000.0,
+    "short_loans": 7579000000.0,
+    "current_lt_loans": 1694000000.0,
+    "long_loans": 7556000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X6MC",
-    "S100K94L"
+    "S100ZJO1",
+    "S100MXRC"
   ]
 }

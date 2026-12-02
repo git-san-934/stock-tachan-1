@@ -2,8 +2,8 @@
   "code": "1840",
   "name": "株式会社　土屋ホールディングス",
   "edinet_code": "E00240",
-  "latest_doc_id": "S100XHBD",
-  "latest_period_end": "2025-10-31",
+  "latest_doc_id": "S100V551",
+  "latest_period_end": "2024-10-31",
   "shares_outstanding": 25775118.0,
   "annual": [
     {
@@ -131,34 +131,20 @@
       "bps": 517.13,
       "ocf": 3224924000.0,
       "cash": 6643019000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 31456837000.0,
-      "ordinary": -95302000.0,
-      "net_income": -93275000.0,
-      "equity": 13041058000.0,
-      "assets": 26989584000.0,
-      "equity_ratio": 0.4832,
-      "roe": 0.014,
-      "eps": 7.01,
-      "bps": 505.95,
-      "ocf": 1250270000.0,
-      "cash": 4795443000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 5331443000.0,
+    "cash_deposits": 6830019000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 10566392000.0,
-    "intangibles": 200853000.0,
-    "investments_other": 2083297000.0,
-    "total_assets": 26989584000.0,
-    "total_liabilities": 13948525000.0,
-    "net_assets_bs": 13041058000.0,
+    "ppe": 9077029000.0,
+    "intangibles": 196270000.0,
+    "investments_other": 1818420000.0,
+    "total_assets": 27190688000.0,
+    "total_liabilities": 14263794000.0,
+    "net_assets_bs": 12926893000.0,
     "short_loans": null,
-    "current_lt_loans": null,
+    "current_lt_loans": 900000000.0,
     "long_loans": 3000000000.0,
     "bonds": null,
     "current_bonds": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHBD",
+    "S100V551",
     "S100KLB5"
   ]
 }

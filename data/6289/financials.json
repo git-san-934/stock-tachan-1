@@ -2,24 +2,10 @@
   "code": "6289",
   "name": "株式会社技研製作所",
   "edinet_code": "E01690",
-  "latest_doc_id": "S100X6JF",
-  "latest_period_end": "2025-08-31",
-  "shares_outstanding": 28194000.0,
+  "latest_doc_id": "S100ZJBO",
+  "latest_period_end": "2026-08-31",
+  "shares_outstanding": 25966000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 22017000000.0,
-      "ordinary": 4072000000.0,
-      "net_income": 2725000000.0,
-      "equity": 24901000000.0,
-      "assets": 39553000000.0,
-      "equity_ratio": 0.621,
-      "roe": 0.115,
-      "eps": 110.55,
-      "bps": 996.43,
-      "ocf": 4615000000.0,
-      "cash": 3212000000.0
-    },
     {
       "fy": 2017,
       "sales": 25965000000.0,
@@ -145,21 +131,35 @@
       "bps": 1523.25,
       "ocf": 1377000000.0,
       "cash": 5275000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 28424000000.0,
+      "ordinary": 3435000000.0,
+      "net_income": 2522000000.0,
+      "equity": 40677000000.0,
+      "assets": 48548000000.0,
+      "equity_ratio": 0.838,
+      "roe": 0.062,
+      "eps": 98.62,
+      "bps": 1603.61,
+      "ocf": 4177000000.0,
+      "cash": 4872000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 8585000000.0,
-    "receivables": 5421000000.0,
+    "cash_deposits": 7418000000.0,
+    "receivables": 5920000000.0,
     "inventories": null,
-    "ppe": 18861000000.0,
-    "intangibles": 130000000.0,
-    "investments_other": 4995000000.0,
-    "total_assets": 47837000000.0,
-    "total_liabilities": 7551000000.0,
-    "net_assets_bs": 40285000000.0,
-    "short_loans": 505000000.0,
-    "current_lt_loans": 155000000.0,
-    "long_loans": 519000000.0,
+    "ppe": 19523000000.0,
+    "intangibles": 138000000.0,
+    "investments_other": 5487000000.0,
+    "total_assets": 48548000000.0,
+    "total_liabilities": 7870000000.0,
+    "net_assets_bs": 40677000000.0,
+    "short_loans": 425000000.0,
+    "current_lt_loans": 215000000.0,
+    "long_loans": 601000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X6JF",
-    "S100K97R"
+    "S100ZJBO",
+    "S100MXQ1"
   ]
 }

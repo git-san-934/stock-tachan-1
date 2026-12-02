@@ -2,8 +2,8 @@
   "code": "3038",
   "name": "株式会社神戸物産",
   "edinet_code": "E02999",
-  "latest_doc_id": "S100XHUJ",
-  "latest_period_end": "2025-10-31",
+  "latest_doc_id": "S100V5MU",
+  "latest_period_end": "2024-10-31",
   "shares_outstanding": 273600000.0,
   "annual": [
     {
@@ -131,35 +131,21 @@
       "bps": 584.81,
       "ocf": 30772000000.0,
       "cash": 107311000000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 551701000000.0,
-      "ordinary": 48081000000.0,
-      "net_income": 31878000000.0,
-      "equity": 161400000000.0,
-      "assets": 260193000000.0,
-      "equity_ratio": 0.605,
-      "roe": 0.222,
-      "eps": 143.98,
-      "bps": 709.8,
-      "ocf": 42113000000.0,
-      "cash": 130498000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 130994000000.0,
+    "cash_deposits": 107272000000.0,
     "receivables": null,
-    "inventories": 17630000000.0,
-    "ppe": 66221000000.0,
-    "intangibles": 1731000000.0,
-    "investments_other": 7333000000.0,
-    "total_assets": 260193000000.0,
-    "total_liabilities": 98792000000.0,
-    "net_assets_bs": 161400000000.0,
-    "short_loans": 3115000000.0,
+    "inventories": 19645000000.0,
+    "ppe": 64814000000.0,
+    "intangibles": 1504000000.0,
+    "investments_other": 5983000000.0,
+    "total_assets": 233392000000.0,
+    "total_liabilities": 100618000000.0,
+    "net_assets_bs": 132773000000.0,
+    "short_loans": 6865000000.0,
     "current_lt_loans": null,
-    "long_loans": 27019000000.0,
+    "long_loans": 30135000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHUJ",
+    "S100V5MU",
     "S100KL8G"
   ]
 }

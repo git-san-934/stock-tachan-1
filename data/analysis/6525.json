@@ -12,9 +12,9 @@
     "level": 0.512,
     "momentum": -0.995
   },
-  "as_of_price": "2026-08-18",
-  "price": 8660.0,
-  "market_cap_oku": 20620,
+  "as_of_price": "2026-09-03",
+  "price": 8325.0,
+  "market_cap_oku": 19823,
   "fy_range": [
     2020,
     2026
@@ -93,7 +93,7 @@
     "median_margin": 0.1722
   },
   "trough": {
-    "score": 0.285,
+    "score": 0.291,
     "latest_margin": 0.1676,
     "margin_pctile": 0.286,
     "market_phase_score": 0.0,
@@ -111,12 +111,12 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.919,
-    "price_drawdown_10y": 0.202
+    "price_drawdown_10y": 0.233
   },
   "structural": {
     "sales_cagr": 0.1925,
@@ -137,11 +137,11 @@
     "normalized_margin": 0.1722,
     "normalized_ordinary": 31814119275.8,
     "normalized_eps": 93.53,
-    "normalized_per": 92.6,
+    "normalized_per": 89.0,
     "midcycle_per": 12.0,
     "fair_value": 1122.3,
     "expected_return_x": 0.13,
-    "pbr": 12.49
+    "pbr": 12.0
   },
   "liquidation": {
     "value": -12421000000.0,
@@ -165,7 +165,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.1倍（-87%）。営業レバレッジ DOL は 1.63（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 42.1,
+  "auto_score": 42.3,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

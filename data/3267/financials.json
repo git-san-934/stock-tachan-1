@@ -2,8 +2,8 @@
   "code": "3267",
   "name": "株式会社フィル・カンパニー",
   "edinet_code": "E32571",
-  "latest_doc_id": "S100XMZE",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100V9R1",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 5778000.0,
   "annual": [
     {
@@ -131,35 +131,21 @@
       "bps": 551.48,
       "ocf": 2076091000.0,
       "cash": 4822267000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 8233505000.0,
-      "ordinary": 569487000.0,
-      "net_income": 398077000.0,
-      "equity": 3344511000.0,
-      "assets": 9940134000.0,
-      "equity_ratio": 0.3325,
-      "roe": 0.127,
-      "eps": 74.13,
-      "bps": 615.54,
-      "ocf": -440993000.0,
-      "cash": 4934657000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 5044657000.0,
+    "cash_deposits": 4822267000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 477785000.0,
-    "intangibles": 73170000.0,
-    "investments_other": 661034000.0,
-    "total_assets": 9940134000.0,
-    "total_liabilities": 6595622000.0,
-    "net_assets_bs": 3344511000.0,
-    "short_loans": 920000000.0,
-    "current_lt_loans": 696081000.0,
-    "long_loans": 1342968000.0,
+    "ppe": 482180000.0,
+    "intangibles": 106847000.0,
+    "investments_other": 290906000.0,
+    "total_assets": 7496339000.0,
+    "total_liabilities": 4515296000.0,
+    "net_assets_bs": 2981043000.0,
+    "short_loans": 424080000.0,
+    "current_lt_loans": 230984000.0,
+    "long_loans": 826130000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XMZE",
+    "S100V9R1",
     "S100KU9I"
   ]
 }

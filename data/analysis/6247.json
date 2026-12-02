@@ -12,9 +12,9 @@
     "level": 0.866,
     "momentum": 0.058
   },
-  "as_of_price": "2026-08-18",
-  "price": 1758.0,
-  "market_cap_oku": 505,
+  "as_of_price": "2026-09-03",
+  "price": 1748.0,
+  "market_cap_oku": 502,
   "fy_range": [
     2017,
     2026
@@ -121,7 +121,7 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       },
       {
@@ -134,7 +134,7 @@
       }
     ],
     "price_pctile_10y": 0.984,
-    "price_drawdown_10y": 0.034
+    "price_drawdown_10y": 0.039
   },
   "structural": {
     "sales_cagr": 0.0671,
@@ -155,7 +155,7 @@
     "normalized_margin": 0.0755,
     "normalized_ordinary": 2379744620.5,
     "normalized_eps": 57.98,
-    "normalized_per": 30.3,
+    "normalized_per": 30.2,
     "midcycle_per": 12.0,
     "fair_value": 695.7,
     "expected_return_x": 0.4,
@@ -164,7 +164,7 @@
   "liquidation": {
     "value": 25883200000.0,
     "per_share": 900.8,
-    "downside_to_liquidation": 0.488
+    "downside_to_liquidation": 0.485
   },
   "checklist": {
     "A_cycle_not_structural": {

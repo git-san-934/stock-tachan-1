@@ -2,24 +2,10 @@
   "code": "9264",
   "name": "ポエック株式会社",
   "edinet_code": "E33514",
-  "latest_doc_id": "S100X5TH",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZJR7",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 4700826.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 5407357000.0,
-      "ordinary": 184552000.0,
-      "net_income": 106667000.0,
-      "equity": 729767000.0,
-      "assets": 7178266000.0,
-      "equity_ratio": 0.102,
-      "roe": 0.148,
-      "eps": 78.0,
-      "bps": 533.61,
-      "ocf": -164103000.0,
-      "cash": 1115649000.0
-    },
     {
       "fy": 2017,
       "sales": 4942360000.0,
@@ -145,21 +131,35 @@
       "bps": 940.57,
       "ocf": 1062060000.0,
       "cash": 4030081000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 10324605000.0,
+      "ordinary": 842358000.0,
+      "net_income": 764428000.0,
+      "equity": 4712545000.0,
+      "assets": 15782511000.0,
+      "equity_ratio": 0.299,
+      "roe": 0.17,
+      "eps": 169.01,
+      "bps": 1042.29,
+      "ocf": 1115397000.0,
+      "cash": 3896041000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 4339221000.0,
-    "receivables": 2452170000.0,
-    "inventories": 341607000.0,
-    "ppe": 5324745000.0,
-    "intangibles": 523121000.0,
-    "investments_other": 1148702000.0,
-    "total_assets": 15085165000.0,
-    "total_liabilities": 10829393000.0,
-    "net_assets_bs": 4255771000.0,
-    "short_loans": 3630607000.0,
-    "current_lt_loans": 986156000.0,
-    "long_loans": 2103812000.0,
+    "cash_deposits": 4190103000.0,
+    "receivables": 1964142000.0,
+    "inventories": 239064000.0,
+    "ppe": 5825077000.0,
+    "intangibles": 668772000.0,
+    "investments_other": 1744220000.0,
+    "total_assets": 15782511000.0,
+    "total_liabilities": 11069965000.0,
+    "net_assets_bs": 4712545000.0,
+    "short_loans": 2878000000.0,
+    "current_lt_loans": 851479000.0,
+    "long_loans": 3471711000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X5TH",
-    "S100K9AE"
+    "S100ZJR7",
+    "S100MY4V"
   ]
 }

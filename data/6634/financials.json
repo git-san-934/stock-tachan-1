@@ -2,8 +2,8 @@
   "code": "6634",
   "name": "株式会社ネクスグループ",
   "edinet_code": "E05702",
-  "latest_doc_id": "S100XN0W",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100VB26",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 38114227.0,
   "annual": [
     {
@@ -131,43 +131,29 @@
       "bps": 113.77,
       "ocf": -352807000.0,
       "cash": 1145210000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 3562181000.0,
-      "ordinary": -250302000.0,
-      "net_income": -728086000.0,
-      "equity": 3028297000.0,
-      "assets": 134712580000.0,
-      "equity_ratio": 0.022,
-      "roe": -0.201,
-      "eps": -20.05,
-      "bps": 83.92,
-      "ocf": 59643000.0,
-      "cash": 1467253000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1470853000.0,
+    "cash_deposits": 1148810000.0,
     "receivables": null,
-    "inventories": 52769000.0,
-    "ppe": 101571000.0,
-    "intangibles": 1489754000.0,
-    "investments_other": 4303851000.0,
-    "total_assets": 134712580000.0,
-    "total_liabilities": 131684283000.0,
-    "net_assets_bs": 3028297000.0,
-    "short_loans": 365995000.0,
-    "current_lt_loans": 75800000.0,
-    "long_loans": 3728707000.0,
-    "bonds": 20000000.0,
-    "current_bonds": 9000000.0,
+    "inventories": 73962000.0,
+    "ppe": 153978000.0,
+    "intangibles": 1969278000.0,
+    "investments_other": 914776000.0,
+    "total_assets": 5941035000.0,
+    "total_liabilities": 1609763000.0,
+    "net_assets_bs": 4331271000.0,
+    "short_loans": null,
+    "current_lt_loans": 105304000.0,
+    "long_loans": 178572000.0,
+    "bonds": 29000000.0,
+    "current_bonds": 14000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XN0W",
+    "S100VB26",
     "S100KVL1"
   ]
 }

@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.611,
+    "level": 0.615,
     "momentum": 0.406
   },
-  "as_of_price": "2026-08-18",
-  "price": 1725.0,
-  "market_cap_oku": 67,
+  "as_of_price": "2026-09-03",
+  "price": 1738.0,
+  "market_cap_oku": 68,
   "fy_range": [
     2017,
     2026
@@ -120,21 +120,21 @@
         "key": "crude_brent",
         "label": "原油ブレント ($/bbl, 月次)",
         "hint": "山寄り",
-        "pctile": 0.741,
-        "yoy": 0.509,
+        "pctile": 0.832,
+        "yoy": 0.694,
         "stale": false
       },
       {
         "key": "lng_japan",
         "label": "LNG 日本 ($/mmbtu, 月次)",
         "hint": "山寄り",
-        "pctile": 0.931,
-        "yoy": 1.362,
+        "pctile": 0.942,
+        "yoy": 1.673,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.164,
-    "price_drawdown_10y": 0.834
+    "price_pctile_10y": 0.18,
+    "price_drawdown_10y": 0.832
   },
   "structural": {
     "sales_cagr": -0.0311,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0544,
     "normalized_ordinary": 631399213.1,
     "normalized_eps": 112.32,
-    "normalized_per": 15.4,
+    "normalized_per": 15.5,
     "midcycle_per": 12.0,
     "fair_value": 1347.8,
     "expected_return_x": 0.78,
-    "pbr": 0.68
+    "pbr": 0.69
   },
   "liquidation": {
     "value": 5323686100.0,
     "per_share": 1352.9,
-    "downside_to_liquidation": 0.216
+    "downside_to_liquidation": 0.222
   },
   "checklist": {
     "A_cycle_not_structural": {

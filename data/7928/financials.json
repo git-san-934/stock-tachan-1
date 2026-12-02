@@ -2,23 +2,10 @@
   "code": "7928",
   "name": "旭化学工業株式会社",
   "edinet_code": "E01031",
-  "latest_doc_id": "S100X6CC",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZJE8",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 3896000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 6286251000.0,
-      "ordinary": -67797000.0,
-      "net_income": -304080000.0,
-      "equity": 4018009000.0,
-      "assets": 5160864000.0,
-      "equity_ratio": 0.7786,
-      "eps": -89.7,
-      "bps": 1244.74,
-      "ocf": 131816000.0,
-      "cash": 677545000.0
-    },
     {
       "fy": 2017,
       "sales": 7048684000.0,
@@ -143,19 +130,33 @@
       "bps": 1691.61,
       "ocf": 137713000.0,
       "cash": 1194692000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 8869760000.0,
+      "ordinary": 114606000.0,
+      "net_income": 20193000.0,
+      "equity": 5711031000.0,
+      "assets": 7353871000.0,
+      "equity_ratio": 0.7766,
+      "roe": 0.0037,
+      "eps": 6.57,
+      "bps": 1879.08,
+      "ocf": 713716000.0,
+      "cash": 1599084000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1596243000.0,
-    "receivables": 869156000.0,
-    "inventories": 177337000.0,
-    "ppe": 2593491000.0,
-    "intangibles": 40076000.0,
-    "investments_other": 887091000.0,
-    "total_assets": 6678137000.0,
-    "total_liabilities": 1387168000.0,
-    "net_assets_bs": 5290968000.0,
-    "short_loans": 120000000.0,
+    "cash_deposits": 2194341000.0,
+    "receivables": 885203000.0,
+    "inventories": 193830000.0,
+    "ppe": 2630963000.0,
+    "intangibles": 37858000.0,
+    "investments_other": 834819000.0,
+    "total_assets": 7353871000.0,
+    "total_liabilities": 1642839000.0,
+    "net_assets_bs": 5711031000.0,
+    "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
     "bonds": null,
@@ -165,7 +166,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X6CC",
-    "S100K9M3"
+    "S100ZJE8",
+    "S100MY2X"
   ]
 }

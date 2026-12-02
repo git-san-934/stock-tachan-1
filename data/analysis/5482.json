@@ -9,12 +9,12 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.917,
-    "momentum": 0.193
+    "level": 0.923,
+    "momentum": 0.191
   },
-  "as_of_price": "2026-08-18",
-  "price": 3250.0,
-  "market_cap_oku": 2096,
+  "as_of_price": "2026-09-03",
+  "price": 3295.0,
+  "market_cap_oku": 2125,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0424
   },
   "trough": {
-    "score": 0.097,
+    "score": 0.09,
     "latest_margin": 0.0617,
     "margin_pctile": 1.0,
     "market_phase_score": 0.25,
@@ -120,21 +120,21 @@
         "key": "iron_ore",
         "label": "鉄鉱石 中国CFR ($/dmt, 月次)",
         "hint": "中立",
-        "pctile": 0.413,
-        "yoy": -0.056,
+        "pctile": 0.358,
+        "yoy": -0.117,
         "stale": false
       },
       {
         "key": "coal_aus",
         "label": "石炭 豪州 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.878,
-        "yoy": 0.367,
+        "pctile": 0.879,
+        "yoy": 0.424,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.967,
-    "price_drawdown_10y": 0.049
+    "price_pctile_10y": 0.992,
+    "price_drawdown_10y": 0.036
   },
   "structural": {
     "sales_cagr": 0.0075,
@@ -155,11 +155,11 @@
     "normalized_margin": 0.0424,
     "normalized_ordinary": 9311598308.1,
     "normalized_eps": 101.02,
-    "normalized_per": 32.2,
+    "normalized_per": 32.6,
     "midcycle_per": 12.0,
     "fair_value": 1212.3,
     "expected_return_x": 0.37,
-    "pbr": 1.37
+    "pbr": 1.39
   },
   "liquidation": {
     "value": 8200000000.0,
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-63%）。営業レバレッジ DOL は 0.99（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 37.4,
+  "auto_score": 37.2,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

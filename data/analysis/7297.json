@@ -128,8 +128,8 @@
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.974,
-        "yoy": 0.237,
+        "pctile": 0.937,
+        "yoy": 0.096,
         "stale": false
       }
     ],

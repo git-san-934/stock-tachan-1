@@ -9,12 +9,12 @@
     "name": "後退",
     "label": "⑥ 後退",
     "zone": "sell",
-    "level": 0.863,
+    "level": 0.86,
     "momentum": -0.139
   },
-  "as_of_price": "2026-08-18",
-  "price": 2018.0,
-  "market_cap_oku": 1373,
+  "as_of_price": "2026-09-03",
+  "price": 2001.0,
+  "market_cap_oku": 1362,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.1485
   },
   "trough": {
-    "score": 0.12,
+    "score": 0.125,
     "latest_margin": 0.1806,
     "margin_pctile": 0.8,
     "market_phase_score": null,
@@ -125,8 +125,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.975,
-    "price_drawdown_10y": 0.051
+    "price_pctile_10y": 0.967,
+    "price_drawdown_10y": 0.059
   },
   "structural": {
     "sales_cagr": 0.0961,
@@ -147,16 +147,16 @@
     "normalized_margin": 0.1485,
     "normalized_ordinary": 6488304826.6,
     "normalized_eps": 66.71,
-    "normalized_per": 30.2,
+    "normalized_per": 30.0,
     "midcycle_per": 12.0,
     "fair_value": 800.5,
     "expected_return_x": 0.4,
-    "pbr": 1.77
+    "pbr": 1.75
   },
   "liquidation": {
     "value": 42325900000.0,
     "per_share": 621.7,
-    "downside_to_liquidation": 0.692
+    "downside_to_liquidation": 0.689
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -175,7 +175,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-60%）。営業レバレッジ DOL は 1.38（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 38.0,
+  "auto_score": 38.1,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

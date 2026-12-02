@@ -2,8 +2,8 @@
   "code": "7501",
   "name": "株式会社ティムコ",
   "edinet_code": "E02848",
-  "latest_doc_id": "S100XMV5",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100VAZM",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 3339995.0,
   "annual": [
     {
@@ -131,32 +131,18 @@
       "bps": 1827.68,
       "ocf": -117987000.0,
       "cash": 643905000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 3219133000.0,
-      "ordinary": -85393000.0,
-      "net_income": -128865000.0,
-      "equity": 4366128000.0,
-      "assets": 5463645000.0,
-      "equity_ratio": 0.799,
-      "roe": -0.029,
-      "eps": -52.04,
-      "bps": 1763.06,
-      "ocf": -247566000.0,
-      "cash": 566150000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1188850000.0,
+    "cash_deposits": 1616605000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 1072738000.0,
-    "intangibles": 35988000.0,
-    "investments_other": 659529000.0,
-    "total_assets": 5463645000.0,
-    "total_liabilities": 1097516000.0,
-    "net_assets_bs": 4366128000.0,
+    "ppe": 1089000000.0,
+    "intangibles": 45000000.0,
+    "investments_other": 685692000.0,
+    "total_assets": 5536524000.0,
+    "total_liabilities": 1010244000.0,
+    "net_assets_bs": 4526280000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XMV5",
+    "S100VAZM",
     "S100KUV3"
   ]
 }

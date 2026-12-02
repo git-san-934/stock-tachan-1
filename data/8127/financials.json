@@ -2,23 +2,10 @@
   "code": "8127",
   "name": "ヤマトインターナショナル株式会社",
   "edinet_code": "E00600",
-  "latest_doc_id": "S100X5IF",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZIO4",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 21302000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 21566004000.0,
-      "ordinary": 360845000.0,
-      "net_income": -3468711000.0,
-      "equity": 17443741000.0,
-      "assets": 24624706000.0,
-      "equity_ratio": 0.708,
-      "eps": -162.85,
-      "bps": 819.49,
-      "ocf": 278838000.0,
-      "cash": 9094184000.0
-    },
     {
       "fy": 2017,
       "sales": 18704551000.0,
@@ -143,21 +130,35 @@
       "bps": 845.76,
       "ocf": -902813000.0,
       "cash": 6180363000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 19882007000.0,
+      "ordinary": -100688000.0,
+      "net_income": 203416000.0,
+      "equity": 17318903000.0,
+      "assets": 22748299000.0,
+      "equity_ratio": 0.761,
+      "roe": 0.012,
+      "eps": 9.97,
+      "bps": 850.66,
+      "ocf": -587871000.0,
+      "cash": 5368999000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 4880363000.0,
-    "receivables": 1187424000.0,
-    "inventories": 2372972000.0,
-    "ppe": 6699373000.0,
-    "intangibles": 4891000.0,
-    "investments_other": 6288147000.0,
-    "total_assets": 23301133000.0,
-    "total_liabilities": 5986692000.0,
-    "net_assets_bs": 17314441000.0,
+    "cash_deposits": 3668999000.0,
+    "receivables": 1156286000.0,
+    "inventories": 2510044000.0,
+    "ppe": 6639472000.0,
+    "intangibles": 5502000.0,
+    "investments_other": 6502566000.0,
+    "total_assets": 22748299000.0,
+    "total_liabilities": 5429395000.0,
+    "net_assets_bs": 17318903000.0,
     "short_loans": null,
-    "current_lt_loans": 230572000.0,
-    "long_loans": 585745000.0,
+    "current_lt_loans": 197372000.0,
+    "long_loans": 429973000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -165,7 +166,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X5IF",
-    "S100K7NN"
+    "S100ZIO4",
+    "S100MVMK"
   ]
 }

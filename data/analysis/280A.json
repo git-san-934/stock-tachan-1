@@ -5,16 +5,16 @@
   "market": "グロース（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 5,
-    "name": "高原",
-    "label": "⑤ 高原",
-    "zone": "sell",
-    "level": 0.553,
+    "num": 2,
+    "name": "回復",
+    "label": "② 回復",
+    "zone": "buy",
+    "level": 0.475,
     "momentum": -0.007
   },
-  "as_of_price": "2026-08-18",
-  "price": 1239.0,
-  "market_cap_oku": 45,
+  "as_of_price": "2026-09-03",
+  "price": 1049.0,
+  "market_cap_oku": 38,
   "fy_range": [
     2020,
     2025
@@ -87,13 +87,13 @@
     "median_margin": 0.0237
   },
   "trough": {
-    "score": 0.472,
+    "score": 0.542,
     "latest_margin": 0.0392,
     "margin_pctile": 0.667,
     "market_phase_score": null,
     "market_phase_detail": [],
-    "price_pctile_10y": 0.348,
-    "price_drawdown_10y": 0.561
+    "price_pctile_10y": 0.13,
+    "price_drawdown_10y": 0.628
   },
   "structural": {
     "sales_cagr": 0.5376,
@@ -114,16 +114,16 @@
     "normalized_margin": 0.0237,
     "normalized_ordinary": 152007140.6,
     "normalized_eps": 28.77,
-    "normalized_per": 43.1,
+    "normalized_per": 36.5,
     "midcycle_per": 12.0,
     "fair_value": 345.3,
-    "expected_return_x": 0.28,
-    "pbr": 3.22
+    "expected_return_x": 0.33,
+    "pbr": 2.72
   },
   "liquidation": {
     "value": -528576400.0,
     "per_share": -142.9,
-    "downside_to_liquidation": 1.115
+    "downside_to_liquidation": 1.136
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -139,10 +139,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.3倍（-72%）。営業レバレッジ DOL は 1.48（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.3倍（-67%）。営業レバレッジ DOL は 1.48（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 46.8,
+  "auto_score": 48.5,
   "passes": {
     "s0_size": false,
     "s1_cheap": false,

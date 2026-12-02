@@ -2,8 +2,8 @@
   "code": "7131",
   "name": "のむら産業株式会社",
   "edinet_code": "E37082",
-  "latest_doc_id": "S100XHE7",
-  "latest_period_end": "2025-10-31",
+  "latest_doc_id": "S100V5PI",
+  "latest_period_end": "2024-10-31",
   "shares_outstanding": 1391575.0,
   "annual": [
     {
@@ -113,34 +113,20 @@
       "bps": 1434.53,
       "ocf": 479133000.0,
       "cash": 1462453000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 7111932000.0,
-      "ordinary": 753838000.0,
-      "net_income": 508265000.0,
-      "equity": 2349925000.0,
-      "assets": 4910612000.0,
-      "equity_ratio": 0.473,
-      "roe": 0.241,
-      "eps": 384.39,
-      "bps": 1756.7,
-      "ocf": 977735000.0,
-      "cash": 2268428000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 2268428000.0,
+    "cash_deposits": 1462453000.0,
     "receivables": null,
-    "inventories": 163717000.0,
-    "ppe": 761072000.0,
-    "intangibles": 5353000.0,
-    "investments_other": 213003000.0,
-    "total_assets": 4910612000.0,
-    "total_liabilities": 2560687000.0,
-    "net_assets_bs": 2349925000.0,
+    "inventories": 141696000.0,
+    "ppe": 748321000.0,
+    "intangibles": 21673000.0,
+    "investments_other": 203795000.0,
+    "total_assets": 4113961000.0,
+    "total_liabilities": 2201470000.0,
+    "net_assets_bs": 1912491000.0,
     "short_loans": null,
-    "current_lt_loans": null,
+    "current_lt_loans": 35028000.0,
     "long_loans": null,
     "bonds": null,
     "current_bonds": null,
@@ -149,7 +135,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHE7",
+    "S100V5PI",
     "S100NANR"
   ]
 }

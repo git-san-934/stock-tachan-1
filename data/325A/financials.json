@@ -2,9 +2,9 @@
   "code": "325A",
   "name": "株式会社TENTIAL",
   "edinet_code": "E40398",
-  "latest_doc_id": "S100X6TZ",
-  "latest_period_end": "2025-08-31",
-  "shares_outstanding": 7576500.0,
+  "latest_doc_id": "S100ZK9W",
+  "latest_period_end": "2026-08-31",
+  "shares_outstanding": 23289123.0,
   "annual": [
     {
       "fy": 2021,
@@ -25,8 +25,8 @@
       "equity": 608445000.0,
       "assets": 1310458000.0,
       "equity_ratio": 0.464,
-      "eps": -2.16,
-      "bps": -92.15,
+      "eps": -0.72,
+      "bps": -30.71,
       "ocf": -42904000.0,
       "cash": 834281000.0
     },
@@ -39,8 +39,8 @@
       "assets": 2489453000.0,
       "equity_ratio": 0.488,
       "roe": 0.556,
-      "eps": 76.56,
-      "bps": -13.5,
+      "eps": 25.52,
+      "bps": -4.5,
       "ocf": 237263000.0,
       "cash": 1393960000.0
     },
@@ -53,8 +53,8 @@
       "assets": 6262448000.0,
       "equity_ratio": 0.366,
       "roe": 0.605,
-      "eps": 160.11,
-      "bps": 344.2,
+      "eps": 53.37,
+      "bps": 114.73,
       "ocf": 2607712000.0,
       "cash": 4158898000.0
     },
@@ -67,33 +67,47 @@
       "assets": 7538293000.0,
       "equity_ratio": 0.617,
       "roe": 0.235,
-      "eps": 111.18,
-      "bps": 614.28,
+      "eps": 37.06,
+      "bps": 204.76,
       "ocf": -225411000.0,
       "cash": 4329207000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 33218179000.0,
+      "ordinary": 3819050000.0,
+      "net_income": 2402716000.0,
+      "equity": 5939643000.0,
+      "assets": 11266095000.0,
+      "equity_ratio": 0.527,
+      "roe": 0.454,
+      "eps": 106.16,
+      "bps": 264.31,
+      "ocf": 315601000.0,
+      "cash": 1762725000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 4329207000.0,
+    "cash_deposits": 1762725000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 302441000.0,
-    "intangibles": 88833000.0,
-    "investments_other": 443963000.0,
-    "total_assets": 7538293000.0,
-    "total_liabilities": 2884017000.0,
-    "net_assets_bs": 4654275000.0,
+    "ppe": 744386000.0,
+    "intangibles": 101917000.0,
+    "investments_other": 1441014000.0,
+    "total_assets": 11266095000.0,
+    "total_liabilities": 5326451000.0,
+    "net_assets_bs": 5939643000.0,
     "short_loans": null,
-    "current_lt_loans": 101935000.0,
-    "long_loans": 295465000.0,
+    "current_lt_loans": 107145000.0,
+    "long_loans": 188320000.0,
     "bonds": null,
-    "current_bonds": 11500000.0,
+    "current_bonds": null,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X6TZ",
-    "S100VOWS"
+    "S100ZK9W",
+    "S100X6TZ"
   ]
 }

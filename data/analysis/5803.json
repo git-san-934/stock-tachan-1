@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.959,
-    "momentum": 1.0
+    "level": 0.952,
+    "momentum": 0.903
   },
-  "as_of_price": "2026-08-18",
-  "price": 5902.0,
-  "market_cap_oku": 17461,
+  "as_of_price": "2026-09-03",
+  "price": 4951.0,
+  "market_cap_oku": 14648,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0503
   },
   "trough": {
-    "score": 0.055,
+    "score": 0.082,
     "latest_margin": 0.1687,
     "margin_pctile": 1.0,
     "market_phase_score": 0.12,
@@ -121,36 +121,36 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.974,
-        "yoy": 0.237,
+        "pctile": 0.937,
+        "yoy": 0.096,
         "stale": false
       },
       {
         "key": "nickel",
         "label": "ニッケル ($/mt, 月次)",
         "hint": "中立",
-        "pctile": 0.55,
-        "yoy": 0.081,
+        "pctile": 0.468,
+        "yoy": 0.023,
         "stale": false
       },
       {
         "key": "zinc",
         "label": "亜鉛 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.369,
+        "pctile": 0.979,
+        "yoy": 0.211,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.984,
-    "price_drawdown_10y": 0.054
+    "price_pctile_10y": 0.959,
+    "price_drawdown_10y": 0.206
   },
   "structural": {
     "sales_cagr": 0.068,
@@ -171,16 +171,16 @@
     "normalized_margin": 0.0503,
     "normalized_ordinary": 38419030544.9,
     "normalized_eps": 90.9,
-    "normalized_per": 64.9,
+    "normalized_per": 54.5,
     "midcycle_per": 12.0,
     "fair_value": 1090.8,
-    "expected_return_x": 0.18,
-    "pbr": 17.44
+    "expected_return_x": 0.22,
+    "pbr": 14.63
   },
   "liquidation": {
     "value": 38461800000.0,
     "per_share": 130.0,
-    "downside_to_liquidation": 0.978
+    "downside_to_liquidation": 0.974
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -196,10 +196,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.2倍（-82%）。営業レバレッジ DOL は 2.08（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.2倍（-78%）。営業レバレッジ DOL は 2.08（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 36.4,
+  "auto_score": 37.0,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

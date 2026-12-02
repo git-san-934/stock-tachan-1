@@ -9,12 +9,12 @@
     "name": "不況",
     "label": "⑦ 不況",
     "zone": "buy",
-    "level": 0.076,
+    "level": 0.073,
     "momentum": -1.0
   },
-  "as_of_price": "2026-08-18",
-  "price": 162.0,
-  "market_cap_oku": 94,
+  "as_of_price": "2026-09-03",
+  "price": 158.0,
+  "market_cap_oku": 91,
   "fy_range": [
     2017,
     2026
@@ -129,12 +129,12 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.033,
-    "price_drawdown_10y": 0.931
+    "price_pctile_10y": 0.025,
+    "price_drawdown_10y": 0.933
   },
   "structural": {
     "sales_cagr": -0.1016,
@@ -159,12 +159,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 0.23
+    "pbr": 0.22
   },
   "liquidation": {
     "value": 23202900000.0,
     "per_share": 399.9,
-    "downside_to_liquidation": -1.468
+    "downside_to_liquidation": -1.531
   },
   "checklist": {
     "A_cycle_not_structural": {

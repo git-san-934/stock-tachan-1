@@ -2,24 +2,10 @@
   "code": "9270",
   "name": "バリュエンスホールディングス株式会社",
   "edinet_code": "E33807",
-  "latest_doc_id": "S100X6BK",
-  "latest_period_end": "2025-08-31",
-  "shares_outstanding": 13744460.0,
+  "latest_doc_id": "S100ZJA4",
+  "latest_period_end": "2026-08-31",
+  "shares_outstanding": 13934450.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 21980953000.0,
-      "ordinary": 449384000.0,
-      "net_income": 67815000.0,
-      "equity": 2686185000.0,
-      "assets": 7570860000.0,
-      "equity_ratio": 0.3548,
-      "roe": 0.0273,
-      "eps": 12.3,
-      "bps": 483.13,
-      "ocf": 917857000.0,
-      "cash": 2442643000.0
-    },
     {
       "fy": 2017,
       "sales": 22685086000.0,
@@ -144,29 +130,43 @@
       "bps": 559.82,
       "ocf": -555586000.0,
       "cash": 5303467000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 106656294000.0,
+      "ordinary": 5410099000.0,
+      "net_income": 3080223000.0,
+      "equity": 10550894000.0,
+      "assets": 36815849000.0,
+      "equity_ratio": 0.279,
+      "roe": 0.3494,
+      "eps": 233.67,
+      "bps": 779.14,
+      "ocf": 2467601000.0,
+      "cash": 7227051000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 5304975000.0,
+    "cash_deposits": 7227051000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 5856466000.0,
-    "intangibles": 1791921000.0,
-    "investments_other": 3246427000.0,
-    "total_assets": 30938347000.0,
-    "total_liabilities": 23262088000.0,
-    "net_assets_bs": 7676259000.0,
-    "short_loans": 8300000000.0,
-    "current_lt_loans": 523180000.0,
-    "long_loans": 8889973000.0,
-    "bonds": 300000000.0,
+    "ppe": 5494649000.0,
+    "intangibles": 1791483000.0,
+    "investments_other": 3478472000.0,
+    "total_assets": 36815849000.0,
+    "total_liabilities": 26264954000.0,
+    "net_assets_bs": 10550894000.0,
+    "short_loans": 4700000000.0,
+    "current_lt_loans": 7287480000.0,
+    "long_loans": 7560870000.0,
+    "bonds": 100000000.0,
     "current_bonds": 200000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X6BK",
-    "S100K8EE"
+    "S100ZJA4",
+    "S100MXHE"
   ]
 }

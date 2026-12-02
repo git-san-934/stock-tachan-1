@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.93,
+    "level": 0.939,
     "momentum": 0.704
   },
-  "as_of_price": "2026-08-18",
-  "price": 3085.0,
-  "market_cap_oku": 169,
+  "as_of_price": "2026-09-03",
+  "price": 3110.0,
+  "market_cap_oku": 171,
   "fy_range": [
     2019,
     2026
@@ -99,13 +99,13 @@
     "median_margin": 0.1241
   },
   "trough": {
-    "score": 0.08,
+    "score": 0.07,
     "latest_margin": 0.1685,
     "margin_pctile": 1.0,
     "market_phase_score": null,
     "market_phase_detail": [],
-    "price_pctile_10y": 0.805,
-    "price_drawdown_10y": 0.125
+    "price_pctile_10y": 0.829,
+    "price_drawdown_10y": 0.118
   },
   "structural": {
     "sales_cagr": 0.2277,
@@ -126,11 +126,11 @@
     "normalized_margin": 0.1241,
     "normalized_ordinary": 539480841.3,
     "normalized_eps": 68.68,
-    "normalized_per": 44.9,
+    "normalized_per": 45.3,
     "midcycle_per": 12.0,
     "fair_value": 824.2,
     "expected_return_x": 0.27,
-    "pbr": 4.81
+    "pbr": 4.85
   },
   "liquidation": {
     "value": -386175300.0,
@@ -154,7 +154,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.3倍（-73%）。営業レバレッジ DOL は 0.99（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 37.0,
+  "auto_score": 36.8,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

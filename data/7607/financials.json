@@ -2,24 +2,10 @@
   "code": "7607",
   "name": "株式会社進和",
   "edinet_code": "E02896",
-  "latest_doc_id": "S100X5L9",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZIOE",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 13815319.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 46028733000.0,
-      "ordinary": 3100954000.0,
-      "net_income": 2067305000.0,
-      "equity": 19384831000.0,
-      "assets": 33369201000.0,
-      "equity_ratio": 0.5786,
-      "roe": 0.1094,
-      "eps": 160.25,
-      "bps": 1496.51,
-      "ocf": 1221905000.0,
-      "cash": 10327639000.0
-    },
     {
       "fy": 2017,
       "sales": 51400435000.0,
@@ -145,18 +131,32 @@
       "bps": 3243.38,
       "ocf": 11336933000.0,
       "cash": 28786255000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 87512860000.0,
+      "ordinary": 4703519000.0,
+      "net_income": 3269601000.0,
+      "equity": 47437995000.0,
+      "assets": 68461038000.0,
+      "equity_ratio": 0.6904,
+      "roe": 0.0721,
+      "eps": 243.8,
+      "bps": 3523.67,
+      "ocf": -2917822000.0,
+      "cash": 21760016000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 29636513000.0,
+    "cash_deposits": 22607853000.0,
     "receivables": null,
-    "inventories": 10698585000.0,
-    "ppe": 8253514000.0,
-    "intangibles": 696277000.0,
-    "investments_other": 3169053000.0,
-    "total_assets": 74409241000.0,
-    "total_liabilities": 30799924000.0,
-    "net_assets_bs": 43609317000.0,
+    "inventories": 9772483000.0,
+    "ppe": 10258715000.0,
+    "intangibles": 551335000.0,
+    "investments_other": 4505940000.0,
+    "total_assets": 68461038000.0,
+    "total_liabilities": 21023043000.0,
+    "net_assets_bs": 47437995000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X5L9",
-    "S100K8FL"
+    "S100ZIOE",
+    "S100MWWV"
   ]
 }

@@ -5,16 +5,16 @@
   "market": "プライム（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 7,
-    "name": "不況",
-    "label": "⑦ 不況",
-    "zone": "buy",
-    "level": 0.348,
+    "num": 6,
+    "name": "後退",
+    "label": "⑥ 後退",
+    "zone": "sell",
+    "level": 0.383,
     "momentum": -0.226
   },
-  "as_of_price": "2026-08-18",
-  "price": 349.0,
-  "market_cap_oku": 5097,
+  "as_of_price": "2026-09-03",
+  "price": 379.7,
+  "market_cap_oku": 5545,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0415
   },
   "trough": {
-    "score": 0.417,
+    "score": 0.393,
     "latest_margin": 0.0272,
     "margin_pctile": 0.4,
     "market_phase_score": 0.0,
@@ -128,13 +128,13 @@
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.974,
-        "yoy": 0.237,
+        "pctile": 0.937,
+        "yoy": 0.096,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.254,
-    "price_drawdown_10y": 0.548
+    "price_pctile_10y": 0.352,
+    "price_drawdown_10y": 0.509
   },
   "structural": {
     "sales_cagr": 0.0476,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0415,
     "normalized_ordinary": 91463173013.7,
     "normalized_eps": 43.84,
-    "normalized_per": 8.0,
+    "normalized_per": 8.7,
     "midcycle_per": 12.0,
     "fair_value": 526.1,
-    "expected_return_x": 1.51,
-    "pbr": 0.51
+    "expected_return_x": 1.39,
+    "pbr": 0.55
   },
   "liquidation": {
     "value": -143225000000.0,
     "per_share": -98.1,
-    "downside_to_liquidation": 1.281
+    "downside_to_liquidation": 1.258
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -178,12 +178,12 @@
       "note": "自己資本比率 38%（この10年の最低は 27%）、ネット有利子負債は自己資本の -0.08 倍。"
     },
     "C_operating_leverage_upside": {
-      "mark": "△",
+      "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.5倍（+51%）。営業レバレッジ DOL は 5.46（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.4倍（+39%）。営業レバレッジ DOL は 5.46（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 50.5,
+  "auto_score": 47.5,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

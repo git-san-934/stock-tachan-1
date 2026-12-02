@@ -2,9 +2,9 @@
   "code": "7804",
   "name": "株式会社ビーアンドピー",
   "edinet_code": "E34800",
-  "latest_doc_id": "S100XHVC",
-  "latest_period_end": "2025-10-31",
-  "shares_outstanding": 2326800.0,
+  "latest_doc_id": "S100V58Y",
+  "latest_period_end": "2024-10-31",
+  "shares_outstanding": 2303800.0,
   "annual": [
     {
       "fy": 2016,
@@ -129,32 +129,18 @@
       "bps": 1493.83,
       "ocf": 442083000.0,
       "cash": 2983032000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 4495008000.0,
-      "ordinary": 709773000.0,
-      "net_income": 491324000.0,
-      "equity": 3810285000.0,
-      "assets": 4695650000.0,
-      "equity_ratio": 0.8115,
-      "roe": 0.1289,
-      "eps": 213.53,
-      "bps": 1642.72,
-      "ocf": 743009000.0,
-      "cash": 3345647000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3345647000.0,
+    "cash_deposits": 2983032000.0,
     "receivables": null,
-    "inventories": 932000.0,
-    "ppe": 171113000.0,
-    "intangibles": 126405000.0,
-    "investments_other": 162869000.0,
-    "total_assets": 4695650000.0,
-    "total_liabilities": 885365000.0,
-    "net_assets_bs": 3810285000.0,
+    "inventories": null,
+    "ppe": 122144000.0,
+    "intangibles": 28943000.0,
+    "investments_other": 185377000.0,
+    "total_assets": 4136729000.0,
+    "total_liabilities": 710500000.0,
+    "net_assets_bs": 3426229000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -165,7 +151,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHVC",
+    "S100V58Y",
     "S100KL3U"
   ]
 }

@@ -2,9 +2,9 @@
   "code": "4992",
   "name": "北興化学工業株式会社",
   "edinet_code": "E01001",
-  "latest_doc_id": "S100XMF0",
-  "latest_period_end": "2025-11-30",
-  "shares_outstanding": 27485000.0,
+  "latest_doc_id": "S100VAKZ",
+  "latest_period_end": "2024-11-30",
+  "shares_outstanding": 29985000.0,
   "annual": [
     {
       "fy": 2016,
@@ -131,35 +131,21 @@
       "bps": 1735.83,
       "ocf": 6073000000.0,
       "cash": 9707000000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 49125000000.0,
-      "ordinary": 6083000000.0,
-      "net_income": 4452000000.0,
-      "equity": 52900000000.0,
-      "assets": 77600000000.0,
-      "equity_ratio": 0.682,
-      "roe": 0.09,
-      "eps": 169.9,
-      "bps": 2051.94,
-      "ocf": 7612000000.0,
-      "cash": 13224000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 7224000000.0,
-    "receivables": 12942000000.0,
-    "inventories": 11975000000.0,
-    "ppe": 11856000000.0,
-    "intangibles": 488000000.0,
-    "investments_other": 19933000000.0,
-    "total_assets": 77600000000.0,
-    "total_liabilities": 24700000000.0,
-    "net_assets_bs": 52900000000.0,
+    "cash_deposits": 6207000000.0,
+    "receivables": 11055000000.0,
+    "inventories": 12170000000.0,
+    "ppe": 10600000000.0,
+    "intangibles": 590000000.0,
+    "investments_other": 13445000000.0,
+    "total_assets": 65322000000.0,
+    "total_liabilities": 19124000000.0,
+    "net_assets_bs": 46198000000.0,
     "short_loans": null,
-    "current_lt_loans": 1000000000.0,
-    "long_loans": null,
+    "current_lt_loans": null,
+    "long_loans": 1000000000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XMF0",
+    "S100VAKZ",
     "S100KUVU"
   ]
 }

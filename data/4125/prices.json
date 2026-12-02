@@ -1,7 +1,7 @@
 {
   "symbol": "4125.T",
-  "as_of": "2026-08-18",
-  "latest": 3820.0,
+  "as_of": "2026-09-03",
+  "latest": 3725.0,
   "monthly": [
     [
       "2021-12",
@@ -236,9 +236,9 @@
       3850.0
     ]
   ],
-  "pctile_10y": 0.814,
-  "drawdown_from_peak_10y": 0.415,
-  "chg_1y": 1.278,
+  "pctile_10y": 0.763,
+  "drawdown_from_peak_10y": 0.429,
+  "chg_1y": 1.222,
   "currency": "JPY",
   "latest_source": "jquants"
 }

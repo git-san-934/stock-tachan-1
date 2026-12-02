@@ -2,24 +2,10 @@
   "code": "1434",
   "name": "JESCOホールディングス株式会社",
   "edinet_code": "E31741",
-  "latest_doc_id": "S100X6GM",
-  "latest_period_end": "2025-08-31",
-  "shares_outstanding": 6954000.0,
+  "latest_doc_id": "S100ZJE1",
+  "latest_period_end": "2026-08-31",
+  "shares_outstanding": 6975400.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 8416512000.0,
-      "ordinary": 273598000.0,
-      "net_income": 247966000.0,
-      "equity": 2332912000.0,
-      "assets": 8675525000.0,
-      "equity_ratio": 0.24,
-      "roe": 0.159,
-      "eps": 40.17,
-      "bps": 333.34,
-      "ocf": -471560000.0,
-      "cash": 761371000.0
-    },
     {
       "fy": 2017,
       "sales": 7859383000.0,
@@ -145,21 +131,35 @@
       "bps": 1077.64,
       "ocf": 896261000.0,
       "cash": 3012672000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 18063594000.0,
+      "ordinary": 1929897000.0,
+      "net_income": 1209670000.0,
+      "equity": 8536324000.0,
+      "assets": 18972470000.0,
+      "equity_ratio": 0.446,
+      "roe": 0.152,
+      "eps": 174.06,
+      "bps": 1214.89,
+      "ocf": -181639000.0,
+      "cash": 2886107000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3059019000.0,
+    "cash_deposits": 3319769000.0,
     "receivables": null,
     "inventories": null,
-    "ppe": 2308684000.0,
-    "intangibles": 197523000.0,
-    "investments_other": 935557000.0,
-    "total_assets": 17647633000.0,
-    "total_liabilities": 10086301000.0,
-    "net_assets_bs": 7561332000.0,
-    "short_loans": 1324582000.0,
-    "current_lt_loans": 386258000.0,
-    "long_loans": 3802718000.0,
+    "ppe": 2331640000.0,
+    "intangibles": 175134000.0,
+    "investments_other": 870279000.0,
+    "total_assets": 18972470000.0,
+    "total_liabilities": 10436145000.0,
+    "net_assets_bs": 8536324000.0,
+    "short_loans": 1300000000.0,
+    "current_lt_loans": 146830000.0,
+    "long_loans": 4922811000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X6GM",
-    "S100K90G"
+    "S100ZJE1",
+    "S100MXKN"
   ]
 }

@@ -10,11 +10,11 @@
     "label": "③ 拡大",
     "zone": "hold",
     "level": 0.643,
-    "momentum": 0.483
+    "momentum": 0.386
   },
-  "as_of_price": "2026-08-18",
-  "price": 1860.0,
-  "market_cap_oku": 811,
+  "as_of_price": "2026-09-03",
+  "price": 1863.0,
+  "market_cap_oku": 812,
   "fy_range": [
     2017,
     2026
@@ -121,36 +121,36 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.974,
-        "yoy": 0.237,
+        "pctile": 0.937,
+        "yoy": 0.096,
         "stale": false
       },
       {
         "key": "nickel",
         "label": "ニッケル ($/mt, 月次)",
         "hint": "中立",
-        "pctile": 0.55,
-        "yoy": 0.081,
+        "pctile": 0.468,
+        "yoy": 0.023,
         "stale": false
       },
       {
         "key": "zinc",
         "label": "亜鉛 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.995,
-        "yoy": 0.369,
+        "pctile": 0.979,
+        "yoy": 0.211,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.984,
-    "price_drawdown_10y": 0.033
+    "price_drawdown_10y": 0.031
   },
   "structural": {
     "sales_cagr": 0.0913,
@@ -171,11 +171,11 @@
     "normalized_margin": 0.0359,
     "normalized_ordinary": 7765160480.9,
     "normalized_eps": 124.59,
-    "normalized_per": 14.9,
+    "normalized_per": 15.0,
     "midcycle_per": 12.0,
     "fair_value": 1495.0,
     "expected_return_x": 0.8,
-    "pbr": 0.96
+    "pbr": 0.97
   },
   "liquidation": {
     "value": 5293600000.0,

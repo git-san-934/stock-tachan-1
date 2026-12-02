@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.739,
-    "momentum": 0.511
+    "level": 0.735,
+    "momentum": 0.508
   },
-  "as_of_price": "2026-08-18",
-  "price": 1773.5,
-  "market_cap_oku": 4469,
+  "as_of_price": "2026-09-03",
+  "price": 1757.5,
+  "market_cap_oku": 4428,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.1349
   },
   "trough": {
-    "score": 0.23,
+    "score": 0.233,
     "latest_margin": 0.1405,
     "margin_pctile": 0.6,
     "market_phase_score": 0.25,
@@ -120,21 +120,21 @@
         "key": "iron_ore",
         "label": "鉄鉱石 中国CFR ($/dmt, 月次)",
         "hint": "中立",
-        "pctile": 0.413,
-        "yoy": -0.056,
+        "pctile": 0.358,
+        "yoy": -0.117,
         "stale": false
       },
       {
         "key": "coal_aus",
         "label": "石炭 豪州 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.878,
-        "yoy": 0.367,
+        "pctile": 0.879,
+        "yoy": 0.424,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.975,
-    "price_drawdown_10y": 0.055
+    "price_pctile_10y": 0.959,
+    "price_drawdown_10y": 0.063
   },
   "structural": {
     "sales_cagr": 0.0659,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.1349,
     "normalized_ordinary": 26407666580.1,
     "normalized_eps": 73.35,
-    "normalized_per": 24.2,
+    "normalized_per": 24.0,
     "midcycle_per": 12.0,
     "fair_value": 880.3,
     "expected_return_x": 0.5,
-    "pbr": 1.13
+    "pbr": 1.12
   },
   "liquidation": {
     "value": 209553400000.0,
     "per_share": 831.6,
-    "downside_to_liquidation": 0.531
+    "downside_to_liquidation": 0.527
   },
   "checklist": {
     "A_cycle_not_structural": {

@@ -9,12 +9,12 @@
     "name": "後退",
     "label": "⑥ 後退",
     "zone": "sell",
-    "level": 0.497,
+    "level": 0.506,
     "momentum": -0.671
   },
-  "as_of_price": "2026-08-18",
-  "price": 635.0,
-  "market_cap_oku": 69,
+  "as_of_price": "2026-09-03",
+  "price": 666.0,
+  "market_cap_oku": 73,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": -0.029
   },
   "trough": {
-    "score": 0.552,
+    "score": 0.547,
     "latest_margin": -0.0498,
     "margin_pctile": 0.5,
     "market_phase_score": 0.0,
@@ -121,7 +121,7 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       },
       {
@@ -133,8 +133,8 @@
         "stale": true
       }
     ],
-    "price_pctile_10y": 0.492,
-    "price_drawdown_10y": 0.902
+    "price_pctile_10y": 0.516,
+    "price_drawdown_10y": 0.898
   },
   "structural": {
     "sales_cagr": -0.0634,
@@ -159,12 +159,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 6.4
+    "pbr": 6.71
   },
   "liquidation": {
     "value": 804962100.0,
     "per_share": 73.0,
-    "downside_to_liquidation": 0.885
+    "downside_to_liquidation": 0.89
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 54.8,
+  "auto_score": 54.7,
   "passes": {
     "s0_size": false,
     "s1_cheap": false,

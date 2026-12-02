@@ -2,9 +2,9 @@
   "code": "6838",
   "name": "株式会社多摩川ホールディングス",
   "edinet_code": "E01864",
-  "latest_doc_id": "S100XHR9",
-  "latest_period_end": "2025-10-31",
-  "shares_outstanding": 6584900.0,
+  "latest_doc_id": "S100V5E9",
+  "latest_period_end": "2024-10-31",
+  "shares_outstanding": 6554900.0,
   "annual": [
     {
       "fy": 2017,
@@ -49,17 +49,17 @@
     },
     {
       "fy": 2020,
-      "sales": 6332983000.0,
-      "ordinary": 672952000.0,
-      "net_income": 439431000.0,
-      "equity": 4156857000.0,
-      "assets": 9423180000.0,
-      "equity_ratio": 0.441,
-      "roe": 0.106,
-      "eps": 96.42,
-      "bps": 830.77,
-      "ocf": 1499076000.0,
-      "cash": 1964866000.0
+      "sales": 6742412000.0,
+      "ordinary": 121537000.0,
+      "net_income": 90232000.0,
+      "equity": 5162922000.0,
+      "assets": 8386929000.0,
+      "equity_ratio": 0.614,
+      "roe": 0.019,
+      "eps": 16.62,
+      "bps": 900.87,
+      "ocf": 1234606000.0,
+      "cash": 2364990000.0
     },
     {
       "fy": 2021,
@@ -116,35 +116,21 @@
       "bps": 720.1,
       "ocf": 257814000.0,
       "cash": 1736207000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 5587974000.0,
-      "ordinary": 231315000.0,
-      "net_income": 268648000.0,
-      "equity": 5471326000.0,
-      "assets": 11276172000.0,
-      "equity_ratio": 0.484,
-      "roe": 0.053,
-      "eps": 41.23,
-      "bps": 837.48,
-      "ocf": -25732000.0,
-      "cash": 1332652000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1342652000.0,
-    "receivables": 2065512000.0,
-    "inventories": 330129000.0,
-    "ppe": 3787268000.0,
-    "intangibles": 25643000.0,
-    "investments_other": 1226214000.0,
-    "total_assets": 11276172000.0,
-    "total_liabilities": 5804845000.0,
-    "net_assets_bs": 5471326000.0,
-    "short_loans": 471148000.0,
-    "current_lt_loans": 390233000.0,
-    "long_loans": 2845417000.0,
+    "cash_deposits": 1736210000.0,
+    "receivables": 1325148000.0,
+    "inventories": 419512000.0,
+    "ppe": 3624306000.0,
+    "intangibles": 39116000.0,
+    "investments_other": 694158000.0,
+    "total_assets": 9842562000.0,
+    "total_liabilities": 5157805000.0,
+    "net_assets_bs": 4684756000.0,
+    "short_loans": 560992000.0,
+    "current_lt_loans": 304554000.0,
+    "long_loans": 2762325000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -152,7 +138,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHR9",
+    "S100V5E9",
     "S100LM2E"
   ]
 }

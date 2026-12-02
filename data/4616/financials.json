@@ -2,8 +2,8 @@
   "code": "4616",
   "name": "川上塗料株式会社",
   "edinet_code": "E00896",
-  "latest_doc_id": "S100XMOI",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100VAEO",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 1000000.0,
   "annual": [
     {
@@ -131,35 +131,21 @@
       "bps": 3231.91,
       "ocf": 139530000.0,
       "cash": 1914788000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 5932496000.0,
-      "ordinary": 96251000.0,
-      "net_income": 72318000.0,
-      "equity": 3334764000.0,
-      "assets": 8674214000.0,
-      "equity_ratio": 0.3844,
-      "roe": 0.0221,
-      "eps": 72.65,
-      "bps": 3350.03,
-      "ocf": 283925000.0,
-      "cash": 1889166000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1889166000.0,
+    "cash_deposits": 1914788000.0,
     "receivables": null,
-    "inventories": 759477000.0,
-    "ppe": 1760439000.0,
-    "intangibles": 8593000.0,
-    "investments_other": 1202586000.0,
-    "total_assets": 8674214000.0,
-    "total_liabilities": 5339450000.0,
-    "net_assets_bs": 3334764000.0,
-    "short_loans": 1020999000.0,
+    "inventories": 798702000.0,
+    "ppe": 1675961000.0,
+    "intangibles": 14373000.0,
+    "investments_other": 1062647000.0,
+    "total_assets": 8462236000.0,
+    "total_liabilities": 5244643000.0,
+    "net_assets_bs": 3217593000.0,
+    "short_loans": 1027186000.0,
     "current_lt_loans": null,
-    "long_loans": 884629000.0,
+    "long_loans": 880705000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XMOI",
+    "S100VAEO",
     "S100KUMQ"
   ]
 }

@@ -2,24 +2,10 @@
   "code": "7447",
   "name": "ナガイレーベン株式会社",
   "edinet_code": "E02809",
-  "latest_doc_id": "S100X5AK",
-  "latest_period_end": "2025-08-31",
-  "shares_outstanding": 35736000.0,
+  "latest_doc_id": "S100ZIG2",
+  "latest_period_end": "2026-08-31",
+  "shares_outstanding": 30736000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 16537600000.0,
-      "ordinary": 4937504000.0,
-      "net_income": 3262039000.0,
-      "equity": 34501759000.0,
-      "assets": 38857286000.0,
-      "equity_ratio": 0.888,
-      "roe": 0.0941,
-      "eps": 98.12,
-      "bps": 1037.76,
-      "ocf": 3565352000.0,
-      "cash": 6704224000.0
-    },
     {
       "fy": 2017,
       "sales": 17017288000.0,
@@ -145,18 +131,32 @@
       "bps": 1355.6,
       "ocf": 2180900000.0,
       "cash": 4746113000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 17205502000.0,
+      "ordinary": 3835162000.0,
+      "net_income": 2650429000.0,
+      "equity": 39056849000.0,
+      "assets": 42192149000.0,
+      "equity_ratio": 0.926,
+      "roe": 0.066,
+      "eps": 88.21,
+      "bps": 1328.26,
+      "ocf": 3528651000.0,
+      "cash": 4899564000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 24246113000.0,
-    "receivables": 2278147000.0,
-    "inventories": 7050930000.0,
-    "ppe": 7255478000.0,
-    "intangibles": 167271000.0,
-    "investments_other": 1069322000.0,
-    "total_assets": 44692182000.0,
-    "total_liabilities": 3373763000.0,
-    "net_assets_bs": 41318419000.0,
+    "cash_deposits": 22399564000.0,
+    "receivables": 1977637000.0,
+    "inventories": 7757713000.0,
+    "ppe": 7181248000.0,
+    "intangibles": 249200000.0,
+    "investments_other": 1178558000.0,
+    "total_assets": 42192149000.0,
+    "total_liabilities": 3135299000.0,
+    "net_assets_bs": 39056849000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X5AK",
-    "S100K81T"
+    "S100ZIG2",
+    "S100MXLW"
   ]
 }

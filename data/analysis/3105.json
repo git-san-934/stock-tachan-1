@@ -9,12 +9,12 @@
     "name": "高原",
     "label": "⑤ 高原",
     "zone": "sell",
-    "level": 0.994,
+    "level": 0.991,
     "momentum": 0.198
   },
-  "as_of_price": "2026-08-18",
-  "price": 2318.0,
-  "market_cap_oku": 3925,
+  "as_of_price": "2026-09-03",
+  "price": 2285.0,
+  "market_cap_oku": 3869,
   "fy_range": [
     2016,
     2025
@@ -111,7 +111,7 @@
     "median_margin": 0.0338
   },
   "trough": {
-    "score": 0.013,
+    "score": 0.017,
     "latest_margin": 0.0584,
     "margin_pctile": 1.0,
     "market_phase_score": 0.0,
@@ -129,12 +129,12 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.984,
-    "price_drawdown_10y": 0.063
+    "price_pctile_10y": 0.975,
+    "price_drawdown_10y": 0.077
   },
   "structural": {
     "sales_cagr": -0.0054,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0338,
     "normalized_ordinary": 17566869785.6,
     "normalized_eps": 72.62,
-    "normalized_per": 31.9,
+    "normalized_per": 31.5,
     "midcycle_per": 12.0,
     "fair_value": 871.5,
     "expected_return_x": 0.38,
-    "pbr": 1.26
+    "pbr": 1.24
   },
   "liquidation": {
     "value": 30980700000.0,
     "per_share": 183.0,
-    "downside_to_liquidation": 0.921
+    "downside_to_liquidation": 0.92
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-62%）。営業レバレッジ DOL は 2.52（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 28.5,
+  "auto_score": 28.6,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

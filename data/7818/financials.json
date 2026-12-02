@@ -2,24 +2,10 @@
   "code": "7818",
   "name": "株式会社トランザクション",
   "edinet_code": "E24753",
-  "latest_doc_id": "S100X6MS",
-  "latest_period_end": "2025-08-31",
-  "shares_outstanding": 28775400.0,
+  "latest_doc_id": "S100ZJZS",
+  "latest_period_end": "2026-08-31",
+  "shares_outstanding": 57550800.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 11941676000.0,
-      "ordinary": 1030518000.0,
-      "net_income": 699095000.0,
-      "equity": 3498176000.0,
-      "assets": 5974684000.0,
-      "equity_ratio": 0.585,
-      "roe": 0.216,
-      "eps": 27.63,
-      "bps": 137.97,
-      "ocf": 804676000.0,
-      "cash": 1413797000.0
-    },
     {
       "fy": 2017,
       "sales": 13485326000.0,
@@ -85,8 +71,8 @@
       "assets": 14422772000.0,
       "equity_ratio": 0.785,
       "roe": 0.195,
-      "eps": 35.35,
-      "bps": 194.56,
+      "eps": 70.71,
+      "bps": 389.11,
       "ocf": 2306228000.0,
       "cash": 5083041000.0
     },
@@ -145,21 +131,35 @@
       "bps": 348.16,
       "ocf": 4247416000.0,
       "cash": 6611013000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 31518841000.0,
+      "ordinary": 6590106000.0,
+      "net_income": 4529858000.0,
+      "equity": 23053911000.0,
+      "assets": 28366055000.0,
+      "equity_ratio": 0.813,
+      "roe": 0.212,
+      "eps": 80.04,
+      "bps": 406.29,
+      "ocf": 3429266000.0,
+      "cash": 7092300000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 6558981000.0,
-    "receivables": 3333702000.0,
+    "cash_deposits": 6852399000.0,
+    "receivables": 4048643000.0,
     "inventories": null,
-    "ppe": 1767846000.0,
-    "intangibles": 221350000.0,
-    "investments_other": 6077059000.0,
-    "total_assets": 23798171000.0,
-    "total_liabilities": 4134816000.0,
-    "net_assets_bs": 19663355000.0,
+    "ppe": 1693656000.0,
+    "intangibles": 1113270000.0,
+    "investments_other": 6459773000.0,
+    "total_assets": 28366055000.0,
+    "total_liabilities": 5312144000.0,
+    "net_assets_bs": 23053911000.0,
     "short_loans": null,
-    "current_lt_loans": 262106000.0,
-    "long_loans": 172500000.0,
+    "current_lt_loans": 290772000.0,
+    "long_loans": 351481000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +167,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X6MS",
-    "S100K9DB"
+    "S100ZJZS",
+    "S100MXV2"
   ]
 }

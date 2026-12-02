@@ -9,12 +9,12 @@
     "name": "拡大",
     "label": "③ 拡大",
     "zone": "hold",
-    "level": 0.581,
-    "momentum": 0.194
+    "level": 0.426,
+    "momentum": 0.152
   },
-  "as_of_price": "2026-08-18",
-  "price": 1083.0,
-  "market_cap_oku": 138,
+  "as_of_price": "2026-09-03",
+  "price": 1064.0,
+  "market_cap_oku": 136,
   "fy_range": [
     2017,
     2026
@@ -111,22 +111,22 @@
     "median_margin": 0.0319
   },
   "trough": {
-    "score": 0.323,
+    "score": 0.497,
     "latest_margin": 0.0148,
     "margin_pctile": 0.1,
-    "market_phase_score": 0.0,
+    "market_phase_score": 0.5,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "山寄り",
-        "pctile": 0.778,
-        "yoy": 0.229,
+        "hint": "中立",
+        "pctile": 0.616,
+        "yoy": 0.195,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.943,
-    "price_drawdown_10y": 0.082
+    "price_pctile_10y": 0.926,
+    "price_drawdown_10y": 0.098
   },
   "structural": {
     "sales_cagr": 0.0043,
@@ -147,16 +147,16 @@
     "normalized_margin": 0.0319,
     "normalized_ordinary": 1349906364.2,
     "normalized_eps": 73.76,
-    "normalized_per": 14.7,
+    "normalized_per": 14.4,
     "midcycle_per": 12.0,
     "fair_value": 885.1,
-    "expected_return_x": 0.82,
-    "pbr": 0.38
+    "expected_return_x": 0.83,
+    "pbr": 0.37
   },
   "liquidation": {
     "value": 2149500000.0,
     "per_share": 167.8,
-    "downside_to_liquidation": 0.845
+    "downside_to_liquidation": 0.842
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -172,10 +172,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.8倍（-18%）。営業レバレッジ DOL は 5.72（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.8倍（-17%）。営業レバレッジ DOL は 5.72（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 30.6,
+  "auto_score": 34.9,
   "passes": {
     "s0_size": true,
     "s1_cheap": true,

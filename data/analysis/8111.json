@@ -5,16 +5,16 @@
   "market": "プライム（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 4,
-    "name": "過熱",
-    "label": "④ 過熱",
-    "zone": "sell",
-    "level": 0.818,
-    "momentum": 0.54
+    "num": 3,
+    "name": "拡大",
+    "label": "③ 拡大",
+    "zone": "hold",
+    "level": 0.66,
+    "momentum": 0.499
   },
-  "as_of_price": "2026-08-18",
-  "price": 2119.0,
-  "market_cap_oku": 3016,
+  "as_of_price": "2026-09-03",
+  "price": 2098.5,
+  "market_cap_oku": 2987,
   "fy_range": [
     2017,
     2026
@@ -111,22 +111,22 @@
     "median_margin": 0.1916
   },
   "trough": {
-    "score": 0.203,
+    "score": 0.377,
     "latest_margin": 0.2465,
     "margin_pctile": 0.9,
-    "market_phase_score": 0.0,
+    "market_phase_score": 0.5,
     "market_phase_detail": [
       {
         "key": "cotton",
         "label": "綿花 ($/kg, 月次)",
-        "hint": "山寄り",
-        "pctile": 0.778,
-        "yoy": 0.229,
+        "hint": "中立",
+        "pctile": 0.616,
+        "yoy": 0.195,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.451,
-    "price_drawdown_10y": 0.464
+    "price_pctile_10y": 0.418,
+    "price_drawdown_10y": 0.469
   },
   "structural": {
     "sales_cagr": 0.0947,
@@ -147,16 +147,16 @@
     "normalized_margin": 0.1916,
     "normalized_ordinary": 18887754451.8,
     "normalized_eps": 92.88,
-    "normalized_per": 22.8,
+    "normalized_per": 22.6,
     "midcycle_per": 12.0,
     "fair_value": 1114.6,
     "expected_return_x": 0.53,
-    "pbr": 2.24
+    "pbr": 2.22
   },
   "liquidation": {
     "value": 73581500000.0,
     "per_share": 516.9,
-    "downside_to_liquidation": 0.756
+    "downside_to_liquidation": 0.754
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -175,7 +175,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.5倍（-47%）。営業レバレッジ DOL は 1.62（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 40.1,
+  "auto_score": 44.4,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

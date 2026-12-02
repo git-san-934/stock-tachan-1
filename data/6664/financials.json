@@ -2,8 +2,8 @@
   "code": "6664",
   "name": "株式会社オプトエレクトロニクス",
   "edinet_code": "E02095",
-  "latest_doc_id": "S100XNIW",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100VAB2",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 6578000.0,
   "annual": [
     {
@@ -126,35 +126,21 @@
       "bps": 793.47,
       "ocf": -251334000.0,
       "cash": 4667274000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 6772484000.0,
-      "ordinary": -421635000.0,
-      "net_income": -226025000.0,
-      "equity": 5169711000.0,
-      "assets": 11346548000.0,
-      "equity_ratio": 0.456,
-      "roe": 0.25649,
-      "eps": -36.59,
-      "bps": 836.8,
-      "ocf": 50582000.0,
-      "cash": 3646063000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 3734650000.0,
+    "cash_deposits": 4701792000.0,
     "receivables": null,
-    "inventories": 1494377000.0,
-    "ppe": 2198179000.0,
-    "intangibles": 263634000.0,
-    "investments_other": 157686000.0,
-    "total_assets": 11346548000.0,
-    "total_liabilities": 6176836000.0,
-    "net_assets_bs": 5169711000.0,
-    "short_loans": 120018000.0,
-    "current_lt_loans": 2426652000.0,
-    "long_loans": 2715767000.0,
+    "inventories": 2216893000.0,
+    "ppe": 2253683000.0,
+    "intangibles": 270393000.0,
+    "investments_other": 153096000.0,
+    "total_assets": 13513592000.0,
+    "total_liabilities": 8611594000.0,
+    "net_assets_bs": 4901998000.0,
+    "short_loans": 243349000.0,
+    "current_lt_loans": 2363949000.0,
+    "long_loans": 4220376000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -162,7 +148,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XNIW",
+    "S100VAB2",
     "S100KUS7"
   ]
 }

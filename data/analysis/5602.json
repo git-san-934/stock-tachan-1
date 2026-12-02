@@ -10,11 +10,11 @@
     "label": "⑤ 高原",
     "zone": "sell",
     "level": 0.872,
-    "momentum": 0.11
+    "momentum": 0.107
   },
-  "as_of_price": "2026-08-18",
-  "price": 1709.0,
-  "market_cap_oku": 1093,
+  "as_of_price": "2026-09-03",
+  "price": 1716.0,
+  "market_cap_oku": 1098,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0397
   },
   "trough": {
-    "score": 0.133,
+    "score": 0.13,
     "latest_margin": 0.0649,
     "margin_pctile": 0.9,
     "market_phase_score": 0.25,
@@ -120,21 +120,21 @@
         "key": "iron_ore",
         "label": "鉄鉱石 中国CFR ($/dmt, 月次)",
         "hint": "中立",
-        "pctile": 0.413,
-        "yoy": -0.056,
+        "pctile": 0.358,
+        "yoy": -0.117,
         "stale": false
       },
       {
         "key": "coal_aus",
         "label": "石炭 豪州 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.878,
-        "yoy": 0.367,
+        "pctile": 0.879,
+        "yoy": 0.424,
         "stale": false
       }
     ],
     "price_pctile_10y": 0.967,
-    "price_drawdown_10y": 0.057
+    "price_drawdown_10y": 0.054
   },
   "structural": {
     "sales_cagr": 0.0261,
@@ -155,7 +155,7 @@
     "normalized_margin": 0.0397,
     "normalized_ordinary": 4701014675.6,
     "normalized_eps": 51.42,
-    "normalized_per": 33.2,
+    "normalized_per": 33.4,
     "midcycle_per": 12.0,
     "fair_value": 617.1,
     "expected_return_x": 0.36,
@@ -164,7 +164,7 @@
   "liquidation": {
     "value": 33408200000.0,
     "per_share": 522.1,
-    "downside_to_liquidation": 0.695
+    "downside_to_liquidation": 0.696
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -183,7 +183,7 @@
       "note": "平常時の利益で評価すると理論株価は現在値の 0.4倍（-64%）。営業レバレッジ DOL は 3.28（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 38.3,
+  "auto_score": 38.2,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

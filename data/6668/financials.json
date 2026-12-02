@@ -2,24 +2,10 @@
   "code": "6668",
   "name": "株式会社アドテック　プラズマ　テクノロジー",
   "edinet_code": "E02092",
-  "latest_doc_id": "S100X6VA",
-  "latest_period_end": "2025-08-31",
+  "latest_doc_id": "S100ZKC0",
+  "latest_period_end": "2026-08-31",
   "shares_outstanding": 8586000.0,
   "annual": [
-    {
-      "fy": 2016,
-      "sales": 5313621000.0,
-      "ordinary": 129789000.0,
-      "net_income": 28477000.0,
-      "equity": 2883344000.0,
-      "assets": 6394334000.0,
-      "equity_ratio": 0.444,
-      "roe": 0.01,
-      "eps": 3.32,
-      "bps": 330.7,
-      "ocf": 290762000.0,
-      "cash": 1289782000.0
-    },
     {
       "fy": 2017,
       "sales": 7218536000.0,
@@ -78,17 +64,17 @@
     },
     {
       "fy": 2021,
-      "sales": 8003000000.0,
-      "ordinary": 1160000000.0,
-      "net_income": 875000000.0,
-      "equity": 6844000000.0,
-      "assets": 12914000000.0,
+      "sales": 8003320000.0,
+      "ordinary": 1160608000.0,
+      "net_income": 875218000.0,
+      "equity": 6844413000.0,
+      "assets": 12914210000.0,
       "equity_ratio": 0.529,
       "roe": 0.136,
       "eps": 101.96,
       "bps": 795.56,
-      "ocf": -185000000.0,
-      "cash": 2679000000.0
+      "ocf": -185493000.0,
+      "cash": 2679287000.0
     },
     {
       "fy": 2022,
@@ -145,29 +131,43 @@
       "bps": 1538.55,
       "ocf": 3364000000.0,
       "cash": 8016000000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 13884000000.0,
+      "ordinary": 3010000000.0,
+      "net_income": 2127000000.0,
+      "equity": 15517000000.0,
+      "assets": 29515000000.0,
+      "equity_ratio": 0.526,
+      "roe": 0.148,
+      "eps": 248.98,
+      "bps": 1817.35,
+      "ocf": 2100000000.0,
+      "cash": 9141000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 8284000000.0,
-    "receivables": 2604000000.0,
+    "cash_deposits": 9418000000.0,
+    "receivables": 2819000000.0,
     "inventories": null,
-    "ppe": 4973000000.0,
-    "intangibles": 202000000.0,
-    "investments_other": 838000000.0,
-    "total_assets": 27219000000.0,
-    "total_liabilities": 14035000000.0,
-    "net_assets_bs": 13183000000.0,
-    "short_loans": 6330000000.0,
-    "current_lt_loans": 1038000000.0,
-    "long_loans": 4366000000.0,
-    "bonds": 40000000.0,
-    "current_bonds": 520000000.0,
+    "ppe": 5330000000.0,
+    "intangibles": 161000000.0,
+    "investments_other": 558000000.0,
+    "total_assets": 29515000000.0,
+    "total_liabilities": 13997000000.0,
+    "net_assets_bs": 15517000000.0,
+    "short_loans": 6130000000.0,
+    "current_lt_loans": 752000000.0,
+    "long_loans": 4344000000.0,
+    "bonds": 20000000.0,
+    "current_bonds": 20000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X6VA",
-    "S100K9P6"
+    "S100ZKC0",
+    "S100MYNF"
   ]
 }

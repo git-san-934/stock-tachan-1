@@ -12,7 +12,7 @@
     "level": 0.365,
     "momentum": 0.771
   },
-  "as_of_price": "2026-08-18",
+  "as_of_price": "2026-09-03",
   "price": 326.0,
   "market_cap_oku": 73,
   "fy_range": [
@@ -121,7 +121,7 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       },
       {

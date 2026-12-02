@@ -2,9 +2,9 @@
   "code": "7827",
   "name": "株式会社オービス",
   "edinet_code": "E00639",
-  "latest_doc_id": "S100XHFP",
-  "latest_period_end": "2025-10-31",
-  "shares_outstanding": 1775469.0,
+  "latest_doc_id": "S100V5K0",
+  "latest_period_end": "2024-10-31",
+  "shares_outstanding": 1767104.0,
   "annual": [
     {
       "fy": 2016,
@@ -131,35 +131,21 @@
       "bps": 3062.52,
       "ocf": 519929000.0,
       "cash": 785548000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 12639125000.0,
-      "ordinary": 643425000.0,
-      "net_income": 421970000.0,
-      "equity": 5713284000.0,
-      "assets": 12587343000.0,
-      "equity_ratio": 0.454,
-      "roe": 0.076,
-      "eps": 238.24,
-      "bps": 3220.33,
-      "ocf": 678059000.0,
-      "cash": 1039637000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 1129637000.0,
+    "cash_deposits": 875548000.0,
     "receivables": null,
-    "inventories": 170546000.0,
-    "ppe": 5366628000.0,
-    "intangibles": 23087000.0,
-    "investments_other": 280997000.0,
-    "total_assets": 12587343000.0,
-    "total_liabilities": 6874058000.0,
-    "net_assets_bs": 5713284000.0,
+    "inventories": 122819000.0,
+    "ppe": 5755575000.0,
+    "intangibles": 30891000.0,
+    "investments_other": 298030000.0,
+    "total_assets": 12460028000.0,
+    "total_liabilities": 7052326000.0,
+    "net_assets_bs": 5407701000.0,
     "short_loans": null,
-    "current_lt_loans": 1014650000.0,
-    "long_loans": 3530124000.0,
+    "current_lt_loans": 1040807000.0,
+    "long_loans": 3725820000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHFP",
+    "S100V5K0",
     "S100KL5E"
   ]
 }

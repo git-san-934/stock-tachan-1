@@ -2,8 +2,8 @@
   "code": "4627",
   "name": "ナトコ株式会社",
   "edinet_code": "E00915",
-  "latest_doc_id": "S100XH69",
-  "latest_period_end": "2025-10-31",
+  "latest_doc_id": "S100V55P",
+  "latest_period_end": "2024-10-31",
   "shares_outstanding": 8144400.0,
   "annual": [
     {
@@ -131,32 +131,18 @@
       "bps": 3121.47,
       "ocf": 1592688000.0,
       "cash": 6550074000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 22275001000.0,
-      "ordinary": 1509411000.0,
-      "net_income": 1137776000.0,
-      "equity": 24584945000.0,
-      "assets": 31026918000.0,
-      "equity_ratio": 0.787,
-      "roe": 0.047,
-      "eps": 150.62,
-      "bps": 3232.1,
-      "ocf": 1847425000.0,
-      "cash": 7809866000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 10710868000.0,
-    "receivables": 5423360000.0,
-    "inventories": 1362638000.0,
-    "ppe": 6851116000.0,
-    "intangibles": 338447000.0,
-    "investments_other": 2724958000.0,
-    "total_assets": 31026918000.0,
-    "total_liabilities": 6441973000.0,
-    "net_assets_bs": 24584945000.0,
+    "cash_deposits": 10152874000.0,
+    "receivables": 5548638000.0,
+    "inventories": 1331724000.0,
+    "ppe": 6599275000.0,
+    "intangibles": 371563000.0,
+    "investments_other": 1367974000.0,
+    "total_assets": 29829477000.0,
+    "total_liabilities": 6256824000.0,
+    "net_assets_bs": 23572652000.0,
     "short_loans": null,
     "current_lt_loans": null,
     "long_loans": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XH69",
+    "S100V55P",
     "S100KKTZ"
   ]
 }

@@ -2,9 +2,9 @@
   "code": "6522",
   "name": "株式会社アスタリスク",
   "edinet_code": "E36860",
-  "latest_doc_id": "S100X66T",
-  "latest_period_end": "2025-08-31",
-  "shares_outstanding": 7796800.0,
+  "latest_doc_id": "S100Z5F3",
+  "latest_period_end": "2026-08-31",
+  "shares_outstanding": 9196800.0,
   "annual": [
     {
       "fy": 2017,
@@ -123,21 +123,34 @@
       "bps": 221.69,
       "ocf": 184353000.0,
       "cash": 932258000.0
+    },
+    {
+      "fy": 2026,
+      "sales": 1516720000.0,
+      "ordinary": -156912000.0,
+      "net_income": -271796000.0,
+      "equity": 3833692000.0,
+      "assets": 4874840000.0,
+      "equity_ratio": 0.786,
+      "eps": -33.91,
+      "bps": 416.8,
+      "ocf": -199419000.0,
+      "cash": 3104117000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 932258000.0,
+    "cash_deposits": 3104117000.0,
     "receivables": null,
-    "inventories": 404829000.0,
-    "ppe": 898609000.0,
-    "intangibles": 21489000.0,
-    "investments_other": 131502000.0,
-    "total_assets": 2781213000.0,
-    "total_liabilities": 1051988000.0,
-    "net_assets_bs": 1729225000.0,
+    "inventories": 484530000.0,
+    "ppe": 878313000.0,
+    "intangibles": 6645000.0,
+    "investments_other": 29656000.0,
+    "total_assets": 4874840000.0,
+    "total_liabilities": 1041147000.0,
+    "net_assets_bs": 3833692000.0,
     "short_loans": 650000000.0,
-    "current_lt_loans": 21658000.0,
-    "long_loans": 50020000.0,
+    "current_lt_loans": 19992000.0,
+    "long_loans": 30028000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -145,7 +158,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100X66T",
+    "S100Z5F3",
     "S100MYHQ"
   ]
 }

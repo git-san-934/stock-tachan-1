@@ -5,24 +5,23 @@
   "market": "スタンダード（内国株式）",
   "profit_basis": "経常利益",
   "cycle_phase": {
-    "num": 4,
-    "name": "過熱",
-    "label": "④ 過熱",
+    "num": 6,
+    "name": "後退",
+    "label": "⑥ 後退",
     "zone": "sell",
-    "level": 0.936,
-    "momentum": 0.708
+    "level": 0.866,
+    "momentum": -0.606
   },
-  "as_of_price": "2026-08-18",
-  "price": 1501.0,
-  "market_cap_oku": 43,
+  "as_of_price": "2026-09-03",
+  "price": 1456.0,
+  "market_cap_oku": 42,
   "fy_range": [
-    2016,
-    2025
+    2017,
+    2026
   ],
   "n_years": 10,
   "series": {
     "fy": [
-      2016,
       2017,
       2018,
       2019,
@@ -31,10 +30,10 @@
       2022,
       2023,
       2024,
-      2025
+      2025,
+      2026
     ],
     "sales": [
-      1980507000.0,
       1979466000.0,
       1980253000.0,
       1903915000.0,
@@ -43,10 +42,10 @@
       1525146000.0,
       1748052000.0,
       2182874000.0,
-      2291251000.0
+      2291251000.0,
+      2307749000.0
     ],
     "ordinary": [
-      45363000.0,
       246251000.0,
       219814000.0,
       361659000.0,
@@ -55,10 +54,10 @@
       245224000.0,
       290018000.0,
       408285000.0,
-      514762000.0
+      514762000.0,
+      473378000.0
     ],
     "ordinary_margin": [
-      0.0229,
       0.1244,
       0.111,
       0.19,
@@ -67,10 +66,10 @@
       0.1608,
       0.1659,
       0.187,
-      0.2247
+      0.2247,
+      0.2051
     ],
     "equity_ratio": [
-      0.586,
       0.635,
       0.562,
       0.617,
@@ -79,10 +78,10 @@
       0.77,
       0.708,
       0.684,
-      0.714
+      0.714,
+      0.756
     ],
     "ocf": [
-      104133000.0,
       715068000.0,
       335405000.0,
       906921000.0,
@@ -91,82 +90,83 @@
       414243000.0,
       149315000.0,
       907254000.0,
-      603808000.0
+      603808000.0,
+      540177000.0
     ]
   },
   "cost_structure": {
-    "variable_cost_ratio": 0.8789,
-    "fixed_cost": -73250840.2,
-    "contribution_margin": 0.1211,
-    "breakeven_sales": -604812327.0,
-    "dol": 0.54,
-    "r2": 0.796,
+    "variable_cost_ratio": 0.7945,
+    "fixed_cost": 48209502.7,
+    "contribution_margin": 0.2055,
+    "breakeven_sales": 234588933.5,
+    "dol": 1.0,
+    "r2": 0.907,
     "n_points": 10
   },
   "cyclicality": {
-    "score": 0.6,
-    "elasticity": 12.19,
-    "margin_stdev": 0.0628,
+    "score": 0.4,
+    "elasticity": 2.54,
+    "margin_stdev": 0.0405,
     "has_loss_year": false,
-    "median_margin": 0.1765
+    "median_margin": 0.1885
   },
   "trough": {
-    "score": 0.05,
-    "latest_margin": 0.2247,
-    "margin_pctile": 0.9,
+    "score": 0.105,
+    "latest_margin": 0.2051,
+    "margin_pctile": 0.8,
     "market_phase_score": null,
     "market_phase_detail": [],
-    "price_pctile_10y": 1.0,
-    "price_drawdown_10y": 0.0
+    "price_pctile_10y": 0.984,
+    "price_drawdown_10y": 0.003
   },
   "structural": {
-    "sales_cagr": 0.0163,
+    "sales_cagr": 0.0172,
     "ok": true,
     "shrink_flag": false
   },
   "survival": {
     "ok": true,
-    "equity_ratio": 0.714,
+    "equity_ratio": 0.756,
     "min_equity_ratio": 0.562,
-    "net_debt": 365950000.0,
-    "net_debt_to_equity": 0.06,
+    "net_debt": 42779000.0,
+    "net_debt_to_equity": 0.01,
     "survive_years_if_loss": null
   },
   "valuation": {
     "shares_outstanding": 2901000.0,
     "normalized_sales": 1941690500.0,
-    "normalized_margin": 0.1765,
-    "normalized_ordinary": 342659214.8,
-    "normalized_eps": 82.68,
-    "normalized_per": 18.2,
+    "normalized_margin": 0.1885,
+    "normalized_ordinary": 358406115.6,
+    "normalized_eps": 86.48,
+    "normalized_per": 16.8,
     "midcycle_per": 12.0,
-    "fair_value": 992.2,
-    "expected_return_x": 0.66,
-    "pbr": 0.56
+    "fair_value": 1037.8,
+    "expected_return_x": 0.71,
+    "pbr": 0.52
   },
   "liquidation": {
-    "value": 3329525500.0,
-    "per_share": 1147.7,
-    "downside_to_liquidation": 0.235
+    "value": 3628609200.0,
+    "per_share": 1250.8,
+    "downside_to_liquidation": 0.141
   },
   "checklist": {
     "A_cycle_not_structural": {
       "mark": "○",
       "criteria": "○＝売上が長期で減っていない（谷から戻れる見込み）／△＝やや不安／×＝売上が10年で縮小傾向（構造的衰退の疑い）",
-      "note": "売上の10年成長率 +1.6%、直近5年のピーク売上は過去のピークの 9割以上。EV化・脱炭素などで市場そのものが消えていないかは要目視。"
+      "note": "売上の10年成長率 +1.7%、直近5年のピーク売上は過去のピークの 9割以上。EV化・脱炭素などで市場そのものが消えていないかは要目視。"
     },
     "B_survive_to_next_peak": {
       "mark": "○",
       "criteria": "○＝自己資本比率25%以上かつネット有利子負債が自己資本以下／△＝自己資本比率15%以上／×＝それ未満（谷で資金繰りに窮する恐れ）",
-      "note": "自己資本比率 71%（この10年の最低は 56%）、ネット有利子負債は自己資本の 0.06 倍。"
+      "note": "自己資本比率 76%（この10年の最低は 56%）、ネット有利子負債は自己資本の 0.01 倍。"
     },
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.7倍（-34%）。営業レバレッジ DOL は 0.54（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.7倍（-29%）。営業レバレッジ DOL は 1.0（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 36.2,
+  "auto_score": 37.6,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

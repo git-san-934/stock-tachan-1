@@ -1,7 +1,7 @@
 {
   "symbol": "7729.T",
-  "as_of": "2026-08-18",
-  "latest": 18580.0,
+  "as_of": "2026-09-03",
+  "latest": 16785.0,
   "monthly": [
     [
       "2016-09",
@@ -488,9 +488,9 @@
       17465.0
     ]
   ],
-  "pctile_10y": 0.992,
-  "drawdown_from_peak_10y": 0.077,
-  "chg_1y": 0.762,
+  "pctile_10y": 0.934,
+  "drawdown_from_peak_10y": 0.166,
+  "chg_1y": 0.592,
   "currency": "JPY",
   "latest_source": "jquants"
 }

@@ -9,12 +9,12 @@
     "name": "回復",
     "label": "② 回復",
     "zone": "buy",
-    "level": 0.205,
+    "level": 0.158,
     "momentum": 0.531
   },
-  "as_of_price": "2026-08-18",
-  "price": 679.0,
-  "market_cap_oku": 8,
+  "as_of_price": "2026-09-03",
+  "price": 605.0,
+  "market_cap_oku": 7,
   "fy_range": [
     2017,
     2026
@@ -111,13 +111,13 @@
     "median_margin": -0.0014
   },
   "trough": {
-    "score": 0.863,
+    "score": 0.89,
     "latest_margin": -0.0642,
     "margin_pctile": 0.2,
     "market_phase_score": null,
     "market_phase_detail": [],
-    "price_pctile_10y": 0.213,
-    "price_drawdown_10y": 0.791
+    "price_pctile_10y": 0.082,
+    "price_drawdown_10y": 0.814
   },
   "structural": {
     "sales_cagr": -0.0294,
@@ -142,12 +142,12 @@
     "midcycle_per": 12.0,
     "fair_value": null,
     "expected_return_x": null,
-    "pbr": 0.4
+    "pbr": 0.36
   },
   "liquidation": {
     "value": 181817500.0,
     "per_share": 153.2,
-    "downside_to_liquidation": 0.774
+    "downside_to_liquidation": 0.747
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -166,7 +166,7 @@
       "note": "平常時の利益がマイナス圏で試算できず"
     }
   },
-  "auto_score": 60.7,
+  "auto_score": 61.3,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

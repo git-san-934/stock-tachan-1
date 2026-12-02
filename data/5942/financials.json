@@ -2,8 +2,8 @@
   "code": "5942",
   "name": "日本フイルコン株式会社",
   "edinet_code": "E01370",
-  "latest_doc_id": "S100XMRB",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100VAH5",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 22167211.0,
   "annual": [
     {
@@ -129,34 +129,21 @@
       "bps": 1158.21,
       "ocf": 1971752000.0,
       "cash": 4822622000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 27842145000.0,
-      "ordinary": 944007000.0,
-      "net_income": -726153000.0,
-      "equity": 22552810000.0,
-      "assets": 42957092000.0,
-      "equity_ratio": 0.516,
-      "eps": -37.47,
-      "bps": 1143.22,
-      "ocf": 2994067000.0,
-      "cash": 5113885000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 5189653000.0,
-    "receivables": 8559956000.0,
-    "inventories": 3669330000.0,
-    "ppe": 14038780000.0,
-    "intangibles": 388640000.0,
-    "investments_other": 7086392000.0,
-    "total_assets": 42957092000.0,
-    "total_liabilities": 20404282000.0,
-    "net_assets_bs": 22552810000.0,
-    "short_loans": 6234541000.0,
-    "current_lt_loans": 1939668000.0,
-    "long_loans": 3425760000.0,
+    "cash_deposits": 4895842000.0,
+    "receivables": 8865983000.0,
+    "inventories": 3975102000.0,
+    "ppe": 14848061000.0,
+    "intangibles": 504734000.0,
+    "investments_other": 6425573000.0,
+    "total_assets": 43219636000.0,
+    "total_liabilities": 19960294000.0,
+    "net_assets_bs": 23259341000.0,
+    "short_loans": 5862929000.0,
+    "current_lt_loans": 1638049000.0,
+    "long_loans": 3529505000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -164,7 +151,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XMRB",
+    "S100VAH5",
     "S100KUVR"
   ]
 }

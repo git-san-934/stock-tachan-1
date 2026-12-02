@@ -9,12 +9,12 @@
     "name": "過熱",
     "label": "④ 過熱",
     "zone": "sell",
-    "level": 0.997,
+    "level": 0.988,
     "momentum": 0.601
   },
-  "as_of_price": "2026-08-18",
-  "price": 2862.0,
-  "market_cap_oku": 143,
+  "as_of_price": "2026-09-03",
+  "price": 2663.0,
+  "market_cap_oku": 133,
   "fy_range": [
     2017,
     2026
@@ -111,7 +111,7 @@
     "median_margin": 0.0277
   },
   "trough": {
-    "score": 0.027,
+    "score": 0.043,
     "latest_margin": 0.085,
     "margin_pctile": 1.0,
     "market_phase_score": 0.0,
@@ -121,20 +121,20 @@
         "label": "銅 ($/mt, 月次)",
         "hint": "山寄り",
         "pctile": 1.0,
-        "yoy": 0.448,
+        "yoy": 0.351,
         "stale": false
       },
       {
         "key": "aluminum",
         "label": "アルミ ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.974,
-        "yoy": 0.237,
+        "pctile": 0.937,
+        "yoy": 0.096,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.992,
-    "price_drawdown_10y": 0.16
+    "price_pctile_10y": 0.967,
+    "price_drawdown_10y": 0.219
   },
   "structural": {
     "sales_cagr": 0.0872,
@@ -155,16 +155,16 @@
     "normalized_margin": 0.0277,
     "normalized_ordinary": 294243498.6,
     "normalized_eps": 41.19,
-    "normalized_per": 69.5,
+    "normalized_per": 64.6,
     "midcycle_per": 12.0,
     "fair_value": 494.3,
-    "expected_return_x": 0.17,
-    "pbr": 1.51
+    "expected_return_x": 0.19,
+    "pbr": 1.41
   },
   "liquidation": {
     "value": 486825300.0,
     "per_share": 97.4,
-    "downside_to_liquidation": 0.966
+    "downside_to_liquidation": 0.963
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 0.2倍（-83%）。営業レバレッジ DOL は 2.11（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 0.2倍（-81%）。営業レバレッジ DOL は 2.11（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 35.7,
+  "auto_score": 36.1,
   "passes": {
     "s0_size": true,
     "s1_cheap": false,

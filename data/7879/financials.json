@@ -2,8 +2,8 @@
   "code": "7879",
   "name": "株式会社ノダ",
   "edinet_code": "E00636",
-  "latest_doc_id": "S100XMYW",
-  "latest_period_end": "2025-11-30",
+  "latest_doc_id": "S100VAPG",
+  "latest_period_end": "2024-11-30",
   "shares_outstanding": 17339200.0,
   "annual": [
     {
@@ -131,35 +131,21 @@
       "bps": 2140.4,
       "ocf": 3647528000.0,
       "cash": 21739964000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 64686719000.0,
-      "ordinary": -29017000.0,
-      "net_income": -829234000.0,
-      "equity": 39550422000.0,
-      "assets": 72807147000.0,
-      "equity_ratio": 0.468,
-      "roe": -0.025,
-      "eps": -52.97,
-      "bps": 2175.43,
-      "ocf": 1645003000.0,
-      "cash": 18830728000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 19228728000.0,
-    "receivables": 11891116000.0,
+    "cash_deposits": 22137964000.0,
+    "receivables": 12832878000.0,
     "inventories": null,
-    "ppe": 17756574000.0,
-    "intangibles": 359998000.0,
-    "investments_other": 11023136000.0,
-    "total_assets": 72807147000.0,
-    "total_liabilities": 33256724000.0,
-    "net_assets_bs": 39550422000.0,
-    "short_loans": 8015837000.0,
-    "current_lt_loans": 1300000000.0,
-    "long_loans": 3288340000.0,
+    "ppe": 16561678000.0,
+    "intangibles": 349984000.0,
+    "investments_other": 10090483000.0,
+    "total_assets": 74182330000.0,
+    "total_liabilities": 35260132000.0,
+    "net_assets_bs": 38922198000.0,
+    "short_loans": 7204636000.0,
+    "current_lt_loans": 951250000.0,
+    "long_loans": 2497280000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XMYW",
+    "S100VAPG",
     "S100KUIS"
   ]
 }

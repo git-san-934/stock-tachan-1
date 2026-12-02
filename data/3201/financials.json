@@ -2,9 +2,9 @@
   "code": "3201",
   "name": "日本毛織株式会社",
   "edinet_code": "E00552",
-  "latest_doc_id": "S100XLV8",
-  "latest_period_end": "2025-11-30",
-  "shares_outstanding": 74278000.0,
+  "latest_doc_id": "S100V93S",
+  "latest_period_end": "2024-11-30",
+  "shares_outstanding": 76278000.0,
   "annual": [
     {
       "fy": 2016,
@@ -131,43 +131,29 @@
       "bps": 1780.73,
       "ocf": 10158000000.0,
       "cash": 33419000000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 119377000000.0,
-      "ordinary": 12967000000.0,
-      "net_income": 9090000000.0,
-      "equity": 132152000000.0,
-      "assets": 189756000000.0,
-      "equity_ratio": 0.694,
-      "roe": 0.0715,
-      "eps": 132.27,
-      "bps": 1964.9,
-      "ocf": 12140000000.0,
-      "cash": 31293000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 29023000000.0,
-    "receivables": 27637000000.0,
-    "inventories": 18955000000.0,
-    "ppe": 52839000000.0,
-    "intangibles": 1858000000.0,
-    "investments_other": 42369000000.0,
-    "total_assets": 189756000000.0,
-    "total_liabilities": 57603000000.0,
-    "net_assets_bs": 132152000000.0,
-    "short_loans": 11602000000.0,
+    "cash_deposits": 32447000000.0,
+    "receivables": 30963000000.0,
+    "inventories": 19010000000.0,
+    "ppe": 50234000000.0,
+    "intangibles": 1603000000.0,
+    "investments_other": 30802000000.0,
+    "total_assets": 179935000000.0,
+    "total_liabilities": 56205000000.0,
+    "net_assets_bs": 123730000000.0,
+    "short_loans": 11866000000.0,
     "current_lt_loans": null,
-    "long_loans": 2600000000.0,
-    "bonds": 23000000.0,
-    "current_bonds": 18000000.0,
+    "long_loans": 1170000000.0,
+    "bonds": 41000000.0,
+    "current_bonds": 21000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XLV8",
+    "S100V93S",
     "S100KU9A"
   ]
 }

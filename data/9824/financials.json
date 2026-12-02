@@ -2,9 +2,9 @@
   "code": "9824",
   "name": "泉州電業株式会社",
   "edinet_code": "E02742",
-  "latest_doc_id": "S100XHVV",
-  "latest_period_end": "2025-10-31",
-  "shares_outstanding": 18000000.0,
+  "latest_doc_id": "S100V5YM",
+  "latest_period_end": "2024-10-31",
+  "shares_outstanding": 19500000.0,
   "annual": [
     {
       "fy": 2016,
@@ -71,8 +71,8 @@
       "assets": 67401000000.0,
       "equity_ratio": 0.598,
       "roe": 0.059,
-      "eps": 247.02,
-      "bps": 4295.79,
+      "eps": 123.51,
+      "bps": 2147.9,
       "ocf": 4451000000.0,
       "cash": 17721000000.0
     },
@@ -131,43 +131,29 @@
       "bps": 3165.42,
       "ocf": 8239000000.0,
       "cash": 29506000000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 135591000000.0,
-      "ordinary": 9272000000.0,
-      "net_income": 6717000000.0,
-      "equity": 58923000000.0,
-      "assets": 111002000000.0,
-      "equity_ratio": 0.527,
-      "roe": 0.118,
-      "eps": 387.63,
-      "bps": 3407.21,
-      "ocf": 9436000000.0,
-      "cash": 31357000000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 32966000000.0,
-    "receivables": 22029000000.0,
+    "cash_deposits": 30513000000.0,
+    "receivables": 26451000000.0,
     "inventories": null,
-    "ppe": 22241000000.0,
-    "intangibles": 130000000.0,
-    "investments_other": 12335000000.0,
-    "total_assets": 111002000000.0,
-    "total_liabilities": 52079000000.0,
-    "net_assets_bs": 58923000000.0,
-    "short_loans": 461000000.0,
+    "ppe": 21887000000.0,
+    "intangibles": 245000000.0,
+    "investments_other": 10881000000.0,
+    "total_assets": 112457000000.0,
+    "total_liabilities": 56856000000.0,
+    "net_assets_bs": 55601000000.0,
+    "short_loans": 381000000.0,
     "current_lt_loans": null,
     "long_loans": null,
-    "bonds": 14000000.0,
+    "bonds": 28000000.0,
     "current_bonds": 14000000.0,
     "commercial_papers": null,
     "lease_current": null,
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHVV",
+    "S100V5YM",
     "S100KLQ7"
   ]
 }

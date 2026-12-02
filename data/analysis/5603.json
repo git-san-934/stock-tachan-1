@@ -9,11 +9,11 @@
     "name": "後退",
     "label": "⑥ 後退",
     "zone": "sell",
-    "level": 0.585,
-    "momentum": -0.228
+    "level": 0.59,
+    "momentum": -0.23
   },
-  "as_of_price": "2026-08-18",
-  "price": 1312.0,
+  "as_of_price": "2026-09-03",
+  "price": 1319.0,
   "market_cap_oku": 44,
   "fy_range": [
     2017,
@@ -111,7 +111,7 @@
     "median_margin": 0.0271
   },
   "trough": {
-    "score": 0.383,
+    "score": 0.38,
     "latest_margin": 0.026,
     "margin_pctile": 0.4,
     "market_phase_score": 0.25,
@@ -120,21 +120,21 @@
         "key": "iron_ore",
         "label": "鉄鉱石 中国CFR ($/dmt, 月次)",
         "hint": "中立",
-        "pctile": 0.413,
-        "yoy": -0.056,
+        "pctile": 0.358,
+        "yoy": -0.117,
         "stale": false
       },
       {
         "key": "coal_aus",
         "label": "石炭 豪州 ($/mt, 月次)",
         "hint": "山寄り",
-        "pctile": 0.878,
-        "yoy": 0.367,
+        "pctile": 0.879,
+        "yoy": 0.424,
         "stale": false
       }
     ],
-    "price_pctile_10y": 0.721,
-    "price_drawdown_10y": 0.325
+    "price_pctile_10y": 0.738,
+    "price_drawdown_10y": 0.321
   },
   "structural": {
     "sales_cagr": 0.0295,
@@ -158,13 +158,13 @@
     "normalized_per": 9.9,
     "midcycle_per": 12.0,
     "fair_value": 1598.3,
-    "expected_return_x": 1.22,
+    "expected_return_x": 1.21,
     "pbr": 0.28
   },
   "liquidation": {
     "value": -3116700000.0,
     "per_share": -927.0,
-    "downside_to_liquidation": 1.707
+    "downside_to_liquidation": 1.703
   },
   "checklist": {
     "A_cycle_not_structural": {
@@ -180,10 +180,10 @@
     "C_operating_leverage_upside": {
       "mark": "×",
       "criteria": "○＝平常時の利益で見て株価が2倍以上（+100%）になる余地／△＝1.5倍以上（+50%）／×＝1.5倍未満、または試算できず",
-      "note": "平常時の利益で評価すると理論株価は現在値の 1.2倍（+22%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
+      "note": "平常時の利益で評価すると理論株価は現在値の 1.2倍（+21%）。営業レバレッジ DOL は None（大きいほど山で利益が跳ねる）。"
     }
   },
-  "auto_score": 42.9,
+  "auto_score": 42.7,
   "passes": {
     "s0_size": false,
     "s1_cheap": true,

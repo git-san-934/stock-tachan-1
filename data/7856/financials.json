@@ -2,8 +2,8 @@
   "code": "7856",
   "name": "萩原工業株式会社",
   "edinet_code": "E01053",
-  "latest_doc_id": "S100XHSU",
-  "latest_period_end": "2025-10-31",
+  "latest_doc_id": "S100V4KH",
+  "latest_period_end": "2024-10-31",
   "shares_outstanding": 14897600.0,
   "annual": [
     {
@@ -131,35 +131,21 @@
       "bps": 2088.91,
       "ocf": 4415999000.0,
       "cash": 4859601000.0
-    },
-    {
-      "fy": 2025,
-      "sales": 31936485000.0,
-      "ordinary": 1816549000.0,
-      "net_income": 1794441000.0,
-      "equity": 30965374000.0,
-      "assets": 42734685000.0,
-      "equity_ratio": 0.723,
-      "roe": 0.06,
-      "eps": 128.49,
-      "bps": 2197.41,
-      "ocf": 4486855000.0,
-      "cash": 4861533000.0
     }
   ],
   "balance_sheet": {
-    "cash_deposits": 5857015000.0,
-    "receivables": 5071603000.0,
-    "inventories": 2662124000.0,
-    "ppe": 18430520000.0,
-    "intangibles": 510872000.0,
-    "investments_other": 2656688000.0,
-    "total_assets": 42734685000.0,
-    "total_liabilities": 11769311000.0,
-    "net_assets_bs": 30965374000.0,
-    "short_loans": 1710315000.0,
-    "current_lt_loans": 551779000.0,
-    "long_loans": 2813030000.0,
+    "cash_deposits": 5600521000.0,
+    "receivables": 6303239000.0,
+    "inventories": 2345842000.0,
+    "ppe": 18176173000.0,
+    "intangibles": 465598000.0,
+    "investments_other": 1992705000.0,
+    "total_assets": 42583192000.0,
+    "total_liabilities": 13484294000.0,
+    "net_assets_bs": 29098898000.0,
+    "short_loans": 1826008000.0,
+    "current_lt_loans": 570668000.0,
+    "long_loans": 3621146000.0,
     "bonds": null,
     "current_bonds": null,
     "commercial_papers": null,
@@ -167,7 +153,7 @@
     "lease_noncurrent": null
   },
   "source_docs": [
-    "S100XHSU",
+    "S100V4KH",
     "S100KL6M"
   ]
 }
