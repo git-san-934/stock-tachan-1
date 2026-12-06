@@ -7,7 +7,7 @@
   python scripts/update_all.py --limit 50            # 先頭50社だけ（動作確認）
 
 途中で止めても、財務は data/<code>/financials.json 単位でスキップして再開できる。
-CI では --skip-prices（Yahoo が 429 になりやすい）。株価はローカルで取ってコミットする。
+株価は tse-price-db（../tse-price-db、または TSE_DB_DIR）の終値で更新する。
 """
 from __future__ import annotations
 
@@ -29,8 +29,7 @@ def main(args) -> None:
         print("== ユニバース収集 ==")
         from fetch_universe import build as build_universe
         from common import write_json
-        src = "xlsx" if args.universe_xlsx else "jquants"
-        write_json(DATA / "universe.json", build_universe(src))
+        write_json(DATA / "universe.json", build_universe("xlsx"))
 
     universe = read_json(DATA / "universe.json", [])
     if args.limit:
@@ -77,18 +76,9 @@ def main(args) -> None:
 
     # 3) 株価
     if not args.skip_prices:
-        from jquants import has_credentials
-        if has_credentials():
-            print("== 株価の更新（J-Quants 最新終値）==")
-            from fetch_prices import refresh_from_jquants
-            refresh_from_jquants()
-        else:
-            print("== 株価の取得（Yahoo・1銘柄ずつ）==")
-            from fetch_prices import build as build_prices
-            for i, code in enumerate(codes, 1):
-                build_prices(code, max_age_days=args.price_max_age)
-                if i % 50 == 0:
-                    print(f"  [{i}/{len(codes)}]")
+        print("== 株価の更新（tse-price-db）==")
+        from fetch_prices import refresh_from_tse_db
+        refresh_from_tse_db()
 
     # 4) 市況
     print("== 市況の取得（FRED）==")
@@ -107,9 +97,6 @@ if __name__ == "__main__":
     ap.add_argument("--skip-index", action="store_true")
     ap.add_argument("--skip-prices", action="store_true")
     ap.add_argument("--refresh-universe", action="store_true")
-    ap.add_argument("--universe-xlsx", action="store_true",
-                    help="ユニバースを cache/universe.xlsx から作る")
     ap.add_argument("--index-years", type=int, default=6)
-    ap.add_argument("--price-max-age", type=int, default=20)
     ap.add_argument("--limit", type=int, default=0)
     main(ap.parse_args())

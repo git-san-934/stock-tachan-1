@@ -17,9 +17,10 @@ from __future__ import annotations
 import argparse
 import time
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 
 from common import (DATA, read_json, write_json, http_get, to_float, pct_rank,
-                    short_seccode)
+                    norm_seccode, env)
 
 CHART = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}"
 
@@ -106,7 +107,7 @@ def build(code: str, *, max_age_days: int = 0, sleep: float = 0.7) -> dict | Non
     return rec
 
 
-# ----------------------------------------------------------------- J-Quants
+# ----------------------------------------------------------------- tse-price-db
 
 def _recompute(rec: dict) -> None:
     monthly = rec.get("monthly") or []
@@ -122,65 +123,64 @@ def _recompute(rec: dict) -> None:
         rec["chg_1y"] = round(spot / monthly[-13][1] - 1, 3)
 
 
-def refresh_from_jquants() -> int:
-    """J-Quants V2 の最新営業日（無料プランは約12週前）の終値で、既存の
-    data/<code>/prices.json の latest を更新する。月次履歴（Yahoo 由来）は保持し、
-    月が変わっていれば1点追記する。全銘柄を数リクエストで更新できCIでも通る。"""
-    from jquants import daily_bars, has_credentials
-    if not has_credentials():
-        print("  J-Quants の API キーなし（JQUANTS_API_KEY）")
-        return 0
+def _tse_db_dir() -> Path:
+    """tse-price-db の data/ の場所。CI では TSE_DB_DIR で指定する。"""
+    return Path(env("TSE_DB_DIR") or DATA.parent.parent / "tse-price-db") / "data"
 
-    # 無料プランは約12週遅れ。today-90日を起点に、平日へ寄せて数回だけ試す。
-    d = date.today() - timedelta(days=90)
-    while d.weekday() >= 5:  # 土日を金曜へ
-        d -= timedelta(days=1)
-    quotes: list[dict] = []
-    as_of = None
-    for _ in range(5):
-        ds = d.isoformat()
-        try:
-            quotes = daily_bars(date=ds)
-        except Exception as err:  # noqa: BLE001
-            print(f"  {ds}: 取得失敗 {err}")
-        if quotes:
-            as_of = ds
-            break
-        d -= timedelta(days=3)
-        while d.weekday() >= 5:
-            d -= timedelta(days=1)
-    if not quotes:
-        print("  J-Quants から株価が取得できませんでした（レート制限 or データ未提供）")
-        return 0
 
-    px: dict[str, tuple[float | None, float | None]] = {}
-    for q in quotes:
-        code = short_seccode(q.get("Code", ""))
-        close = to_float(q.get("C"))
-        adj = to_float(q.get("AdjC")) or close
-        if close is not None:
-            px[code] = (close, adj)
+def refresh_from_tse_db() -> int:
+    """tse-price-db（自作の東証株価DB）の終値で、既存の data/<code>/prices.json を更新する。
+    latest を最新終値にし、月次履歴は重なる期間以降を月末終値（当月は直近終値）で置き換える。"""
+    db = _tse_db_dir()
+    latest = read_json(db / "latest.json")
+    if not latest:
+        raise SystemExit(f"{db / 'latest.json'} がありません（TSE_DB_DIR を確認）")
+    items = {i["code"]: i for i in latest["items"]}
 
-    ym = as_of[:7]
     updated = 0
-    for pdir in sorted((DATA).glob("*/prices.json")):
-        code = pdir.parent.name
-        if code not in px:
+    for path in sorted(DATA.glob("*/prices.json")):
+        code5 = norm_seccode(path.parent.name)
+        item = items.get(code5)
+        rec = read_json(path, {}) or {}
+        if not item or item.get("close") is None or not rec.get("monthly"):
             continue
-        rec = read_json(pdir, {}) or {}
-        if not rec.get("monthly"):
+        if item["date"] < rec.get("as_of", ""):
             continue
-        close, adj = px[code]
-        rec["latest"] = round(close, 2)
-        rec["as_of"] = as_of
-        rec["latest_source"] = "jquants"
-        # 月次履歴（Yahoo 由来の10年）は縮めない。J-Quants の月が新しいときだけ1点追記。
-        if not rec["monthly"] or ym > rec["monthly"][-1][0]:
-            rec["monthly"].append([ym, round(adj, 2)])
+
+        # 出来高0の行（上場廃止銘柄の異常値など）は使わない
+        month_end: dict[str, float] = {}
+        for row in read_json(db / "history" / f"{code5}.json", []):
+            if row.get("close") is not None and row.get("volume"):
+                month_end[row["date"][:7]] = row["close"]  # 日付昇順なので月末が残る
+        if not item.get("volume"):
+            continue
+        month_end[item["date"][:7]] = item["close"]
+
+        monthly = dict(rec["monthly"])
+        # 重なる最初の月を比べ、大きくずれていれば株式分割・併合とみなして過去分を換算する
+        common = sorted(set(month_end) & set(monthly))
+        if not common:
+            continue
+        anchor = common[0]
+        factor = month_end[anchor] / monthly[anchor]
+        if not 0.05 <= factor <= 20:
+            print(f"  {path.parent.name}: 価格が桁違いのためスキップ")
+            continue
+        if not 0.8 <= factor <= 1.25:
+            monthly = {ym: round(v * factor, 2) for ym, v in monthly.items()}
+        for ym, close in month_end.items():
+            if ym >= anchor:
+                monthly[ym] = round(close, 2)
+        rec["monthly"] = [[ym, v] for ym, v in sorted(monthly.items())]
+        rec["latest"] = round(item["close"], 2)
+        rec["as_of"] = item["date"]
+        rec["latest_source"] = "tse-price-db"
         _recompute(rec)
-        write_json(pdir, rec)
+        write_json(path, rec)
         updated += 1
-    print(f"  J-Quants: {as_of} の終値で {updated} 社の latest を更新")
+    if not updated:
+        raise SystemExit("tse-price-db から1社も更新できませんでした")
+    print(f"  tse-price-db: {updated} 社の株価を更新")
     return updated
 
 
@@ -188,14 +188,14 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("codes", nargs="*", help="証券コード（4桁）")
     ap.add_argument("--universe", action="store_true")
-    ap.add_argument("--jquants", action="store_true",
-                    help="J-Quants の最新終値で既存 prices.json を一括更新（CI 向き）")
+    ap.add_argument("--tse-db", action="store_true",
+                    help="tse-price-db の終値で既存 prices.json を一括更新（CI 向き）")
     ap.add_argument("--max-age-days", type=int, default=0)
     ap.add_argument("--sleep", type=float, default=0.7)
     args = ap.parse_args()
 
-    if args.jquants:
-        refresh_from_jquants()
+    if args.tse_db:
+        refresh_from_tse_db()
         raise SystemExit
 
     codes = args.codes
