@@ -1,6 +1,6 @@
 """対象ユニバースを作る: 全上場銘柄 → 33業種でシクリカル業種だけに絞る。
 
-  python scripts/fetch_universe.py                # J-Quants /listed/info から
+  python scripts/fetch_universe.py                # cache/universe.xlsx から（既定）
   python scripts/fetch_universe.py --from-xlsx    # cache/universe.xlsx（JPX data_j を .xlsx 保存したもの）から
 
 出力: data/universe.json
@@ -21,28 +21,6 @@ def _load_cfg() -> None:
     cfg = load_config("sectors.json")
     CYCLICAL.update(cfg["cyclical_sectors"])
     SECTOR_COMMODITIES.update(cfg["sector_commodities"])
-
-
-def _from_jquants() -> list[dict]:
-    """J-Quants V2 の銘柄マスタから。フィールド名は仕様変更されうるので候補で拾う。"""
-    from jquants import equities_master
-
-    def pick(row, *names):
-        for n in names:
-            if row.get(n) not in (None, ""):
-                return str(row[n]).strip()
-        return ""
-
-    rows = []
-    for r in equities_master():
-        sector = pick(r, "Sector33CodeName", "Sector33Name", "Sec33Name")
-        market = pick(r, "MarketCodeName", "MarketName", "MktName")
-        code = short_seccode(pick(r, "Code", "LocalCode"))
-        name = pick(r, "CompanyName", "Name", "CoName")
-        if not code or sector in ("", "-", "その他") or "ETF" in market or "REIT" in market:
-            continue
-        rows.append({"code": code, "name": name, "sector33": sector, "market": market})
-    return rows
 
 
 def _from_seed() -> list[dict]:
@@ -88,8 +66,7 @@ def _from_xlsx() -> list[dict]:
 
 def build(source: str) -> list[dict]:
     _load_cfg()
-    allrows = {"xlsx": _from_xlsx, "seed": _from_seed,
-               "jquants": _from_jquants}[source]()
+    allrows = {"xlsx": _from_xlsx, "seed": _from_seed}[source]()
     universe = []
     for r in allrows:
         if r["sector33"] not in CYCLICAL:
@@ -107,7 +84,7 @@ if __name__ == "__main__":
                     help="config/universe_seed.csv から（動作確認・約110社）")
     args = ap.parse_args()
 
-    source = "xlsx" if args.from_xlsx else "seed" if args.from_seed else "jquants"
+    source = "seed" if args.from_seed else "xlsx"
     universe = build(source)
     write_json(DATA / "universe.json", universe)
     by_sec: dict[str, int] = {}
